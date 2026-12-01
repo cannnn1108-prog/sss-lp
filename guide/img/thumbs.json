@@ -73,5 +73,8 @@
  },
  "ai-kasegu-uso-mikiwake": {
   "alt": "AIで稼ぐ話は嘘かを確かめる手順として、広告を疑う、総額を見る、払う前に相談、作業で試すの順に並べた図"
+ },
+ "copilot-jetbrains-automation": {
+  "alt": "Copilot for JetBrainsの自動化を、版の更新、作業の絞り込み、手動での確認、定期実行の順に試すことを示したサムネイル"
  }
 }

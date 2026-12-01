@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Copilot for JetBrainsの自動化とは？使い方と試す手順｜SSS</title>
+<meta name="description" content="GitHub Copilot for JetBrainsに、作業を定期実行する自動化機能がプレビューで加わりました。2026年11月30日の発表をもとに、変わる点、仕事や副業で試す手順、使う前の確認事項を整理します。">
+<link rel="canonical" href="https://aisalonsss.com/guide/copilot-jetbrains-automation/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Copilot for JetBrainsの自動化とは？使い方と試す手順｜SSS">
+<meta property="og:description" content="GitHub Copilot for JetBrainsに、作業を定期実行する自動化機能がプレビューで加わりました。2026年11月30日の発表をもとに、変わる点、仕事や副業で試す手順、使う前の確認事項を整理します。">
+<meta property="og:url" content="https://aisalonsss.com/guide/copilot-jetbrains-automation/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/copilot-jetbrains-automation-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Copilot for JetBrainsの自動化とは？使い方と試す手順｜SSS">
+<meta name="twitter:description" content="GitHub Copilot for JetBrainsに、作業を定期実行する自動化機能がプレビューで加わりました。2026年11月30日の発表をもとに、変わる点、仕事や副業で試す手順、使う前の確認事項を整理します。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/copilot-jetbrains-automation-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/copilot-jetbrains-automation/#article",
+   "headline": "Copilot for JetBrainsの自動化とは？使い方と試す手順",
+   "description": "GitHub Copilot for JetBrainsに、作業を定期実行する自動化機能がプレビューで加わりました。2026年11月30日の発表をもとに、変わる点、仕事や副業で試す手順、使う前の確認事項を整理します。",
+   "datePublished": "2026-12-02",
+   "dateModified": "2026-12-02",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/copilot-jetbrains-automation-og.jpg",
+   "keywords": "Copilot JetBrains 自動化／GitHub Copilot JetBrains 使い方",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/copilot-jetbrains-automation/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/copilot-jetbrains-automation/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Copilot for JetBrainsの自動化とは？使い方と試す手順",
+     "item": "https://aisalonsss.com/guide/copilot-jetbrains-automation/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/copilot-jetbrains-automation/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Copilot for JetBrainsの自動化は正式版ですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2026年11月30日の発表では、プレビューとされています。内容や動きが変わる可能性を考えて、重要な作業をいきなり任せないでください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "どうすれば使い始められますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表で案内されているのは、GitHub Copilotのプラグインを新しく入れるか、最新版に更新することです。自動化の細かい操作手順は、発表には書かれていません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "古いJetBrains IDEのままでも使えますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2025.2はサポート対象外になりました。Copilotの更新を受け続けるには、2025.3以降にする必要があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プログラミングをしない人にも関係がありますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "今回の更新は、JetBrainsの開発ソフトでCopilotを使う人向けです。使っていない人は急いで対応する必要はありません。定期的な作業をAIに任せる考え方を知る材料として読めます。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-automation_header" class="nav-sss" data-sss-position="guide_copilot_jetbrains_automation_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Copilot for JetBrainsの自動化とは？使い方と試す手順</h1>
+<p class="g-meta"><time datetime="2026-12-02">2026年12月2日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/copilot-jetbrains-automation.webp" width="1200" height="630" alt="Copilot for JetBrainsの自動化を、版の更新、作業の絞り込み、手動での確認、定期実行の順に試すことを示したサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Copilot for JetBrainsの自動化とは、自動化したタスクを作り、決まった予定で繰り返し実行できる機能です。GitHubが2026年11月30日に、JetBrains向けGitHub Copilotの更新として発表しました。この機能はプレビューの扱いなので、まずは失敗しても困らない小さな作業で試すのが安全です。</p>
+<ul><li>自動化（Automation）はプレビューとして追加された</li><li>Copilotのエージェントで選べるモデルの幅が広がった</li><li>使うにはGitHub Copilotのプラグインを最新版にする</li><li>JetBrains IDEの2025.2はサポート対象外になり、更新を受けるには2025.3以降が必要</li><li>料金や対象プランは、今回の発表には書かれていない</li></ul>
+<p class="g-sss-top"><span>SSSでは、AI自動化もテーマのひとつです。定期実行に任せたい作業は、毎日開催の作業会で考えられます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-automation_top" class="g-sss-top-a" data-sss-position="guide_copilot_jetbrains_automation_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-overview --><figure class="fg fg-branch" id="fig-overview" data-fig="branch" role="group" aria-label="Copilot for JetBrainsの今回の更新を、定期的な作業を任せたい人、モデルを選びたい人、古い開発ソフトを使う人の三つに分けて、確認する内容を示した図"><span class="fg-kicker">今回の更新の全体像</span><p class="fg-ttl">自分に関係する変更は、使い方で分かれる</p><div class="q">あなたに当てはまるのはどれですか？</div><div class="outs o3"><div class="out"><span class="c">繰り返す作業がある</span><span class="r">自動化を試す</span><span class="d">プレビューなので小さな作業から</span></div><div class="out"><span class="c">モデルを選びたい</span><span class="r">エージェントの設定を見る</span><span class="d">考える深さも選べる</span></div><div class="out fg-warn"><span class="c">2025.2を使っている</span><span class="r">2025.3以降へ更新する</span><span class="d">2025.2はサポート対象外</span></div></div><figcaption>定期実行を試す前に、まず開発ソフトの版がサポート対象かを確かめます。</figcaption></figure><!-- fg:end fig-overview -->
+<h2>何が発表されたのか？</h2>
+<p>発表元はGitHubで、公式の更新情報「GitHub Changelog」に2026年11月30日付で掲載されました。対象は、IntelliJ IDEAなどのJetBrains製の開発ソフトで使うGitHub Copilotのプラグインです。</p>
+<p>出典：<a href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains" target="_blank" rel="noopener noreferrer">GitHub公式の更新情報（2026年11月30日付、英語）</a></p>
+<p>中身は、自動化の追加、モデルの選択肢の拡大、使い勝手の改善、不具合の修正です。普段このプラグインを使っていない人には、直接の影響はありません。一方、自分のサイトや業務用の小さな道具をJetBrainsの開発ソフトで直している個人には、作業の進め方が変わる可能性がある内容です。</p>
+<h2>何が変わるのか？</h2>
+<h3>自動化タスクを定期実行できる</h3>
+<p>これまで毎回チャットで頼んでいたような作業を、タスクとして作り、定期的な予定で走らせられるようになります。発表ではプレビューと明記されています。設定画面の場所や、指定できる間隔の細かさは、発表には書かれていません。</p>
+<p>指示を受けてAIが手順を進める仕組みそのものを先に知りたい人は、<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>を読むと、全体がつかめます。</p>
+<h3>モデルと考える深さを選べる</h3>
+<p>Copilotのエージェントで、Microsoft FoundryとAzure OpenAIのモデルを設定でき、考える深さ（thinking effort）も選べるようになりました。独自に作ったエージェント（custom agents）は、希望するモデルの一覧のうち、最初に使えるものを使います。</p>
+<h3>画面と安定性はどう変わるのか？</h3>
+<p>使い勝手では、次の点が改善されています。</p>
+<ul><li>コード内のチャットで、モデルとトークンの情報が分かりやすくなった</li><li>音声入力で使うマイクを選ぶ画面が広がった</li><li>設定が目的ごとのページにまとまった</li><li>入力欄の候補を、あいまいな言葉でも検索できるようになった</li></ul>
+<p>不具合の修正には、保存したチャット履歴が消えるおそれのある問題や、大きなセッションを再開すると止まる問題への対応が含まれます。HTTPSプロキシの内側でサインインできない問題も修正の対象です。</p>
+<h2>仕事や副業ではどうやって使うのか？</h2>
+<p>ここからは、発表の内容をもとにしたSSS運営の提案です。最初の題材には、ファイルを書き換えず、読んで報告するだけの作業が向いています。結果が間違っていても、元のコードや文章に影響が出にくいからです。</p>
+<!-- fg:start fig-steps --><figure class="fg fg-flow" id="fig-steps" data-fig="flow" role="group" aria-label="自動化を試す順番の図。開発ソフトとプラグインの更新、小さな作業の選定、手動での指示の確認、自動化への登録と結果の見比べの順に進む"><span class="fg-kicker">試す順番</span><p class="fg-ttl">手動で指示を固めてから、定期実行に回す</p><ol><li><span class="t">更新する</span><span class="d">開発ソフトとプラグイン</span></li><li><span class="t">作業を小さく決める</span><span class="d">読んで報告するだけの作業</span></li><li class="key"><span class="t">手動で指示を試す</span><span class="d">範囲と禁止事項を書き足す</span></li><li><span class="t">登録して見比べる</span><span class="d">しばらくは結果を自分で読む</span></li></ol><figcaption>定期実行の前に手動で試すと、指示の足りない所に先に気づけます。</figcaption></figure><!-- fg:end fig-steps -->
+<ol><li><strong>開発ソフトとプラグインを更新する</strong>。JetBrains IDEを2025.3以降にして、GitHub Copilotのプラグインを最新版にします。仕事で使っているパソコンなら、更新してよいかを先に確認します。</li><li><strong>任せる作業を小さく決める</strong>。たとえば「作りかけのまま残っているTODOコメントを一覧にする」「説明書（README）と実際のファイル構成が食い違う所を挙げる」といった作業です。</li><li><strong>まず手動で同じ指示を出す</strong>。Copilotのチャットで指示し、返ってきた内容が期待どおりかを見ます。足りなければ、対象のフォルダ、出力の形、やってはいけない操作を指示に書き足します。</li><li><strong>自動化として登録し、結果を見比べる</strong>。指示が固まったら定期実行に回します。しばらくは毎回の結果を自分で読み、見落としや的外れな指摘がないかを確かめます。</li></ol>
+<p>指示の文は、次のように範囲と禁止事項まで書くと、結果を確かめやすくなります。</p>
+<p>&gt; このプロジェクトのREADMEを読み、実際のファイル構成と違う記述を箇条書きで報告してください。ファイルは変更しないでください。</p>
+<p>副業で小さなサイトや道具を持っている人なら、公開前の確認項目を洗い出す作業も候補になります。受託の仕事で使う場合は、依頼主のコードをAIに読ませてよいかを、契約や社内の決まりで確認してから始めてください。</p>
+<p>開発ソフトを使った経験がなく、自動化の入り口を探している人は、<a href="https://aisalonsss.com/guide/claude-code-beginner-first-automation/">Claude Code初心者の使い方：非エンジニアが最初の自動化に進む手順</a>のほうが始めやすいかもしれません。</p>
+<h2>使う前に何を確かめる？</h2>
+<h3>料金と対象プランは？</h3>
+<p>今回の発表には、自動化を使えるプラン、追加の料金、実行回数の上限は書かれていません。定期実行は自分が操作していない時間にも動く使い方なので、利用量がどう数えられるかを、自分の契約画面と公式の案内で確認してから間隔を決めてください。</p>
+<p>Copilotは機能ごとに請求の扱いを確かめておくと安心です。コードレビュー機能の請求については、<a href="https://aisalonsss.com/guide/copilot-code-review-billing-change/">Copilot code reviewの料金は誰に？12月30日の変更</a>にまとめています。</p>
+<h3>対応する環境と地域は？</h3>
+<p>JetBrains IDEの2025.2は、Copilotのサポート対象から外れました。更新を受け続けるには、2025.3以降への切り替えが必要です。提供される国や地域、日本語での指示への対応状況は、発表には書かれていません。</p>
+<h3>送られる情報はあるのか？</h3>
+<p>発表では、Mavenの脆弱性の自動チェックが、依存ライブラリの識別情報（座標）をGitHub Advisory Databaseへ再び送るようになったと説明されています。Mavenを使うJavaなどの開発で、外部への送信に決まりがある職場は、担当者に確認してください。</p>
+<p>あわせて、内蔵のJetBrains MCPサーバー連携は、JetBrains IDEの2026.1以降で一般提供になりました。MCPは、AIと外部の道具をつなぐための共通の仕組みです。</p>
+<h2>この自動化をSSSでどう実践するか？</h2>
+<p>SSSは、AI自動化もテーマのひとつとして扱っています。この記事の内容なら、まず毎日開催のもくもく作業会で、定期実行に任せたい作業を書き出し、手動で指示を試すところに取り組めます。JetBrainsの開発ソフトを使っていない人も、「どの作業を、どんな指示で、どこまで任せるか」を整理する題材にできます。</p>
+<p>指示を直しても期待した結果にならないときは、日中のAI実践会（不定期・月4〜5回）に持ち込めます。作業会形式で、その場で改善していく会です。毎週水曜のZOOM講義、毎日のAIニュース、講義アーカイブもあります。料金は月額2,980円（税込）で、いつでも解約できます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-automation_body" data-sss-position="guide_copilot_jetbrains_automation_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Copilot for JetBrainsの自動化は正式版ですか？</h3>
+<p>2026年11月30日の発表では、プレビューとされています。内容や動きが変わる可能性を考えて、重要な作業をいきなり任せないでください。</p>
+<h3>Q. どうすれば使い始められますか？</h3>
+<p>発表で案内されているのは、GitHub Copilotのプラグインを新しく入れるか、最新版に更新することです。自動化の細かい操作手順は、発表には書かれていません。</p>
+<h3>Q. 古いJetBrains IDEのままでも使えますか？</h3>
+<p>2025.2はサポート対象外になりました。Copilotの更新を受け続けるには、2025.3以降にする必要があります。</p>
+<h3>Q. プログラミングをしない人にも関係がありますか？</h3>
+<p>今回の更新は、JetBrainsの開発ソフトでCopilotを使う人向けです。使っていない人は急いで対応する必要はありません。定期的な作業をAIに任せる考え方を知る材料として読めます。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事の自動化を試すなら、まず任せたい作業を書き出して、毎日開催のもくもく作業会で手を動かせます。指示の直し方で止まったら、日中のAI実践会（不定期・月4〜5回）に持ち込めます。作業会形式で、その場で改善していく会です。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-automation_end" class="btn" data-sss-position="guide_copilot_jetbrains_automation_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_copilot_jetbrains_automation_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/copilot-code-review-billing-change/" data-umami-event="sss_blog_related" data-umami-event-slug="copilot-code-review-billing-change"><img src="/guide/img/copilot-code-review-billing-change.webp" width="1200" height="630" alt="Copilot code reviewの請求先を、プラン確認、設定画面、選択、保存、共有の順に確かめることを示すサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>Copilot code reviewの料金は誰に？12月30日の変更</b><span>Copilot code reviewの料金は、請求先を選んでいない組織では2026年12月30日から組織への請求に変わります。</span></span></a></li>
+<li><a href="/guide/claude-code-beginner-first-automation/" data-umami-event="sss_blog_related" data-umami-event-slug="claude-code-beginner-first-automation"><img src="/guide/img/claude-code-beginner-first-automation.webp" width="1200" height="630" alt="Claude Codeを入れてから、起動、ログイン、読むだけの質問、小さな作業の依頼まで進む順番を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-19">2026年11月19日</time><b>Claude Code初心者の使い方：非エンジニアが最初の自動化に進む手順</b><span>Claude Codeを初心者の非エンジニアが始める手順を、公式ドキュメントで確かめてまとめました。</span></span></a></li>
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-automation_quick#quick" data-sss-position="guide_copilot_jetbrains_automation_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-automation_bar" class="g-bar-go" data-sss-position="guide_copilot_jetbrains_automation_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
