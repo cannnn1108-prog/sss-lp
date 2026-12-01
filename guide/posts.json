@@ -1,5 +1,15 @@
 [
  {
+  "slug": "sss-mokumoku-online",
+  "url": "https://aisalonsss.com/guide/sss-mokumoku-online/",
+  "title": "SSSのもくもく作業会はオンラインで何をする？過ごし方と入り方",
+  "lead": "SSSのもくもく作業会は、オンラインのDiscordボイスで毎日開催しています。",
+  "date": "2026-12-02",
+  "thumb": "/guide/img/sss-mokumoku-online.webp",
+  "thumbAlt": "月曜から日曜まで毎日開催するSSSのもくもく作業会と、その過ごし方を示した図",
+  "og": "https://aisalonsss.com/guide/img/sss-mokumoku-online-og.jpg"
+ },
+ {
   "slug": "copilot-jetbrains-automation",
   "url": "https://aisalonsss.com/guide/copilot-jetbrains-automation/",
   "title": "Copilot for JetBrainsの自動化とは？使い方と試す手順",
