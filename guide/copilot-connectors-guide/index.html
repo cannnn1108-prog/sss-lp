@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Copilot connectorsとは？17サービス追加の使い方と試す手順｜SSS</title>
+<meta name="description" content="Copilot connectorsとは何か、使い方と仕事・副業で試す手順を整理。2026年12月3日の発表で17サービスが加わった接続の内容と、管理者設定など使う前に確かめる点、読み取りから始める進め方を書きます。">
+<link rel="canonical" href="https://aisalonsss.com/guide/copilot-connectors-guide/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Copilot connectorsとは？17サービス追加の使い方と試す手順｜SSS">
+<meta property="og:description" content="Copilot connectorsとは何か、使い方と仕事・副業で試す手順を整理。2026年12月3日の発表で17サービスが加わった接続の内容と、管理者設定など使う前に確かめる点、読み取りから始める進め方を書きます。">
+<meta property="og:url" content="https://aisalonsss.com/guide/copilot-connectors-guide/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/copilot-connectors-guide-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Copilot connectorsとは？17サービス追加の使い方と試す手順｜SSS">
+<meta name="twitter:description" content="Copilot connectorsとは何か、使い方と仕事・副業で試す手順を整理。2026年12月3日の発表で17サービスが加わった接続の内容と、管理者設定など使う前に確かめる点、読み取りから始める進め方を書きます。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/copilot-connectors-guide-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/copilot-connectors-guide/#article",
+   "headline": "Copilot connectorsとは？17サービス追加の使い方と試す手順",
+   "description": "Copilot connectorsとは何か、使い方と仕事・副業で試す手順を整理。2026年12月3日の発表で17サービスが加わった接続の内容と、管理者設定など使う前に確かめる点、読み取りから始める進め方を書きます。",
+   "datePublished": "2026-12-05",
+   "dateModified": "2026-12-05",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/copilot-connectors-guide-og.jpg",
+   "keywords": "Copilot connectors とは／Copilot connectors 使い方",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/copilot-connectors-guide/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/copilot-connectors-guide/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Copilot connectorsとは？17サービス追加の使い方と試す手順",
+     "item": "https://aisalonsss.com/guide/copilot-connectors-guide/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/copilot-connectors-guide/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Copilot connectorsは無料で使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表には、すべてのCopilotプランでパブリックプレビューとして使えると書かれています。コネクタそのものの追加料金や、Copilotの料金との関係は、発表には書かれていません。契約しているプランの料金ページで確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "コネクタとMCPサーバーは何が違いますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表では、コネクタはGitHubが検証したMCPサーバーと説明されています。MCPサーバーは外部サービスにつなぐ部品で、そのうちGitHubが確認したものがコネクタとして並びます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "17サービスのうち、コードを書かない人に向くのはどれですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "役割から見ると、タスクを扱うTodoistとTrello、ノートのEvernote、会議記録のFathom、Fireflies、Granolaが、コードを書かない仕事に近いです。ただし発表に書かれているのは各サービスの役割までで、向き不向きは書かれていません。1つ接続して、自分の作業で確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "接続したあと、勝手にデータが書き換わりませんか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表には、TodoistとTrelloは「読み取りと管理」ができると書かれています。管理には変更も含まれる可能性があります。勝手に書き換わるかどうかは発表には書かれていないので、最初は読み取りだけの頼み方にして、元の画面で結果を確かめてください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-connectors-guide_header" class="nav-sss" data-sss-position="guide_copilot_connectors_guide_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Copilot connectorsとは？17サービス追加の使い方と試す手順</h1>
+<p class="g-meta"><time datetime="2026-12-05">2026年12月5日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/copilot-connectors-guide.webp" width="1200" height="630" alt="GitHub Copilotに接続できるサービスが17種類増えたことを示すカード。Todoist、Trello、Evernote、Fireflies、Connectの語が並ぶ" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Copilot connectorsとは、GitHub Copilotに外部のサービスをつなぐための仕組みで、GitHubが検証したMCPサーバーを使います。2026年12月3日に新しく17サービスが加わり、使い方は「接続ボタンを押して、Copilotに日本語で頼む」という形です。コードを書かない仕事のタスク管理やメモ、会議記録も対象に入りました。</p>
+<ul><li>追加されたのは17サービスで、すでに使える30以上のサービスに加わります。</li><li>提供段階はパブリックプレビューで、すべてのCopilotプランが対象です。</li><li>接続は一度行えば、Copilot全体で使えると書かれています。</li><li>Copilot BusinessとEnterpriseでは、管理者の設定が先に要ります。</li><li>まずは1つのサービスだけ接続し、元のサービスの画面で結果を確かめるところから始めるのが安全です。</li></ul>
+<p class="g-sss-top"><span>SSSでは、Copilot connectorsのような新しい機能を、毎日の作業会で一緒に触って試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-connectors-guide_top" class="g-sss-top-a" data-sss-position="guide_copilot_connectors_guide_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-flow --><figure class="fg fg-flow" id="fig-flow" data-fig="flow" role="group" aria-label="Copilot connectorsを試す流れを5つの段で示した図。サービスを1つ選び、接続し、読み取りだけで頼み、元の画面と見比べ、広げるか決める"><span class="fg-kicker">試す順番</span><p class="fg-ttl">つなぐのは1つだけにして、元の画面で確かめてから広げる</p><ol><li><span class="t">サービスを<span class="n">1</span>つ選ぶ</span><span class="d">普段使っているタスクやノートから</span></li><li><span class="t">Connectで接続する</span><span class="d">入口はapp・CLI・VS Code・github.com</span></li><li><span class="t">読み取りだけで頼む</span><span class="d">変更や削除はまだ頼まない</span></li><li class="key"><span class="t">元の画面と見比べる</span><span class="d">抜けや読み違いを見る</span></li><li><span class="t">広げるか決める</span><span class="d">別のサービスや変更を伴う頼み方へ</span></li></ol><figcaption>接続が終わりではなく、結果を元の画面で確かめる段が試し方の中心です。</figcaption></figure><!-- fg:end fig-flow -->
+<h2>Copilot connectorsとは？何が発表されたか</h2>
+<p>発表元はGitHubのChangelogで、日付は2026年12月3日です。出典は次のページです。</p>
+<p><a href="https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/" target="_blank" rel="noopener noreferrer">https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/</a></p>
+<p>内容を自分の言葉でまとめます。Copilotに接続できるサービスが17種類増えました。接続の部品はコネクタと呼ばれ、GitHubが検証したMCPサーバーです。MCPは、AIが外部のサービスの情報を読んだり操作したりするための共通の接続口と考えてください。仕組みの全体像は<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>にまとめています。</p>
+<p>追加された17サービスと、発表に書かれた役割は次のとおりです。</p>
+<ul><li>Algolia：インデックスの検索と分析</li><li>Attio：CRMのレコード、タスク、メモの操作</li><li>Azure DevOps：ワークアイテム、ボード、リポジトリ、パイプラインへのアクセス</li><li>BrowserStack：テスト情報へのアクセス</li><li>ClickHouse：スキーマの確認と、ClickHouse Cloudへのクエリ</li><li>Cypress：Cypress Cloudのテスト結果と失敗内容の確認</li><li>Evernote：ノートの読み取りと検索</li><li>Fathom：会議データへのアクセス</li><li>Fireflies：会議の文字起こしと分析情報へのアクセス</li><li>Granola：会議メモの検索と閲覧</li><li>Klaviyo：キャンペーンと顧客セグメントの操作</li><li>Plaid：Plaid Dashboardの診断と分析</li><li>PlanetScale：データベースとInsightsの操作</li><li>Sanity：プロジェクト内のコンテンツの検索と管理</li><li>Semgrep：コードのセキュリティ問題のスキャン</li><li>Todoist：タスクとプロジェクトの読み取りと管理</li><li>Trello：ボードとカードの読み取りと管理</li></ul>
+<h2>何が変わるか？</h2>
+<p>これまでCopilotは、主にコードやリポジトリの中で働く道具でした。コネクタが増えると、作業の材料が別のサービスにあっても、Copilotの画面から読ませられます。発表には、Azure DevOpsのワークアイテムを実装させる例や、Cypress Cloudのテスト失敗の原因を調べて同じ作業の中でコードを直させる例が挙げられています。</p>
+<p>変わるのは、サービスを行き来してコピーする手間です。タスクの文面をコピーして貼り、結果をまた別の画面に戻す作業が、接続によって減る可能性があります。減る量は人と作業によって違うので、自分の作業で試して確かめてください。</p>
+<p>接続の入口は4つ書かれています。</p>
+<ul><li>Copilot app：Customizeを開き、対象サービスのConnectを選ぶ</li><li>Copilot CLI：/mcpを実行し、Connectorsタブで対象サービスのConnectを選ぶ</li><li>VS Code：Agentsウィンドウを開き、Customizationsで対象サービスを接続する</li><li>github.com：Copilotのカスタマイズページでサービスを選んで接続する</li></ul>
+<h2>仕事や副業でどうやって使うか？</h2>
+<p>非エンジニアの仕事や副業で現実的なのは、コードより前に、タスク・ノート・会議記録の側です。たとえば次のような作業が候補になります。</p>
+<ul><li>Todoistのタスクを読ませて、今週の優先順を相談する</li><li>Trelloのカードを読ませて、止まっているカードの一覧を作らせる</li><li>Evernoteのノートを検索させて、過去の下書きから使える部分を探させる</li><li>Fireflies、Fathom、Granolaの会議記録を読ませて、決まったことと宿題を整理させる</li></ul>
+<p>ここに挙げたのは、各サービスの役割から考えた使い方の例です。発表に書かれた活用例ではなく、効果も約束できません。試す手順は次の5段です。</p>
+<ol><li>使っているCopilotのプランと、接続の入口を確かめる（Copilot app、CLI、VS Code、github.comのどれか）</li><li>普段使っているサービスを1つだけ選び、Connectで接続する</li><li>最初は読み取りだけの頼み方にする。たとえば「未完了のタスクを一覧にして」と頼み、変更や削除は頼まない</li><li>返ってきた内容を、元のサービスの画面と見比べる。抜けや読み違いがないかを見る</li><li>使えると感じたら、別のサービスや、変更を伴う頼み方へ少しずつ広げる</li></ol>
+<p>TodoistとTrelloは、発表では「読み取りと管理」と書かれています。つまり内容を変える操作もできる可能性があります。慣れるまでは、手順3のように読み取りの頼み方に絞ると、思わぬ変更を避けられます。</p>
+<p>同じCopilotの新機能は、<a href="https://aisalonsss.com/guide/github-copilot-fusion-guide/">GitHub Copilot Fusionとは？使い方と仕事・副業で試す手順</a>や、<a href="https://aisalonsss.com/guide/copilot-jetbrains-automation/">Copilot for JetBrainsの自動化とは？使い方と試す手順</a>でも整理しています。</p>
+<h2>使う前に確かめること</h2>
+<p>発表に書かれている条件と、書かれていない点を分けて整理します。</p>
+<ul><li>提供段階：パブリックプレビューです。仕様が変わる可能性があります。</li><li>対象プラン：すべてのCopilotプランで使えると書かれています。</li><li>Copilot BusinessとEnterprise：管理者がEditor preview featuresのポリシーを有効にする必要があります。</li><li>MCP許可リスト：エンタープライズの許可リストでコネクタを個別に指定している場合、管理者が新しいコネクタを追加する必要があります。</li><li>Azure DevOps：Microsoft Entra IDのアカウントが必要です。</li><li>Cypress：Cypress Cloudの管理者がCloud MCP integrationを有効にする必要があります。</li><li>利用回数などの上限：発表には書かれていません。</li><li>料金：コネクタの追加料金は、発表には書かれていません。</li><li>提供地域：発表には書かれていません。</li><li>接続の解除方法：発表には書かれていません。</li></ul>
+<p>会議記録やノートには、自分以外の人の話や、取引先の情報が含まれることがあります。接続するとCopilotがそれらを読めるようになるので、読ませてよい内容かを先に決めてください。会社の仕事で使う場合は、所属先のルールと管理者の方針を優先します。</p>
+<!-- fg:start fig-branch --><figure class="fg fg-branch" id="fig-branch" data-fig="branch" role="group" aria-label="Copilotの契約の形と、つなぎたいサービスによって、接続の前に確かめる先が分かれる図。BusinessとEnterpriseは管理者、AzureDevOpsとCypressはサービス側の条件"><span class="fg-kicker">接続前の分かれ道</span><p class="fg-ttl">つなぐ前に、管理者の設定とサービス側の条件を確かめる</p><div class="q">つなぎたいのはどのケースか</div><div class="outs o3"><div class="out fg-warn"><span class="c">Copilot BusinessかEnterprise</span><span class="r">管理者に確認する</span><span class="d">Editor preview featuresの有効化と許可リストの追加</span></div><div class="out"><span class="c">Azure DevOpsをつなぐ</span><span class="r">アカウントを確かめる</span><span class="d">Microsoft Entra IDのアカウントが必要</span></div><div class="out"><span class="c">Cypressをつなぐ</span><span class="r">サービスの管理者に頼む</span><span class="d">Cloud MCP integrationを有効にしてもらう</span></div></div><figcaption>条件に当たる人だけが先に確認すれば、ほかのサービスはそのまま接続の画面へ進めます。</figcaption></figure><!-- fg:end fig-branch -->
+<h2>Copilot connectorsをSSSでどう実践するか？</h2>
+<p>SSSは、Discordで運営している月額2,980円（税込）のAIコミュニティです。ここでは、Copilot connectorsのような新機能を試す場として、次の使い方があります。</p>
+<p>毎日Discordに届くAIニュースで見かけた機能を、毎日開いているもくもく作業会に持ち込めます。作業会はDiscordのボイスで、それぞれが自分の作業を進める会です。接続の途中で止まったら、画面を見せながら相談できます。</p>
+<p>日中のAI実践会は、不定期で月4〜5回開いている、作業会の形でその場で直していく会です。「このサービスをつなぎたいが、頼み方が合っているか分からない」という状態のまま持ち込めます。毎週水曜のZOOM講義は録画がアーカイブに残ります。SSSで扱っているAI自動化やAI秘書のテーマと、今回のような接続の話を結びつけて、一緒に試せます。</p>
+<p>収入や成果を約束する場ではありませんが、手順の5段を自分の作業で一緒に試す場として使えます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-connectors-guide_body" data-sss-position="guide_copilot_connectors_guide_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Copilot connectorsは無料で使えますか。</h3>
+<p>発表には、すべてのCopilotプランでパブリックプレビューとして使えると書かれています。コネクタそのものの追加料金や、Copilotの料金との関係は、発表には書かれていません。契約しているプランの料金ページで確かめてください。</p>
+<h3>Q. コネクタとMCPサーバーは何が違いますか。</h3>
+<p>発表では、コネクタはGitHubが検証したMCPサーバーと説明されています。MCPサーバーは外部サービスにつなぐ部品で、そのうちGitHubが確認したものがコネクタとして並びます。</p>
+<h3>Q. 17サービスのうち、コードを書かない人に向くのはどれですか。</h3>
+<p>役割から見ると、タスクを扱うTodoistとTrello、ノートのEvernote、会議記録のFathom、Fireflies、Granolaが、コードを書かない仕事に近いです。ただし発表に書かれているのは各サービスの役割までで、向き不向きは書かれていません。1つ接続して、自分の作業で確かめてください。</p>
+<h3>Q. 接続したあと、勝手にデータが書き換わりませんか。</h3>
+<p>発表には、TodoistとTrelloは「読み取りと管理」ができると書かれています。管理には変更も含まれる可能性があります。勝手に書き換わるかどうかは発表には書かれていないので、最初は読み取りだけの頼み方にして、元の画面で結果を確かめてください。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事で扱ったCopilot connectorsのような新機能は、Discordに毎日届くAIニュースで知り、毎日開いているもくもく作業会や日中のAI実践会に持ち込んで、自分の作業で一緒に試せます。接続して止まった場面を画面で見せながら、聞いて進める使い方ができます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-connectors-guide_end" class="btn" data-sss-position="guide_copilot_connectors_guide_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_copilot_connectors_guide_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/github-copilot-fusion-guide/" data-umami-event="sss_blog_related" data-umami-event-slug="github-copilot-fusion-guide"><img src="/guide/img/github-copilot-fusion-guide.webp" width="1200" height="630" alt="GitHubの発表カード風の絵。Copilot Fusionをモデルピッカーで選び、労力レベルを決めて試す流れを示す" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-20">2026年11月20日</time><b>GitHub Copilot Fusionとは？使い方と仕事・副業で試す手順</b><span>GitHub Copilot Fusionとは何か、使い方、仕事や副業での試し方を、2026年11月17日の公式発表をもとに整理。</span></span></a></li>
+<li><a href="/guide/copilot-jetbrains-automation/" data-umami-event="sss_blog_related" data-umami-event-slug="copilot-jetbrains-automation"><img src="/guide/img/copilot-jetbrains-automation.webp" width="1200" height="630" alt="Copilot for JetBrainsの自動化を、版の更新、作業の絞り込み、手動での確認、定期実行の順に試すことを示したサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-02">2026年12月2日</time><b>Copilot for JetBrainsの自動化とは？使い方と試す手順</b><span>GitHub Copilot for JetBrainsに、作業を定期実行する自動化機能がプレビューで加わりました。</span></span></a></li>
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-connectors-guide_quick#quick" data-sss-position="guide_copilot_connectors_guide_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-connectors-guide_bar" class="g-bar-go" data-sss-position="guide_copilot_connectors_guide_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>

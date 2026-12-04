@@ -82,5 +82,8 @@
  },
  "chatgpt-gemini-claude-tsukaiwake": {
   "alt": "ChatGPT・Gemini・Claudeを無料で試してから有料を比べる順番を並べたサムネイル"
+ },
+ "copilot-connectors-guide": {
+  "alt": "GitHub Copilotに接続できるサービスが17種類増えたことを示すカード。Todoist、Trello、Evernote、Fireflies、Connectの語が並ぶ"
  }
 }
