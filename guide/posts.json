@@ -1,5 +1,15 @@
 [
  {
+  "slug": "sss-wednesday-zoom-archive",
+  "url": "https://aisalonsss.com/guide/sss-wednesday-zoom-archive/",
+  "title": "SSSの水曜ZOOM講義とアーカイブの使い方：出られない日の追い方",
+  "lead": "SSSの水曜ZOOM講義に当日出られない人向けに、録画アーカイブで後から追う手順を運営が解説。",
+  "date": "2026-12-05",
+  "thumb": "/guide/img/sss-wednesday-zoom-archive.webp",
+  "thumbAlt": "月曜から日曜の帯のうち、水曜だけに印を付けて、水曜のZOOM講義と録画アーカイブを示したサムネイル",
+  "og": "https://aisalonsss.com/guide/img/sss-wednesday-zoom-archive-og.jpg"
+ },
+ {
   "slug": "copilot-connectors-guide",
   "url": "https://aisalonsss.com/guide/copilot-connectors-guide/",
   "title": "Copilot connectorsとは？17サービス追加の使い方と試す手順",

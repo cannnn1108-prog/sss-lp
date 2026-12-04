@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [SSSの水曜ZOOM講義とアーカイブの使い方：出られない日の追い方](https://aisalonsss.com/guide/sss-wednesday-zoom-archive/)：SSSの水曜ZOOM講義に当日出られない人向けに、録画アーカイブで後から追う手順を運営が解説。講義の位置づけ、見る順番、作業会や実践会との組み合わせ方をまとめました。（公開 2026-12-05）
 - [Copilot connectorsとは？17サービス追加の使い方と試す手順](https://aisalonsss.com/guide/copilot-connectors-guide/)：Copilot connectorsとは何か、使い方と仕事・副業で試す手順を整理。2026年12月3日の発表で17サービスが加わった接続の内容と、管理者設定など使う前に確かめる点、読み取りから始める進め方を書きます。（公開 2026-12-05）
 - [ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理](https://aisalonsss.com/guide/chatgpt-gemini-claude-tsukaiwake/)：ChatGPT・Gemini・Claudeの使い分けで迷う人へ。各社の公式ページで確かめた機能と料金を、2026年12月3日時点の表にしました。優劣は決めず、自分の作業で試して選ぶ手順を書いています。（公開 2026-12-03）
 - [SSSのもくもく作業会はオンラインで何をする？過ごし方と入り方](https://aisalonsss.com/guide/sss-mokumoku-online/)：SSSのもくもく作業会は、オンラインのDiscordボイスで毎日開催しています。通話の中での過ごし方、聞くだけの参加、AI実践会や水曜講義との違い、初めての入り方を、運営のお知らせの記録をもとに紹介します。（公開 2026-12-02）
