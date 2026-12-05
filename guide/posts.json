@@ -1,5 +1,15 @@
 [
  {
+  "slug": "gemini-mid-conversation-instructions",
+  "url": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/",
+  "title": "Gemini mid-conversation instructionsとは？使い方",
+  "lead": "Gemini APIのmid-conversation instructionsとは何か、使い方を整理。",
+  "date": "2026-12-06",
+  "thumb": "/guide/img/gemini-mid-conversation-instructions.webp",
+  "thumbAlt": "Gemini APIで会話の途中に指示とツールを足す手順を、最初の指示からキャッシュ維持、履歴確認まで順に並べたサムネイル",
+  "og": "https://aisalonsss.com/guide/img/gemini-mid-conversation-instructions-og.jpg"
+ },
+ {
   "slug": "sss-wednesday-zoom-archive",
   "url": "https://aisalonsss.com/guide/sss-wednesday-zoom-archive/",
   "title": "SSSの水曜ZOOM講義とアーカイブの使い方：出られない日の追い方",

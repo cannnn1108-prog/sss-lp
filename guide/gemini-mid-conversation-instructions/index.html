@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Gemini mid-conversation instructionsとは？使い方｜SSS</title>
+<meta name="description" content="Gemini APIのmid-conversation instructionsとは何か、使い方を整理。会話の途中で指示やツールを変えてもキャッシュが保たれる仕組みと、仕事・副業で試す手順、使う前の注意を公式発表で確かめました。">
+<link rel="canonical" href="https://aisalonsss.com/guide/gemini-mid-conversation-instructions/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gemini mid-conversation instructionsとは？使い方｜SSS">
+<meta property="og:description" content="Gemini APIのmid-conversation instructionsとは何か、使い方を整理。会話の途中で指示やツールを変えてもキャッシュが保たれる仕組みと、仕事・副業で試す手順、使う前の注意を公式発表で確かめました。">
+<meta property="og:url" content="https://aisalonsss.com/guide/gemini-mid-conversation-instructions/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/gemini-mid-conversation-instructions-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gemini mid-conversation instructionsとは？使い方｜SSS">
+<meta name="twitter:description" content="Gemini APIのmid-conversation instructionsとは何か、使い方を整理。会話の途中で指示やツールを変えてもキャッシュが保たれる仕組みと、仕事・副業で試す手順、使う前の注意を公式発表で確かめました。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/gemini-mid-conversation-instructions-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/#article",
+   "headline": "Gemini mid-conversation instructionsとは？使い方",
+   "description": "Gemini APIのmid-conversation instructionsとは何か、使い方を整理。会話の途中で指示やツールを変えてもキャッシュが保たれる仕組みと、仕事・副業で試す手順、使う前の注意を公式発表で確かめました。",
+   "datePublished": "2026-12-06",
+   "dateModified": "2026-12-06",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/gemini-mid-conversation-instructions-og.jpg",
+   "keywords": "Gemini mid-conversation instructions とは／Gemini mid-conversation instructions 使い方",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gemini mid-conversation instructionsとは？使い方",
+     "item": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Geminiのアプリ画面でも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表の対象はGemini APIのInteractions APIです。アプリ画面での提供については、発表には書かれていません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プログラミングができなくても試せますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "呼び出しのスクリプトは、Claude Codeなどに日本語で頼んで作る方法があります。SSSでも、コードを書けない人がそうして自動化に取り組んでいます。ただし、APIキーの管理や料金の確認は自分で行う必要があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "追加の料金はかかりますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表によると、機能に専用の料金はありません。`system_input` に書いた文は、通常の入力トークンとして数えられます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "利用者の入力をそのまま `system_input` に入れてもいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表は、利用者から来た信頼できない内容を入れないよう求めています。利用者の発言は `user_input` に入れ、使ってよい操作かどうかは自分のアプリ側で確認してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "使うモデルや提供地域は決まっていますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gemini 4の全モデルがプレビューの対象とされています。提供地域については、発表には書かれていません。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-mid-conversation-instructions_header" class="nav-sss" data-sss-position="guide_gemini_mid_conversation_instructions_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Gemini mid-conversation instructionsとは？使い方</h1>
+<p class="g-meta"><time datetime="2026-12-06">2026年12月6日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/gemini-mid-conversation-instructions.webp" width="1200" height="630" alt="Gemini APIで会話の途中に指示とツールを足す手順を、最初の指示からキャッシュ維持、履歴確認まで順に並べたサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Gemini mid-conversation instructionsとは、Gemini APIで会話の途中にシステム指示やツールを変えられる機能です。Googleが2026年12月3日付で発表し、プレビュー段階でInteractions APIから使えます。使い方は、次のターンの入力に `system_input` というステップを1つ足すだけで、最初に決めた指示とツール一覧はそのままにでき、プロンプトキャッシュも保たれます。</p>
+<ul><li>発表の対象はGemini APIで、自分でAIを組み込んだ道具を作る人向けの機能です。</li><li>会話の途中で新しいルールを足しても、前の会話を読み直すための追加費用は出ない、と発表に書かれています。</li><li>現在はプレビューで、Gemini 4の全モデルがInteractions APIのv1beta経由で対象です。</li><li>ツールの出し入れができるのは関数ツールだけで、MCPサーバーのツールは対象外です。</li><li>安全を守る仕組みではないため、権限の確認は自分のアプリ側で行う必要があります。</li></ul>
+<p class="g-sss-top"><span>SSSでは、Gemini APIの新しい機能のような話題を、毎日の作業会で一緒に触って試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-mid-conversation-instructions_top" class="g-sss-top-a" data-sss-position="guide_gemini_mid_conversation_instructions_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-branch --><figure class="fg fg-branch" id="fig-branch" data-fig="branch" role="group" aria-label="会話の途中でAIの振る舞いを変えたいときの3つの方法を分かれ道にした図。ユーザー発言で送る、システム指示を書き換える、system_inputを足す"><span class="fg-kicker">会話の途中で指示を変えたいとき</span><p class="fg-ttl">途中の変更は、system_inputならキャッシュを保てる</p><div class="q">会話の途中で、AIに新しいルールを足したい</div><div class="outs o3"><div class="out"><span class="c">ユーザーの発言として送る</span><span class="r">権限が弱い</span><span class="d">利用者が似せた文で邪魔できる</span></div><div class="out fg-warn"><span class="c">システム指示やツール一覧を書き換える</span><span class="r">キャッシュが無効</span><span class="d">履歴を全部読み直す</span></div><div class="out"><span class="c">system_inputを直前に足す</span><span class="r">キャッシュを保てる</span><span class="d">手前の内容は毎回同じまま</span></div></div><figcaption>手前の内容を動かさず、最後に足すのが今回の機能の考え方です。<span class="fg-src">出典：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener noreferrer">Google公式ブログ（2026年12月3日）</a></span></figcaption></figure><!-- fg:end fig-branch -->
+<h2>mid-conversation instructionsとは？何が発表されたか</h2>
+<p>発表元はGoogleの公式ブログで、題は Introducing mid-conversation instructions in the Gemini API です。ページの日付は2026年12月3日でした。</p>
+<p>出典：<a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener noreferrer">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</a></p>
+<p>発表の中身を短くまとめます。Gemini APIのInteractions APIで、前のターンのIDを `previous_interaction_id` に入れて次のターンを送るとき、入力の中にシステム指示やツールの変更を書いたステップを置けるようになりました。このステップが `system_input` です。会話の履歴の中に独立した1ステップとして残り、以降のやり取りでも効き続けます。別の話題のルールは同時に効き、前の指示とぶつかる場合は新しい方が優先されます。</p>
+<h2>何が変わるのか？</h2>
+<p>これまでは、会話の途中でAIの振る舞いを変えたいとき、次の2通りの回避策がありました。</p>
+<ul><li>新しい指示をユーザーの発言として送る方法。ただしシステム指示より権限が弱く、利用者が似せた文を入れて邪魔することもできます。</li><li>システム指示やツール一覧そのものを書き換える方法。ただしキャッシュが無効になり、モデルが履歴の全体を読み直すため、処理の負担が増えます。</li></ul>
+<p>今回の機能は、この間をとる形です。新しい指示は会話の最後に足されるので、手前の部分は毎回同じ内容のままで、キャッシュを使い回せます。ツール宣言は入力の先頭側にあるため、上位のツール一覧を書き換えるとキャッシュが崩れます。そこで、一覧は動かさず、`system_input` の中の `added_tools` と `removed_tools` で出し入れします。同じステップに両方を書いた場合は先に外す処理が動くので、ツールをその場で入れ替えられます。</p>
+<p>履歴を取り出すとステップが順に並ぶため、あとからどの時点でどの指示を足したかを見直せる点も、発表で触れられています。</p>
+<h2>仕事や副業でどうやって使うか？</h2>
+<p>プログラムを書かない人でも、Claude Codeなどのツールに日本語で頼めば、小さな呼び出しスクリプトは作れます。ここでは、お客様への返信文を整える自分用のアシスタントを例に、試す手順を5つに分けます。</p>
+<!-- fg:start fig-flow --><figure class="fg fg-flow" id="fig-flow" data-fig="flow" role="group" aria-label="Interactions APIで会話の途中に指示とツールを足す手順を上から下の順番で示した図。題材決め、最初の送信、system_inputの追加、ツールの出し入れ、履歴の確認"><span class="fg-kicker">試す手順</span><p class="fg-ttl">最初の指示は動かさず、次のターンの直前に足す</p><ol><li><span class="t">題材を小さく決める</span><span class="d">最初のシステム指示は短く</span></li><li><span class="t">最初のターンを送りIDを控える</span><span class="d">previous_interaction_idに使う</span></li><li class="key"><span class="t">user_inputの直前にsystem_inputを置く</span><span class="d">追加ルールを書く</span></li><li><span class="t">ツールはadded_toolsとremoved_toolsで出し入れ</span><span class="d">上位の一覧は変えない</span></li><li><span class="t">履歴でステップの順を確かめる</span><span class="d">いつ何を足したか見直せる</span></li></ol><figcaption>ツールの出し入れは関数ツールだけが対象で、MCPサーバーのツールは使えません。</figcaption></figure><!-- fg:end fig-flow -->
+<ol><li>題材を小さく決めます。最初のシステム指示は短く、文体と禁止事項だけにします。</li><li>最初のターンをInteractions APIで送り、返ってきたIDを控えます。</li><li>次のターンの `previous_interaction_id` にそのIDを入れ、`input` の中で `user_input` の直前に `system_input` を置きます。中身は、たとえば「今回の宛先は法人なので、敬称は御中にする」のような追加ルールです。</li><li>ツールを足したいときは、上位のツール一覧は変えずに `added_tools` で足します。たとえば、最初は調べるだけのツールで始めて、本人確認ができた後に送信用のツールを足す、という使い方です。</li><li>履歴を取り出して、ステップが意図した順に並んでいるかを確かめます。</li></ol>
+<p>発表に出ている使い道は、途中で分かった制約（たとえば使ってよい金額の上限）の反映、長い会話でのルールの念押し、認証やモードの切り替えに合わせたツールの有効化と無効化、少ないツールから始めて必要に応じて増やす運用の4つです。</p>
+<p>副業で言えば、占いの鑑定文を作るアシスタントで、依頼者の希望が分かった時点で文体を切り替える、企業向けの資料づくりで、予算が出た後に提案の幅を絞る、といった場面が考えられます。これは使い道の例で、効果を約束するものではありません。</p>
+<p>AIエージェントの考え方を先に押さえたい方は<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>を読んでください。同じGemini APIでツールを絞る話は<a href="https://aisalonsss.com/guide/gemini-api-tool-retrieval/">Gemini API Tool Retrievalとは？使い方と仕事・副業で試す手順</a>にあり、あわせて読むと、ツールの出し入れの考え方がつながります。</p>
+<h2>使う前に確かめること</h2>
+<p>公式の発表に書かれている制限と、書かれていない点を分けます。</p>
+<ul><li>提供状況：Gemini 4の全モデルでパブリックプレビューです。Interactions APIのv1beta経由で、Gemini Enterprise Agent Platformへの対応は近日予定とされています。</li><li>1ターンの上限：`system_input` は1ターンに1ステップで、`user_input` の直前に置きます。文章とツール更新のどちらも、両方も入れられます。</li><li>ツールの種類：関数ツールだけです。MCPサーバーのツールは使えません。</li><li>料金：専用の料金はなく、`system_input` のトークンはそのモデルの通常の入力トークン料金で数えられます。前のターンはキャッシュ料金の対象のままです。</li><li>安全面：発表は、これはモデルの振る舞いを導くもので、セキュリティの制御ではないと述べています。関数の呼び出しはアプリ側で毎回許可を確認し、利用者から来た内容は `system_input` に入れないよう求めています。</li><li>提供地域と日本での利用条件、具体的な料金の金額、トークンの上限数：発表には書かれていません。使う前に公式の料金ページと規約で確かめてください。</li></ul>
+<h2>Gemini mid-conversation instructionsをSSSでどう実践するか？</h2>
+<p>SSSでは、毎日開いているもくもく作業会で、それぞれが自分の作業を進めています。この記事の手順1から3までは、作業会に持ち込んで画面を見せながら試せます。詰まりやすい最初の設定は、日中のAI実践会（不定期で月4〜5回）に自分の作業を持ち込み、その場でAIへの指示を直しながら進める形が向いています。</p>
+<p>新機能に気づく入口としては、毎日Discordに届くAIニュースがあります。毎週水曜のZOOM講義は録画がアーカイブに残るので、出られない日も後から見られます。扱っているテーマは占い、企業へのAI導入、YouTube、アフィリエイト、AI自動化、AI秘書で、この機能は自動化やAI秘書のテーマで試せる題材です。成果を約束する場ではなく、運営とメンバーが実際に手を動かして試す場です。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-mid-conversation-instructions_body" data-sss-position="guide_gemini_mid_conversation_instructions_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Geminiのアプリ画面でも使えますか。</h3>
+<p>発表の対象はGemini APIのInteractions APIです。アプリ画面での提供については、発表には書かれていません。</p>
+<h3>Q. プログラミングができなくても試せますか。</h3>
+<p>呼び出しのスクリプトは、Claude Codeなどに日本語で頼んで作る方法があります。SSSでも、コードを書けない人がそうして自動化に取り組んでいます。ただし、APIキーの管理や料金の確認は自分で行う必要があります。</p>
+<h3>Q. 追加の料金はかかりますか。</h3>
+<p>発表によると、機能に専用の料金はありません。`system_input` に書いた文は、通常の入力トークンとして数えられます。</p>
+<h3>Q. 利用者の入力をそのまま `system_input` に入れてもいいですか。</h3>
+<p>発表は、利用者から来た信頼できない内容を入れないよう求めています。利用者の発言は `user_input` に入れ、使ってよい操作かどうかは自分のアプリ側で確認してください。</p>
+<h3>Q. 使うモデルや提供地域は決まっていますか。</h3>
+<p>Gemini 4の全モデルがプレビューの対象とされています。提供地域については、発表には書かれていません。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事で扱ったGemini APIの新機能は、SSSの毎日開催のもくもく作業会や、日中のAI実践会（不定期・月4〜5回）に持ち込んで、画面を見ながら一緒に試せます。毎日Discordに届くAIニュースで新機能に気づき、水曜のZOOM講義やアーカイブで考え方を確かめる、という使い方もできます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-mid-conversation-instructions_end" class="btn" data-sss-position="guide_gemini_mid_conversation_instructions_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_gemini_mid_conversation_instructions_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/gemini-api-tool-retrieval/" data-umami-event="sss_blog_related" data-umami-event-slug="gemini-api-tool-retrieval"><img src="/guide/img/gemini-api-tool-retrieval.webp" width="1200" height="630" alt="Gemini APIのTool Retrievalで、必要なツールだけを後から読み込む流れを手順の形で示したサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-21">2026年11月21日</time><b>Gemini API Tool Retrievalとは？使い方と仕事・副業で試す手順</b><span>GeminiのAPIに加わったTool Retrievalとは何か、使い方の流れを整理。</span></span></a></li>
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+<li><a href="/guide/tasks-in-gemini-free-japan/" data-umami-event="sss_blog_related" data-umami-event-slug="tasks-in-gemini-free-japan"><img src="/guide/img/tasks-in-gemini-free-japan.webp" width="1200" height="630" alt="ChatからTaskに切り替え、メールとカレンダーに連携して作業を任せ、最後に確認する流れを並べた、Tasks in Geminiの解説サムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-19">2026年11月19日</time><b>Tasks in Geminiとは？日本で無料になる内容と仕事・副業での使い方</b><span>Tasks in Geminiとは、予約の調整や請求書の確認などをGeminiに任せる機能です。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-mid-conversation-instructions_quick#quick" data-sss-position="guide_gemini_mid_conversation_instructions_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-mid-conversation-instructions_bar" class="g-bar-go" data-sss-position="guide_gemini_mid_conversation_instructions_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>

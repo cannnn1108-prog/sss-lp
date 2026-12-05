@@ -88,5 +88,8 @@
  },
  "sss-wednesday-zoom-archive": {
   "alt": "月曜から日曜の帯のうち、水曜だけに印を付けて、水曜のZOOM講義と録画アーカイブを示したサムネイル"
+ },
+ "gemini-mid-conversation-instructions": {
+  "alt": "Gemini APIで会話の途中に指示とツールを足す手順を、最初の指示からキャッシュ維持、履歴確認まで順に並べたサムネイル"
  }
 }
