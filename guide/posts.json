@@ -1,5 +1,15 @@
 [
  {
+  "slug": "online-salon-taikai-houhou",
+  "url": "https://aisalonsss.com/guide/online-salon-taikai-houhou/",
+  "title": "オンラインサロンの退会方法と、できないときの確かめ方",
+  "lead": "オンラインサロンの退会方法を、規約の確認、解約手続き、記録の保存、請求の確認の順に整理します。",
+  "date": "2026-12-08",
+  "thumb": "/guide/img/online-salon-taikai-houhou.webp",
+  "thumbAlt": "支払い先、解約条件、手続き、記録の保存、請求の確認の順に並べた、オンラインサロン退会の手順の図",
+  "og": "https://aisalonsss.com/guide/img/online-salon-taikai-houhou-og.jpg"
+ },
+ {
   "slug": "copilot-server-to-server-auth",
   "url": "https://aisalonsss.com/guide/copilot-server-to-server-auth/",
   "title": "Copilot server-to-server認証とは？仕組みと確かめる点",

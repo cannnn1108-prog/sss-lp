@@ -94,5 +94,8 @@
  },
  "copilot-server-to-server-auth": {
   "alt": "Copilot SDK、短命トークン、組織に請求、予算の確認の順に並べた、server-to-server認証の解説のサムネイル"
+ },
+ "online-salon-taikai-houhou": {
+  "alt": "支払い先、解約条件、手続き、記録の保存、請求の確認の順に並べた、オンラインサロン退会の手順の図"
  }
 }
