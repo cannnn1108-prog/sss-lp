@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [Copilot server-to-server認証とは？仕組みと確かめる点](https://aisalonsss.com/guide/copilot-server-to-server-auth/)：Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。2026年12月の一般提供の内容、請求と管理の扱い、試す前に確かめる点を公式の発表をもとに整理します。（公開 2026-12-08）
 - [Gemini mid-conversation instructionsとは？使い方](https://aisalonsss.com/guide/gemini-mid-conversation-instructions/)：Gemini APIのmid-conversation instructionsとは何か、使い方を整理。会話の途中で指示やツールを変えてもキャッシュが保たれる仕組みと、仕事・副業で試す手順、使う前の注意を公式発表で確かめました。（公開 2026-12-06）
 - [SSSの水曜ZOOM講義とアーカイブの使い方：出られない日の追い方](https://aisalonsss.com/guide/sss-wednesday-zoom-archive/)：SSSの水曜ZOOM講義に当日出られない人向けに、録画アーカイブで後から追う手順を運営が解説。講義の位置づけ、見る順番、作業会や実践会との組み合わせ方をまとめました。（公開 2026-12-05）
 - [Copilot connectorsとは？17サービス追加の使い方と試す手順](https://aisalonsss.com/guide/copilot-connectors-guide/)：Copilot connectorsとは何か、使い方と仕事・副業で試す手順を整理。2026年12月3日の発表で17サービスが加わった接続の内容と、管理者設定など使う前に確かめる点、読み取りから始める進め方を書きます。（公開 2026-12-05）

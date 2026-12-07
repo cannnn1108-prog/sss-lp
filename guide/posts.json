@@ -1,5 +1,15 @@
 [
  {
+  "slug": "copilot-server-to-server-auth",
+  "url": "https://aisalonsss.com/guide/copilot-server-to-server-auth/",
+  "title": "Copilot server-to-server認証とは？仕組みと確かめる点",
+  "lead": "Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。",
+  "date": "2026-12-08",
+  "thumb": "/guide/img/copilot-server-to-server-auth.webp",
+  "thumbAlt": "Copilot SDK、短命トークン、組織に請求、予算の確認の順に並べた、server-to-server認証の解説のサムネイル",
+  "og": "https://aisalonsss.com/guide/img/copilot-server-to-server-auth-og.jpg"
+ },
+ {
   "slug": "gemini-mid-conversation-instructions",
   "url": "https://aisalonsss.com/guide/gemini-mid-conversation-instructions/",
   "title": "Gemini mid-conversation instructionsとは？使い方",

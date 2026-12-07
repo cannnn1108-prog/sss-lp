@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Copilot server-to-server認証とは？仕組みと確かめる点｜SSS</title>
+<meta name="description" content="Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。2026年12月の一般提供の内容、請求と管理の扱い、試す前に確かめる点を公式の発表をもとに整理します。">
+<link rel="canonical" href="https://aisalonsss.com/guide/copilot-server-to-server-auth/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Copilot server-to-server認証とは？仕組みと確かめる点｜SSS">
+<meta property="og:description" content="Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。2026年12月の一般提供の内容、請求と管理の扱い、試す前に確かめる点を公式の発表をもとに整理します。">
+<meta property="og:url" content="https://aisalonsss.com/guide/copilot-server-to-server-auth/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/copilot-server-to-server-auth-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Copilot server-to-server認証とは？仕組みと確かめる点｜SSS">
+<meta name="twitter:description" content="Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。2026年12月の一般提供の内容、請求と管理の扱い、試す前に確かめる点を公式の発表をもとに整理します。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/copilot-server-to-server-auth-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/copilot-server-to-server-auth/#article",
+   "headline": "Copilot server-to-server認証とは？仕組みと確かめる点",
+   "description": "Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。2026年12月の一般提供の内容、請求と管理の扱い、試す前に確かめる点を公式の発表をもとに整理します。",
+   "datePublished": "2026-12-08",
+   "dateModified": "2026-12-08",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/copilot-server-to-server-auth-og.jpg",
+   "keywords": "Copilot server-to-server認証 とは",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/copilot-server-to-server-auth/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/copilot-server-to-server-auth/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Copilot server-to-server認証とは？仕組みと確かめる点",
+     "item": "https://aisalonsss.com/guide/copilot-server-to-server-auth/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/copilot-server-to-server-auth/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "サインインした利用者がいなくても動かせますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表では、サインインした利用者の認証情報を使わずに、組織の代わりにリクエストを送れると説明されています。対象は、Copilot SDKで作るサービスやエージェントです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "利用分は誰に請求されますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "GitHub Appを入れた組織に帰属し、その組織に請求されます。組織の予算と支出の管理も適用されます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "公開プレビューから使っていた場合は、何か直しますか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表では、公開プレビューをすでに使っている場合、変更は必要ないと案内されています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "アプリからの利用を止めるには、どうすればよいですか？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "アプリを一時停止するか、アンインストールします。どのアプリが使っているかは、組織の所有者がAI利用状況のCSVレポートで確認できます。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-server-to-server-auth_header" class="nav-sss" data-sss-position="guide_copilot_server_to_server_auth_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Copilot server-to-server認証とは？仕組みと確かめる点</h1>
+<p class="g-meta"><time datetime="2026-12-08">2026年12月8日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/copilot-server-to-server-auth.webp" width="1200" height="630" alt="Copilot SDK、短命トークン、組織に請求、予算の確認の順に並べた、server-to-server認証の解説のサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Copilot server-to-server認証とは、サインインした利用者の認証情報を使わずに、組織の代わりにGitHub Copilotへリクエストを送れる認証の方法です。Copilot SDKで作ったサービスやエージェントが、有効期間の短いGitHub Appのインストールトークンを使います。GitHubは2026年12月3日に、この機能の一般提供を発表しました。</p>
+<ul><li>対象は、Copilot SDKで作るサービスやエージェントです</li><li>利用分は、GitHub Appを入れた組織のものとして記録され、請求されます</li><li>組織のモデルの方針、予算、支出の管理は引き続き適用されます</li><li>組織の所有者は、アプリを一時停止するかアンインストールして利用を止められます</li><li>公開プレビューから使っている人は、変更の必要がないと案内されています</li></ul>
+<p class="g-sss-top"><span>SSSでは、AI自動化をテーマの1つに扱い、毎日開催のもくもく作業会で手を動かせます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-server-to-server-auth_top" class="g-sss-top-a" data-sss-position="guide_copilot_server_to_server_auth_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-overview --><figure class="fg fg-flow" id="fig-overview" data-fig="flow" role="group" aria-label="自作のサービスが期限つきのトークンを使ってCopilotを呼び出し、利用分が組織に請求されるまでの順番を示した図"><span class="fg-kicker">全体の流れ</span><p class="fg-ttl">組織の代わりにCopilotを呼び、請求も組織になる</p><ol><li><span class="t">サービスを作る</span><span class="d">Copilot SDKを使う</span></li><li class="key"><span class="t">期限つきのトークンを使う</span><span class="d">GitHub Appのインストールトークン</span></li><li><span class="t">Copilotを呼び出す</span><span class="d">組織の代わりにリクエスト</span></li><li><span class="t">組織に請求される</span><span class="d">予算と支出の管理が適用される</span></li></ol><figcaption>名義も請求も組織になるので、先に組織の設定と予算を確かめます。</figcaption></figure><!-- fg:end fig-overview -->
+<h2>Copilot server-to-server認証で何が発表されたのか？</h2>
+<p>発表元はGitHubで、日付は2026年12月3日です。出典は<a href="https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/" target="_blank" rel="noopener noreferrer">GitHub Changelogの発表</a>です。</p>
+<p>内容は、10月に公開プレビューとして始まった認証の方法が、一般提供になったというものです。公開プレビューは正式な提供の前に試せる段階、一般提供は正式な機能として提供する段階を指します。</p>
+<!-- fg:start fig-history --><figure class="fg fg-time" id="fig-history" data-fig="time" role="group" aria-label="10月の公開プレビュー開始から、2026年12月3日の一般提供の発表までの時間の流れを示した図"><span class="fg-kicker">提供の段階</span><p class="fg-ttl">公開プレビューから一般提供へ進んだ</p><ol><li><span class="w"><span class="n">10</span>月</span><span class="t">公開プレビュー</span><span class="d">認証の方法が登場</span></li><li class="key"><span class="w"><span class="n">12</span>月<span class="n">3</span>日</span><span class="t">一般提供を発表</span><span class="d">プレビュー利用者は変更不要</span></li></ol><figcaption>すでに公開プレビューで使っている場合、変更は不要と案内されています。</figcaption></figure><!-- fg:end fig-history -->
+<p>言葉を簡単に整理します。Copilot SDKは、自分で作るプログラムからCopilotを呼び出すための開発キットです。GitHub Appは、権限を決めて組織に入れるアプリの仕組みです。インストールトークンは、組織に入れたアプリに対して発行される、期限つきの鍵にあたります。server-to-serverは、画面の前の人を介さず、プログラムの側からサービスへつなぐ形を指す言い方です。</p>
+<p>エージェントという言葉がまだ曖昧な方は、先に<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>を読むと、話がつかみやすくなります。</p>
+<h2>これまでの使い方と何が違うのか？</h2>
+<p>違いは、プログラムがCopilotを呼ぶときの名義です。サインインした人の認証情報を使う作りでは、プログラムの動きがその人のアカウントに結びつきます。今回の方法では、アプリを入れた組織の代わりにリクエストを送ります。</p>
+<p>ここからは運営の見方です。たとえば決まった時間に動く処理を担当者の認証情報で作ると、担当が替わったときに鍵の扱いを見直すことになります。組織の名義で動かせれば、仕組みと特定の担当者を切り分けて考えられます。誰の持ち物として動いているのかを、後から説明しやすくなる点も利点です。</p>
+<p>一方で、人の名義でなくなっても、人の役割がなくなるわけではありません。アプリを誰が管理し、結果を誰が読み、止めるかどうかを誰が決めるのかは、組織の中で決めておく必要があります。</p>
+<h2>請求と管理は誰が持つのか？</h2>
+<p>発表によると、利用分はアプリがインストールされた組織に帰属し、その組織に請求されます。組織で決めているモデルの方針、予算、支出の管理も、そのまま適用されます。</p>
+<p>管理の面では、組織の所有者がAI利用状況のCSVレポートで、アプリによる利用を確認できます。CSVは表計算ソフトで開ける形式のファイルです。アプリからの利用を止めたいときは、そのアプリを一時停止するか、アンインストールします。</p>
+<p>仕事の依頼で仕組みを作る場合は、どの組織にアプリを入れるのかを発注者と先に決めてください。入れた先が請求先になるため、試作を自分の側の組織で動かすのか、発注者の組織で動かすのかによって、費用を持つ人が変わります。止める権限を持つ人も、あわせて確認しておくと安心です。</p>
+<p>Copilotの請求まわりの別の変更は<a href="https://aisalonsss.com/guide/copilot-code-review-billing-change/">Copilot code reviewの料金は誰に？12月30日の変更</a>で扱っています。</p>
+<h2>どうやって試す準備をするか？</h2>
+<p>この記事では、画面の操作や設定値までは扱いません。発表のページには、Copilot SDKでの認証の手順と、組織のCopilotへのアプリの接続を管理する方法の案内があります。実際に設定するときは、発表からその案内をたどり、最新の内容を確かめてください。</p>
+<p>設定に入る前の準備として、運営は次の順番をおすすめします。</p>
+<ol><li>任せたい作業を1つ選び、何を読ませて何を出させるかを書きます</li><li>請求先になる組織と、その組織の所有者を確かめます</li><li>組織のモデルの方針と予算の設定を確かめます</li><li>結果を読む人と、利用を止める人を決めます</li><li>公式の案内に沿って、小さな範囲で動かします</li><li>利用状況のレポートを見て、想定した使われ方かを確かめます</li></ol>
+<p>最初の題材は、外に影響が出ない小さな作業が向いています。手順書の要約を作り、人が読んで確かめるだけの処理なら、間違いがあってもその場で気づけます。公開や送信、ファイルの書き換えは、最初の試しに含めないでください。</p>
+<h2>仕事や副業ではどう使うか？</h2>
+<p>向いているのは、GitHubの組織を持ち、決まった作業をプログラムで回したい小さな事業者や、開発を請け負う人です。次の使い道は発表に書かれた事例ではなく、運営が考えた例です。</p>
+<ul><li>社内の手順書が更新されたときに、変更点の要約の下書きを作る</li><li>届いた不具合の報告を読み、分類の案を出す</li><li>納品前のリポジトリで、説明書に足りない項目を洗い出す</li></ul>
+<p>どれも、AIの出力は下書きや案として扱い、人が確かめてから使う形にします。顧客の情報を扱う場合は、渡してよい範囲を契約と社内の決まりで先に確認してください。</p>
+<p>プログラムを書かずに自動化を始めたい方には、この認証は最初の一歩には向きません。入口の考え方は<a href="https://aisalonsss.com/guide/claude-code-beginner-first-automation/">Claude Code初心者の使い方</a>にまとめています。</p>
+<!-- fg:start fig-route --><figure class="fg fg-branch" id="fig-route" data-fig="branch" role="group" aria-label="Copilot SDKでサービスやエージェントを作るかどうかによって、次に確かめることが分かれることを示した図"><span class="fg-kicker">自分に関係するか</span><p class="fg-ttl">プログラムを作るかどうかで、次の一歩が分かれる</p><div class="q">Copilot SDKでサービスやエージェントを作りますか？</div><div class="outs o2"><div class="out"><span class="c">作る</span><span class="r">請求先の組織と予算を確かめる</span><span class="d">公式の案内に沿って小さく試す</span></div><div class="out"><span class="c">作らない</span><span class="r">最初の一歩には向かない</span><span class="d">身近な作業の自動化から考える</span></div></div><figcaption>対象はCopilot SDKで作るサービスやエージェントです。</figcaption></figure><!-- fg:end fig-route -->
+<h2>使う前に何を確かめるか？</h2>
+<p>発表で分かることと、この記事では確かめていないことを分けて並べます。</p>
+<ul><li><strong>提供の段階</strong>：発表では一般提供とされています</li><li><strong>請求先</strong>：アプリを入れた組織です</li><li><strong>管理</strong>：組織の方針と予算が適用され、一時停止やアンインストールで利用を止められます</li><li><strong>料金の中身</strong>：単価や、利用量ごとの金額は、この記事では確かめていません</li><li><strong>条件</strong>：必要なCopilotのプラン、対象になるアカウントの種類、提供の地域も、この記事では確かめていません</li></ul>
+<p>確かめていない項目は、使えるとも使えないとも判断できません。導入を決める前に、公式の案内と自分の組織の設定画面で確認してください。</p>
+<h2>このテーマをSSSでどう実践するか？</h2>
+<p>SSSは、AI自動化を扱っているテーマの1つにしています。この記事の内容を試すなら、いきなり認証の設定に入るより、任せたい作業を1つ書き出すところから始められます。何を読ませ、何を出させ、誰が確かめるかを短くまとめたメモは、毎日開催のもくもく作業会で手を動かしながら整えられます。</p>
+<p>設定でつまずいた所や、AIへの指示の直し方は、日中のAI実践会（不定期・月4〜5回）に持ち込めます。作業会のように一緒に手を動かしながら、その場で改善していく会です。画面を見せるときは、トークンや顧客の情報が映らないようにしてください。</p>
+<p>毎日のAIニュースで新しい発表に触れ、毎週水曜のZOOM講義や講義アーカイブも合わせて使えます。料金は月額2,980円（税込）で、いつでも解約できます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-server-to-server-auth_body" data-sss-position="guide_copilot_server_to_server_auth_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. サインインした利用者がいなくても動かせますか？</h3>
+<p>発表では、サインインした利用者の認証情報を使わずに、組織の代わりにリクエストを送れると説明されています。対象は、Copilot SDKで作るサービスやエージェントです。</p>
+<h3>Q. 利用分は誰に請求されますか？</h3>
+<p>GitHub Appを入れた組織に帰属し、その組織に請求されます。組織の予算と支出の管理も適用されます。</p>
+<h3>Q. 公開プレビューから使っていた場合は、何か直しますか？</h3>
+<p>発表では、公開プレビューをすでに使っている場合、変更は必要ないと案内されています。</p>
+<h3>Q. アプリからの利用を止めるには、どうすればよいですか？</h3>
+<p>アプリを一時停止するか、アンインストールします。どのアプリが使っているかは、組織の所有者がAI利用状況のCSVレポートで確認できます。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>Copilotの認証のように、自動化の話は自分の作業に当てはめると疑問が出てきます。SSSには毎日開催のもくもく作業会と、その場で改善していく日中のAI実践会（不定期・月4〜5回）があります。任せたい作業の整理や、つまずいた所を持ち込めます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-server-to-server-auth_end" class="btn" data-sss-position="guide_copilot_server_to_server_auth_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_copilot_server_to_server_auth_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/copilot-code-review-billing-change/" data-umami-event="sss_blog_related" data-umami-event-slug="copilot-code-review-billing-change"><img src="/guide/img/copilot-code-review-billing-change.webp" width="1200" height="630" alt="Copilot code reviewの請求先を、プラン確認、設定画面、選択、保存、共有の順に確かめることを示すサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>Copilot code reviewの料金は誰に？12月30日の変更</b><span>Copilot code reviewの料金は、請求先を選んでいない組織では2026年12月30日から組織への請求に変わります。</span></span></a></li>
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+<li><a href="/guide/claude-code-beginner-first-automation/" data-umami-event="sss_blog_related" data-umami-event-slug="claude-code-beginner-first-automation"><img src="/guide/img/claude-code-beginner-first-automation.webp" width="1200" height="630" alt="Claude Codeを入れてから、起動、ログイン、読むだけの質問、小さな作業の依頼まで進む順番を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-19">2026年11月19日</time><b>Claude Code初心者の使い方：非エンジニアが最初の自動化に進む手順</b><span>Claude Codeを初心者の非エンジニアが始める手順を、公式ドキュメントで確かめてまとめました。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-server-to-server-auth_quick#quick" data-sss-position="guide_copilot_server_to_server_auth_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-server-to-server-auth_bar" class="g-bar-go" data-sss-position="guide_copilot_server_to_server_auth_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
