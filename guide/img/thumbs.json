@@ -97,5 +97,8 @@
  },
  "online-salon-taikai-houhou": {
   "alt": "支払い先、解約条件、手続き、記録の保存、請求の確認の順に並べた、オンラインサロン退会の手順の図"
+ },
+ "ai-evaluation-intensive": {
+  "alt": "GoogleとKaggleのAIエージェント評価の無料講座を紹介するカード形式のサムネイル"
  }
 }
