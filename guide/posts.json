@@ -1,5 +1,15 @@
 [
  {
+  "slug": "seisei-ai-tsukaikata",
+  "url": "https://aisalonsss.com/guide/seisei-ai-tsukaikata/",
+  "title": "生成AIの使い方：初めて使う人が仕事で試すまでの手順と注意点",
+  "lead": "生成AIの使い方を、作業を1つ決める、規約を読む、入力する、答えを確かめる、直して残す、の順で整理。",
+  "date": "2026-12-11",
+  "thumb": "/guide/img/seisei-ai-tsukaikata.webp",
+  "thumbAlt": "生成AIの使い方を、作業を決める、規約を読む、指示を書く、答えを確かめる、指示を残すの順に並べたサムネイル",
+  "og": "https://aisalonsss.com/guide/img/seisei-ai-tsukaikata-og.jpg"
+ },
+ {
   "slug": "ai-fukugyo-shoshinsha-hon-erabikata",
   "url": "https://aisalonsss.com/guide/ai-fukugyo-shoshinsha-hon-erabikata/",
   "title": "AI副業初心者の本の選び方：読む前に確かめる点と手を動かす順番",
