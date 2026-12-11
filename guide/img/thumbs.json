@@ -109,5 +109,8 @@
  },
  "seisei-ai-tsukaikata": {
   "alt": "生成AIの使い方を、作業を決める、規約を読む、指示を書く、答えを確かめる、指示を残すの順に並べたサムネイル"
+ },
+ "google-search-live-visual-responses": {
+  "alt": "Googleが2026年12月10日に発表したSearch Liveの画面の回答を、声で質問して手順や比較を画面で読む流れで紹介するサムネイル"
  }
 }
