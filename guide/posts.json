@@ -1,5 +1,15 @@
 [
  {
+  "slug": "gpt-6-3-astra-guide",
+  "url": "https://aisalonsss.com/guide/gpt-6-3-astra-guide/",
+  "title": "GPT-6.3 Astraとは？使い方と仕事・副業で試す手順",
+  "lead": "OpenAIが2026年12月に発表したGPT-6.3 Astraとは何かを、公式の発表から整理します。",
+  "date": "2026-12-13",
+  "thumb": "/guide/img/gpt-6-3-astra-guide.webp",
+  "thumbAlt": "GPT-6.3 Astraを試す5つの手順を順に並べた図。使えるか確認し、作業を選び、同じ依頼を両方に出して記録し、使い分けを決める。",
+  "og": "https://aisalonsss.com/guide/img/gpt-6-3-astra-guide-og.jpg"
+ },
+ {
   "slug": "sss-ai-news-yomikata",
   "url": "https://aisalonsss.com/guide/sss-ai-news-yomikata/",
   "title": "SSSのAIニュースの読み方：毎日Discordに届く情報を作業に持ち帰る",
