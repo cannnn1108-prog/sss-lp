@@ -1,5 +1,15 @@
 [
  {
+  "slug": "claude-tsukaikata-shoshinsha",
+  "url": "https://aisalonsss.com/guide/claude-tsukaikata-shoshinsha/",
+  "title": "Claudeの使い方を初心者向けに解説。架空のメモからメールを下書きする",
+  "lead": "Claudeの使い方を初心者向けに解説します。",
+  "date": "2026-12-14",
+  "thumb": "/guide/img/claude-tsukaikata-shoshinsha.webp",
+  "thumbAlt": "架空の業務メモからClaudeでメールを下書きし、日程や約束を確認する流れ",
+  "og": "https://aisalonsss.com/guide/img/claude-tsukaikata-shoshinsha-og.jpg"
+ },
+ {
   "slug": "synthid-detector-image-check",
   "url": "https://aisalonsss.com/guide/synthid-detector-image-check/",
   "title": "SynthID Detectorとは？納品画像の来歴を確認する使い方",

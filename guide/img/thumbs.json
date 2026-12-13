@@ -124,5 +124,8 @@
  },
  "synthid-detector-image-check": {
   "alt": "元画像の透かしと編集履歴を調べて入稿メモに残す手順を示した図"
+ },
+ "claude-tsukaikata-shoshinsha": {
+  "alt": "架空の業務メモからClaudeでメールを下書きし、日程や約束を確認する流れ"
  }
 }
