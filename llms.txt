@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [SynthID Detectorとは？納品画像の来歴を確認する使い方](https://aisalonsss.com/guide/synthid-detector-image-check/)：SynthID Detectorとは、画像や動画などからAIの透かしや作成・編集の記録を調べるツールです。Googleの発表で加わったC2PAへの対応を整理し、バナー制作やブログ運営で、検出結果をどう読み、入稿前に何を確認するかを手順で紹介します。（公開 2026-12-14）
 - [ChatGPTの使い方：初心者が初日に試す手順と、先に確かめる設定](https://aisalonsss.com/guide/chatgpt-tsukaikata-shoshinsha/)：ChatGPTの使い方を初心者向けに整理しました。公式ヘルプをもとに、登録から最初の頼み方、入力前に確かめる学習設定と一時チャット、つまずきやすい所までをSSS運営が順に説明します。（公開 2026-12-13）
 - [GPT-6.3 Astraとは？使い方と仕事・副業で試す手順](https://aisalonsss.com/guide/gpt-6-3-astra-guide/)：OpenAIが2026年12月に発表したGPT-6.3 Astraとは何かを、公式の発表から整理します。何が変わったか、ChatGPTやCodexでの使い方、仕事や副業で試す手順、利用量や料金で確かめる点までまとめました。（公開 2026-12-13）
 - [SSSのAIニュースの読み方：毎日Discordに届く情報を作業に持ち帰る](https://aisalonsss.com/guide/sss-ai-news-yomikata/)：SSSのAIニュースは毎日Discordに届きます。流れの速い情報に追われず、自分の作業に持ち帰って試すための読み方と、もくもく作業会・日中のAI実践会・水曜のZOOM講義での試し方を、運営が場の実際に沿って書きました。（公開 2026-12-12）

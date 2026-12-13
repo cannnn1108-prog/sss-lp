@@ -121,5 +121,8 @@
  },
  "chatgpt-tsukaikata-shoshinsha": {
   "alt": "ChatGPTを初めて使う人向けに、登録、設定の確認、小さな頼みごと、答えの確認、直しの依頼の順を並べた手順の絵"
+ },
+ "synthid-detector-image-check": {
+  "alt": "元画像の透かしと編集履歴を調べて入稿メモに残す手順を示した図"
  }
 }

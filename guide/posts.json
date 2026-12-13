@@ -1,5 +1,15 @@
 [
  {
+  "slug": "synthid-detector-image-check",
+  "url": "https://aisalonsss.com/guide/synthid-detector-image-check/",
+  "title": "SynthID Detectorとは？納品画像の来歴を確認する使い方",
+  "lead": "SynthID Detectorとは、画像や動画などからAIの透かしや作成・編集の記録を調べるツールです。",
+  "date": "2026-12-14",
+  "thumb": "/guide/img/synthid-detector-image-check.webp",
+  "thumbAlt": "元画像の透かしと編集履歴を調べて入稿メモに残す手順を示した図",
+  "og": "https://aisalonsss.com/guide/img/synthid-detector-image-check-og.jpg"
+ },
+ {
   "slug": "chatgpt-tsukaikata-shoshinsha",
   "url": "https://aisalonsss.com/guide/chatgpt-tsukaikata-shoshinsha/",
   "title": "ChatGPTの使い方：初心者が初日に試す手順と、先に確かめる設定",
