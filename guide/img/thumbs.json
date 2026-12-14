@@ -130,5 +130,8 @@
  },
  "copilot-decision-models-triage": {
   "alt": "Copilot decision modelsで、はい・いいえ、選択式、点数づけの仕分けを試す手順を並べたサムネイル"
+ },
+ "gemini-tsukaikata-sumaho": {
+  "alt": "Geminiをスマホで始める順番を、ログイン、アプリを開く、文字で質問、声で質問、写真を添付の手順で並べたサムネイル"
  }
 }

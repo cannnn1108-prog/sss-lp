@@ -1,5 +1,15 @@
 [
  {
+  "slug": "gemini-tsukaikata-sumaho",
+  "url": "https://aisalonsss.com/guide/gemini-tsukaikata-sumaho/",
+  "title": "Geminiの使い方：スマホで始める手順と、公式ヘルプで先に確かめる点",
+  "lead": "gemini 使い方 スマホで調べる人向けに、Googleの公式ヘルプで確認できる始め方を整理。",
+  "date": "2026-12-15",
+  "thumb": "/guide/img/gemini-tsukaikata-sumaho.webp",
+  "thumbAlt": "Geminiをスマホで始める順番を、ログイン、アプリを開く、文字で質問、声で質問、写真を添付の手順で並べたサムネイル",
+  "og": "https://aisalonsss.com/guide/img/gemini-tsukaikata-sumaho-og.jpg"
+ },
+ {
   "slug": "copilot-decision-models-triage",
   "url": "https://aisalonsss.com/guide/copilot-decision-models-triage/",
   "title": "Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す",
