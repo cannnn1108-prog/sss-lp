@@ -1,5 +1,15 @@
 [
  {
+  "slug": "copilot-decision-models-triage",
+  "url": "https://aisalonsss.com/guide/copilot-decision-models-triage/",
+  "title": "Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す",
+  "lead": "Copilot decision modelsは、はい・いいえや選択式の質問に答えの確率つきで返すモデルです。",
+  "date": "2026-12-15",
+  "thumb": "/guide/img/copilot-decision-models-triage.webp",
+  "thumbAlt": "Copilot decision modelsで、はい・いいえ、選択式、点数づけの仕分けを試す手順を並べたサムネイル",
+  "og": "https://aisalonsss.com/guide/img/copilot-decision-models-triage-og.jpg"
+ },
+ {
   "slug": "claude-tsukaikata-shoshinsha",
   "url": "https://aisalonsss.com/guide/claude-tsukaikata-shoshinsha/",
   "title": "Claudeの使い方を初心者向けに解説。架空のメモからメールを下書きする",

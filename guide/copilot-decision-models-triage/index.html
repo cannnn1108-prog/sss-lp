@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す｜SSS</title>
+<meta name="description" content="Copilot decision modelsは、はい・いいえや選択式の質問に答えの確率つきで返すモデルです。2026年12月12日に公開プレビューで発表された仕分けの仕組みを、問い合わせ対応に当てはめて確かめます。">
+<link rel="canonical" href="https://aisalonsss.com/guide/copilot-decision-models-triage/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す｜SSS">
+<meta property="og:description" content="Copilot decision modelsは、はい・いいえや選択式の質問に答えの確率つきで返すモデルです。2026年12月12日に公開プレビューで発表された仕分けの仕組みを、問い合わせ対応に当てはめて確かめます。">
+<meta property="og:url" content="https://aisalonsss.com/guide/copilot-decision-models-triage/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/copilot-decision-models-triage-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す｜SSS">
+<meta name="twitter:description" content="Copilot decision modelsは、はい・いいえや選択式の質問に答えの確率つきで返すモデルです。2026年12月12日に公開プレビューで発表された仕分けの仕組みを、問い合わせ対応に当てはめて確かめます。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/copilot-decision-models-triage-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/copilot-decision-models-triage/#article",
+   "headline": "Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す",
+   "description": "Copilot decision modelsは、はい・いいえや選択式の質問に答えの確率つきで返すモデルです。2026年12月12日に公開プレビューで発表された仕分けの仕組みを、問い合わせ対応に当てはめて確かめます。",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/copilot-decision-models-triage-og.jpg",
+   "keywords": "Copilot decision models 仕分け／Copilot decision models 確率",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/copilot-decision-models-triage/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/copilot-decision-models-triage/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す",
+     "item": "https://aisalonsss.com/guide/copilot-decision-models-triage/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/copilot-decision-models-triage/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Copilot decision modelsの仕分けは、普通のチャットと何が違いますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "チャットは文章で頼んで文章で返ってきます。decision modelsは、はい・いいえ、選択肢、点数のような決まった形の質問に答える専用のモデルです。1回の処理で、それぞれの答えの確率が返ります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Copilot decision modelsの確率つき判定は、プログラムが書けないと無理ですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表では、Copilot SDKかコマンドラインでの利用が前提です。画面のモデル選択には出ません。プログラムに慣れていない場合は、先にClaude Codeのような道具で小さな自動化を作って、考え方に慣れる方法があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "無料のプランでも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表には、すべてのGitHub Copilotのプラン向けと書かれています。ただし、料金や使える回数の上限は書かれていません。自分のアカウントで使えるかどうかは、実際に確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "日本でも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "提供の地域については、発表には書かれていません。GitHubの公式の更新情報と、自分のアカウントの画面で確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "判定の結果は、そのまま信じてよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "確率が返るのは、迷っているものを見つけやすくするためです。外れることはあります。最初は人が結果を確かめ、お金や契約に関わる判断は最後に人が見る形にしてください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-decision-models-triage_header" class="nav-sss" data-sss-position="guide_copilot_decision_models_triage_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す</h1>
+<p class="g-meta"><time datetime="2026-12-15">2026年12月15日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/copilot-decision-models-triage.webp" width="1200" height="630" alt="Copilot decision modelsで、はい・いいえ、選択式、点数づけの仕分けを試す手順を並べたサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Copilot decision modelsで仕分けをすると、「はい・いいえ」「選択肢から1つ」「点数をつける」といった決まった形の質問に、答えごとの確率つきで返事が得られます。2026年12月12日に公開プレビューとして発表されました。この記事では、問い合わせの仕分けを例に、確率を使って人が見る範囲を絞る考え方を整理します。</p>
+<ul><li>質問の形は、はい・いいえ、多肢選択、スコアリングの3種類です。</li><li>1回の処理で、各回答の確率が返ります。</li><li>Copilot SDKでも、Copilotのコマンドラインでも使えます。</li><li>発表では、すべてのGitHub Copilotのプランが対象と書かれています。</li><li>料金や上限の細かい数字は、発表には書かれていません。</li></ul>
+<p class="g-sss-top"><span>SSSでは、Copilotのような新しい機能を、毎日の作業会に持ち込んで一緒に試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-decision-models-triage_top" class="g-sss-top-a" data-sss-position="guide_copilot_decision_models_triage_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-wakare --><figure class="fg fg-branch" id="fig-wakare" data-fig="branch" role="group" aria-label="頼みたい作業の答えが、はい・いいえや選択肢で決まるか、文章での説明が要るかで、decision modelsと通常のチャットに分かれる図"><span class="fg-kicker">使い分けの分かれ道</span><p class="fg-ttl">答えの形が決まっている仕分けは、decision modelsに向く</p><div class="q">頼みたい作業の答えは、決まった形にできるか</div><div class="outs o2"><div class="out"><span class="c">はい・いいえ、選択肢、点数で決まる</span><span class="r">decision models</span><span class="d">1回の処理で各回答の確率が返る</span></div><div class="out"><span class="c">理由や文章の説明が要る</span><span class="r">通常のチャット</span><span class="d">文章で頼み、文章で受け取る</span></div></div><figcaption>まず質問を、答えが決まった形に直せるかどうかで考えます。</figcaption></figure><!-- fg:end fig-wakare -->
+<h2>何が発表されたか？</h2>
+<p>発表元はGitHubの公式の更新情報（GitHub Changelog）で、日付は2026年12月12日です。題は「Decision models in GitHub Copilot」。出典は次のページです。</p>
+<p><a href="https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" target="_blank" rel="noopener noreferrer">https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/</a></p>
+<p>発表の中身を、自分の言葉で要点だけ書きます。</p>
+<ul><li>decision modelsは、構造化された質問に答えるモデルです。</li><li>質問の形は、はい・いいえ、多肢選択、スコアリングです。</li><li>1回の処理で、それぞれの答えの確率を返します。</li><li>想定されている使い方は、エージェントや自動化の流れの中での素早い分類や振り分けです。</li><li>例として、Issueを上の担当に上げるべきかの判定、ツールや手順の選択、出力の採点が挙がっています。</li><li>公開プレビューで、Copilot SDKとすべてのクライアントで使えます。</li><li>プログラムから呼ぶ使い方が前提で、画面のモデル選択には出ません。</li></ul>
+<h2>確率が返ると仕分けの何が変わるのか？</h2>
+<p>これまでAIに仕分けをさせるには、チャットのように文章で頼み、文章で返ってきた答えを人かプログラムが読み取る必要がありました。「この問い合わせは急ぎか」を知りたいだけなのに、前置きや説明つきの長い返事が返ってくる、という経験がある人も多いと思います。</p>
+<p>decision modelsは、質問の形を最初から決めておく考え方です。答えは、はい・いいえ、または選択肢のどれか、という形で返り、それぞれの確率もついてきます。発表では、チャットの1ターンを使わずに素早く分類できる点が狙いとして書かれています。</p>
+<p>変わる点を整理すると、次のとおりです。</p>
+<ul><li>返事を読み解く手間が減ります。判定の形で返るので、後ろの作業につなげやすくなります。</li><li>確率が返るので、迷っているものだけを人が見る、という分け方を作れます。</li><li>1つの共有の文脈に対して、まとめて質問を送れます。Copilot SDKの`decisions.ask`では、1回に最大32個の質問を送れると書かれています。</li></ul>
+<p>エージェントの考え方そのものを知りたい人は、<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>を先に読むと、判定がどこで役に立つかがつかめます。</p>
+<h2>問い合わせの仕分けにどう当てはめるか？</h2>
+<p>decision modelsは、コードを書く人向けの機能に見えます。ただ、仕事や副業で毎日起きる「仕分け」は、ほとんどが、はい・いいえか選択式の形に直せます。</p>
+<p>たとえば次のような作業です。</p>
+<ul><li>届いた問い合わせを、急ぎか急ぎでないかに分ける。</li><li>集めた記事のネタを、使う・使わないに分ける。</li><li>下書きを、読みやすさや誤字の少なさで点数づけして、見直しの順番を決める。</li><li>受けた依頼を、自分で対応する・断る・後回しにするの3択で振り分ける。</li></ul>
+<p>試す手順は、小さく始めるのがよいと思います。発表に書かれた使い方に沿って、次の順で進めます。</p>
+<ol><li>使えるdecision modelsを確かめます。Copilot SDKの`models.list`で一覧を出します。発表には、`gpt-6-luna-decisions`と`microsoft-decision-1-1`の2つが例として出ています。</li><li>判定したい質問を1つだけ決めます。たとえば「この問い合わせは今日中に返信が要るか」をはい・いいえの形にします。</li><li>判定する文章を用意します。コマンドラインなら、文章を標準入力に渡すと、それが共有の文脈になります。</li><li>Copilotのコマンドラインで`copilot -p`に`--decision`を付けて実行します。形は、真偽値か多肢選択を選べます。出力は短い文か、JSONLです。</li><li>結果と確率を、自分の目で見て確かめます。外れた例を書き留めて、質問の言い方を直し、同じ文章でもう一度試します。</li></ol>
+<p>最初から全部を任せず、確率が低いものは人が見る、という線を引いて、慣れてから範囲を広げます。</p>
+<p>プログラムを書いたことがない人は、Copilotのコマンドラインの前に、Claude Codeのような道具で小さな自動化を1つ作ってみる方が入りやすいです。その流れは<a href="https://aisalonsss.com/guide/claude-code-beginner-first-automation/">Claude Code初心者の使い方：非エンジニアが最初の自動化に進む手順</a>に書いています。</p>
+<!-- fg:start fig-tejun --><figure class="fg fg-flow" id="fig-tejun" data-fig="flow" role="group" aria-label="decision modelsを試す5つの手順を、モデルの確認から質問の決定、文章の用意、実行、結果の確認と直しまで順に並べた図"><span class="fg-kicker">試す順番</span><p class="fg-ttl">質問を1つに絞り、結果を見て直す順で進める</p><ol><li><span class="t">使えるモデルを確かめる</span><span class="d">SDKのmodels.listで一覧を出す</span></li><li><span class="t">判定する質問を<span class="n">1</span>つ決める</span><span class="d">はい・いいえの形に直す</span></li><li><span class="t">判定する文章を用意する</span><span class="d">標準入力に渡すと共有の文脈になる</span></li><li><span class="t">--decisionを付けて実行する</span><span class="d">出力は短い文かJSONL</span></li><li class="key"><span class="t">結果と確率を自分で確かめる</span><span class="d">外れた例から質問を直す</span></li></ol><figcaption>確率の低いものは人が見る線を、最後の手順で決めておきます。</figcaption></figure><!-- fg:end fig-tejun -->
+<h2>使う前に確かめること</h2>
+<p>発表に書かれている点と、書かれていない点を分けます。</p>
+<p>書かれている点は次のとおりです。</p>
+<ul><li>公開プレビューであること。</li><li>すべてのGitHub Copilotのプラン向けであること。</li><li>プログラムやヘッドレスでの利用が対象で、画面のモデル選択には出ないこと。</li><li>Copilot SDKの`decisions.ask`では、1回の共有の文脈に対して最大32個の質問まで送れること。</li></ul>
+<p>発表には書かれていない点は次のとおりです。</p>
+<ul><li>料金の扱い。</li><li>レート制限やトークンの上限。</li><li>正式版になる時期。</li><li>日本での提供の有無など、提供の地域。</li><li>判定の精度や、モデルの詳しい仕様。</li></ul>
+<p>書かれていない点は、推測せずに、自分のアカウントで試して確かめます。プレビューの機能は、仕様が変わることがあります。お客様の個人情報や社外秘の文章を入れる前に、自分の契約しているプランの扱いを公式の文書で見ておくと安全です。また、確率が出ても、判定が正しいとは限りません。お金や契約に関わる判断は、最後に人が見てください。</p>
+<h2>仕分けの判定をSSSでどう実践するか？</h2>
+<p>SSSは、Discordで運営している月額2,980円（税込）のAIコミュニティです。新しい機能は、読むだけでは自分の作業に結びつきにくいので、手を動かす場がいくつかあります。</p>
+<p>毎日開催のもくもく作業会では、Discordのボイスに入って画面を見せながら、上の手順の2つ目まで進めるような使い方ができます。日中のAI実践会は、不定期で月4〜5回、作業会の形でその場で改善していく会です。「問い合わせを仕分けたいが、質問の形が決められない」といった詰まりを、そのまま持ち込めます。毎日Discordに届くAIニュースで気になった機能を、作業会に持ち込んで一緒に試す、という流れもあります。</p>
+<p>SSSで扱っているテーマは、占い、企業へのAI導入、YouTube、アフィリエイト、AI自動化、AI秘書です。仕分けの自動化は、AI自動化やAI秘書のテーマと相性がよい題材です。成果が出るかどうかは人によって違いますが、小さな判定1つを一緒に試すところから始められます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-decision-models-triage_body" data-sss-position="guide_copilot_decision_models_triage_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Copilot decision modelsの仕分けは、普通のチャットと何が違いますか。</h3>
+<p>チャットは文章で頼んで文章で返ってきます。decision modelsは、はい・いいえ、選択肢、点数のような決まった形の質問に答える専用のモデルです。1回の処理で、それぞれの答えの確率が返ります。</p>
+<h3>Q. Copilot decision modelsの確率つき判定は、プログラムが書けないと無理ですか。</h3>
+<p>発表では、Copilot SDKかコマンドラインでの利用が前提です。画面のモデル選択には出ません。プログラムに慣れていない場合は、先にClaude Codeのような道具で小さな自動化を作って、考え方に慣れる方法があります。</p>
+<h3>Q. 無料のプランでも使えますか。</h3>
+<p>発表には、すべてのGitHub Copilotのプラン向けと書かれています。ただし、料金や使える回数の上限は書かれていません。自分のアカウントで使えるかどうかは、実際に確かめてください。</p>
+<h3>Q. 日本でも使えますか。</h3>
+<p>提供の地域については、発表には書かれていません。GitHubの公式の更新情報と、自分のアカウントの画面で確かめてください。</p>
+<h3>Q. 判定の結果は、そのまま信じてよいですか。</h3>
+<p>確率が返るのは、迷っているものを見つけやすくするためです。外れることはあります。最初は人が結果を確かめ、お金や契約に関わる判断は最後に人が見る形にしてください。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事で扱ったdecision modelsのような新機能は、SSSの毎日開催のもくもく作業会に持ち込んで、画面を見ながら一緒に試せます。日中のAI実践会は作業会形式でその場で改善していく会なので、自分の作業に当てはめる所で止まったときにも使えます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-decision-models-triage_end" class="btn" data-sss-position="guide_copilot_decision_models_triage_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_copilot_decision_models_triage_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+<li><a href="/guide/claude-code-beginner-first-automation/" data-umami-event="sss_blog_related" data-umami-event-slug="claude-code-beginner-first-automation"><img src="/guide/img/claude-code-beginner-first-automation.webp" width="1200" height="630" alt="Claude Codeを入れてから、起動、ログイン、読むだけの質問、小さな作業の依頼まで進む順番を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-19">2026年11月19日</time><b>Claude Code初心者の使い方：非エンジニアが最初の自動化に進む手順</b><span>Claude Codeを初心者の非エンジニアが始める手順を、公式ドキュメントで確かめてまとめました。</span></span></a></li>
+<li><a href="/guide/copilot-server-to-server-auth/" data-umami-event="sss_blog_related" data-umami-event-slug="copilot-server-to-server-auth"><img src="/guide/img/copilot-server-to-server-auth.webp" width="1200" height="630" alt="Copilot SDK、短命トークン、組織に請求、予算の確認の順に並べた、server-to-server認証の解説のサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-08">2026年12月8日</time><b>Copilot server-to-server認証とは？仕組みと確かめる点</b><span>Copilot server-to-server認証とは、サインインした利用者の認証情報を使わず、組織の代わりにCopilotへリクエストを送る仕組みです。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-decision-models-triage_quick#quick" data-sss-position="guide_copilot_decision_models_triage_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-decision-models-triage_bar" class="g-bar-go" data-sss-position="guide_copilot_decision_models_triage_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>

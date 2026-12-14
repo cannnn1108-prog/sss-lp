@@ -127,5 +127,8 @@
  },
  "claude-tsukaikata-shoshinsha": {
   "alt": "架空の業務メモからClaudeでメールを下書きし、日程や約束を確認する流れ"
+ },
+ "copilot-decision-models-triage": {
+  "alt": "Copilot decision modelsで、はい・いいえ、選択式、点数づけの仕分けを試す手順を並べたサムネイル"
  }
 }
