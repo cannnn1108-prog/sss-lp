@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [SSSのなんでも会とは？12月の講義とメンバー紹介ページの記録](https://aisalonsss.com/guide/sss-nandemokai-member-page/)：SSSのなんでも会とは何かを運営が解説。12月9日と16日の水曜講義、作業会兼AI実践会、新しくなったメンバー紹介ページの中身と、初めての人の入り方を直近の記録から書きます。（公開 2026-12-16）
 - [Copilot Automationsとは？共有リンクとコピーの使い方](https://aisalonsss.com/guide/copilot-automations-sharing/)：Copilot Automationsとは何かを整理し、12月15日の更新で加わった共有リンクとコピーの使い方、成果物とブランチ切り替えの新しい道具、試す前に確かめる点をまとめます。（公開 2026-12-16）
 - [Geminiの使い方：スマホで始める手順と、公式ヘルプで先に確かめる点](https://aisalonsss.com/guide/gemini-tsukaikata-sumaho/)：gemini 使い方 スマホで調べる人向けに、Googleの公式ヘルプで確認できる始め方を整理。アプリの設定、声・写真・画面での質問、つまずきやすい点と、仕事で試す順番をまとめました。（公開 2026-12-15）
 - [Copilot decision modelsの確率つき仕分けを問い合わせ対応で試す](https://aisalonsss.com/guide/copilot-decision-models-triage/)：Copilot decision modelsは、はい・いいえや選択式の質問に答えの確率つきで返すモデルです。2026年12月12日に公開プレビューで発表された仕分けの仕組みを、問い合わせ対応に当てはめて確かめます。（公開 2026-12-15）
