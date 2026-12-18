@@ -1,5 +1,15 @@
 [
  {
+  "slug": "ai-driven-development-guidebook",
+  "url": "https://aisalonsss.com/guide/ai-driven-development-guidebook/",
+  "title": "AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方",
+  "lead": "デジタル庁が2026年12月17日に公表したAI駆動開発実践ガイドブックとは何か、使い方を解説。",
+  "date": "2026-12-18",
+  "thumb": "/guide/img/ai-driven-development-guidebook.webp",
+  "thumbAlt": "デジタル庁が公表したAI駆動開発実践ガイドブックの発表元と日付、考え方とルール、プロンプト例、チェックリストの語を並べたカード",
+  "og": "https://aisalonsss.com/guide/img/ai-driven-development-guidebook-og.jpg"
+ },
+ {
   "slug": "ai-fukugyo-shoshinsha-hajimekata",
   "url": "https://aisalonsss.com/guide/ai-fukugyo-shoshinsha-hajimekata/",
   "title": "AI副業の始め方：初心者が会社の規則と勧誘を確かめて試作する手順",

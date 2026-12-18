@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方｜SSS</title>
+<meta name="description" content="デジタル庁が2026年12月17日に公表したAI駆動開発実践ガイドブックとは何か、使い方を解説。構成・プロンプト例・チェックリストを、AIにコードを書かせる個人が仕事や副業で試す手順と、先に確かめる点にまとめます。">
+<link rel="canonical" href="https://aisalonsss.com/guide/ai-driven-development-guidebook/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方｜SSS">
+<meta property="og:description" content="デジタル庁が2026年12月17日に公表したAI駆動開発実践ガイドブックとは何か、使い方を解説。構成・プロンプト例・チェックリストを、AIにコードを書かせる個人が仕事や副業で試す手順と、先に確かめる点にまとめます。">
+<meta property="og:url" content="https://aisalonsss.com/guide/ai-driven-development-guidebook/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/ai-driven-development-guidebook-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方｜SSS">
+<meta name="twitter:description" content="デジタル庁が2026年12月17日に公表したAI駆動開発実践ガイドブックとは何か、使い方を解説。構成・プロンプト例・チェックリストを、AIにコードを書かせる個人が仕事や副業で試す手順と、先に確かめる点にまとめます。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/ai-driven-development-guidebook-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/ai-driven-development-guidebook/#article",
+   "headline": "AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方",
+   "description": "デジタル庁が2026年12月17日に公表したAI駆動開発実践ガイドブックとは何か、使い方を解説。構成・プロンプト例・チェックリストを、AIにコードを書かせる個人が仕事や副業で試す手順と、先に確かめる点にまとめます。",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/ai-driven-development-guidebook-og.jpg",
+   "keywords": "AI駆動開発実践ガイドブック とは／AI駆動開発実践ガイドブック 使い方",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/ai-driven-development-guidebook/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/ai-driven-development-guidebook/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方",
+     "item": "https://aisalonsss.com/guide/ai-driven-development-guidebook/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/ai-driven-development-guidebook/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "AI駆動開発実践ガイドブックは、個人の副業にも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "個人の副業向けに作られた文書ではありません。ただ、民間のエンジニアが政府以外の開発で例を参考にすることは想定されています。AIにコードを書かせる個人が、確かめ方の見本として読むことはできます。副業の契約上の扱いは、発表には書かれていません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "守らないと罰則や不利益がありますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発表には、民間の個人に対する義務や罰則は書かれていません。政府の情報システムの開発に関わる職員と受託事業者向けの指針として公表されています。契約で参照を求められた場合は、その契約の条件に従ってください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "特定のAIツールを使う必要がありますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ありません。特定の商品を勧める文書ではなく、載っている名前や設定は一例という位置づけです。使っているツールに合わせて読み替えてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "文書はどこで読めますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "デジタル庁のプレスリリースのページから、PDFで閲覧できます。出典は次のページです。https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-driven-development-guidebook_header" class="nav-sss" data-sss-position="guide_ai_driven_development_guidebook_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>AI駆動開発実践ガイドブックとは？デジタル庁の指針と使い方</h1>
+<p class="g-meta"><time datetime="2026-12-18">2026年12月18日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/ai-driven-development-guidebook.webp" width="1200" height="630" alt="デジタル庁が公表したAI駆動開発実践ガイドブックの発表元と日付、考え方とルール、プロンプト例、チェックリストの語を並べたカード" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>AI駆動開発実践ガイドブックとは、デジタル庁が2026年12月17日に公表した、AIを使って政府の情報システムを開発するための実践的な指針です。作業の大半はAIに任せ、最終的な判断と責任は人が持つ、という分担を軸にしています。使い方としては、政府の仕事に関わらない個人でも、AIにコードや自動化の仕組みを作らせるときの確かめ方の見本として読めます。</p>
+<ul><li>主な読み手は行政の職員と受託事業者で、プロンプト例や設定例は政府以外の開発でも参考にしてよいとされています。</li><li>中身は2部で、考え方とルール、そして参考例と確認表です。</li><li>公表されたのは文書で、ツールではありません。自分の作業に当てはめて試すのは、読む人の側です。</li><li>義務や認証ではありません。個人の副業に適用されるかどうかは、発表には書かれていません。</li></ul>
+<p class="g-sss-top"><span>SSSでは、AIに作業を任せるときの確かめ方を、毎日の作業会で一緒に試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-driven-development-guidebook_top" class="g-sss-top-a" data-sss-position="guide_ai_driven_development_guidebook_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<h2>AI駆動開発実践ガイドブックとは？何が発表されたか</h2>
+<p>発表元はデジタル庁です。2026年12月17日に、プレスリリースとして公表されました。出典は次のページです。</p>
+<p><a href="https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79" target="_blank" rel="noopener noreferrer">https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</a></p>
+<p>文書番号はDS-930で、政府が定める標準ガイドライン群に加わる形で出されました。土台にあるのは、手を動かす部分の大半はAIに任せ、最後の判断と責任は人が持つ、という分担です。AIに開発させる動きが広がるなか、何を入力してよいか、出てきた物は正しいか、著作権や安全性、誰が説明するのかといった悩みに答える狙いがあります。</p>
+<p>ガイドブックは大きく2つに分かれます。</p>
+<ul><li><strong>考え方とルール</strong>：AI駆動開発とは何かの定義と、4つの基本方針（安全性優先・人間中心・品質志向・継続改善）。情報の機密度ごとに、AIへ入れてよいかどうかと使えるツールを決める枠組み。発注側と受託側の分担、AIを使った記録、成果物の管理、安全対策。</li><li><strong>実践のための参考例とチェックリスト</strong>：工程ごとのプロンプト例が22例、設定ファイルのひな形、権限やサンドボックスなどの設定例。開始前・リリース前・事故が起きたときなどに使う確認表が5種類。</li></ul>
+<!-- fg:start fig-yomu-jun --><figure class="fg fg-flow" id="fig-yomu-jun" data-fig="flow" role="group" aria-label="ガイドブックを読む順番を並べた図。考え方とルール、入力の可否、プロンプト例22例、チェックリスト5種類の順に進む"><span class="fg-kicker">読む順番</span><p class="fg-ttl">考え方を読んでから、例とチェックリストを自分の作業に当てる</p><ol><li class="key"><span class="t">考え方とルール</span><span class="d">4つの基本方針と、AIの役割・人間の責任を読む</span></li><li><span class="t">入力してよい情報を分ける</span><span class="d">機密性に応じたAIへの入力の可否を、自分の作業に当てる</span></li><li><span class="t">プロンプト例を借りる</span><span class="d">工程別の22例から、自分の工程に近い物を選ぶ</span></li><li><span class="t">チェックリストで確かめる</span><span class="d">5種類から、開始前とリリース前を自分用に短くする</span></li></ol><figcaption>文書の2部は、この順に読むと自分の作業へ当てはめやすくなります。</figcaption></figure><!-- fg:end fig-yomu-jun -->
+<h2>何が変わるのか？</h2>
+<p>この発表で、民間の個人に新しい義務が生まれたわけではありません。変わるのは、AIにコードを書かせるときの基準を、公的な文書として手元で参照できるようになった点です。</p>
+<p>これまで、AIに作らせた物の確かめ方は、各自の経験に任されがちでした。今回の文書は、品質と安全の両面で具体的な手がかりを出しています。品質の面では、何をもって正しいとするかを人が先に決めること、作ったAIとは別の仕組みで確かめること、変更の大きさに応じて確認の厚みを変えることが示されています。安全の面では、設計の段階から危険を想定しておくこと、AIに渡す権限を仕組みの側で絞ること、実際に動いている環境から離して作業させることなどが挙がっています。</p>
+<p>受託する側への気遣いも見られます。AIを使った記録は、すでに付けている開発の管理記録で済ませてよい場合があり、手間が重くなりすぎない運用が想定されています。小さな事業者が記録の作業で止まらないための工夫として、参考になります。</p>
+<h2>仕事や副業でどう使うか？</h2>
+<p>ガイドブックは政府システムの開発向けなので、そのまま副業に持ち込むものではありません。使い道は、自分の作業の確かめ方を整える材料にすることです。例えば、AIに表計算の集計スクリプトを書かせたり、ClaudeやChatGPTに自動化の仕組みを作らせたりしている人が、次の順で試せます。</p>
+<ol><li>PDFを公表ページから開き、考え方とルールの部で、4つの基本方針と、情報の機密性に応じた入力の可否の考え方を読む。</li><li>自分がAIに渡している情報を書き出し、顧客の情報や契約上の秘密が混ざっていないかを分ける。混ざる作業は、架空のデータに置き換えて試す。</li><li>参考例の部から、自分の工程に近いプロンプト例を1つ選び、自分の言葉に直して使ってみる。</li><li>作らせた物を、作らせたAIとは別の方法で確かめる。例えば、期待する結果を先に自分で決めてから、集計結果と見比べる。</li><li>開始前とリリース前のチェックリストを参考に、自分用の短い確認表を作り、次の依頼から使う。</li></ol>
+<p>この流れは、ガイドブックの考え方を個人の作業に当てはめた一例です。ガイドブックの記載そのものではありません。AIに作業を任せる仕組みの全体像は<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>にまとめています。</p>
+<h2>使う前に何を確かめるか？</h2>
+<p>公式の発表と、そこに書かれていない点を分けて確かめてください。</p>
+<ul><li><strong>対象</strong>：主な読み手は行政の職員と受託事業者ですが、民間のエンジニアも想定に入っています。プロンプト例や設定例は、政府システム以外の開発でも参考にしてよいという扱いです。</li><li><strong>性格</strong>：公表時点で最善と考えた内容なので、読む側が最新の技術情報とあわせて確かめながら使う前提です。見直しも定期的に行われる予定です。</li><li><strong>製品</strong>：特定の商品やサービスを勧める文書ではなく、出てくる名前や設定は一例です。</li><li><strong>チェックリスト</strong>：確認表などは、あとから別添として順に追加される予定だと案内されています。</li><li><strong>利用条件（ライセンス）</strong>：掲載ページには明記されていません。転載や配布を考えるなら、発表元に確かめてください。</li><li><strong>料金・提供地域</strong>：文書の閲覧に料金がかかるかどうかは、発表には書かれていません。閲覧はデジタル庁サイトの公表資料から、PDFでできます。</li><li><strong>自分の契約</strong>：副業の発注元や勤め先に、AIの利用や情報の入力について規則や契約の条件があるなら、そちらが先です。ガイドブックはその代わりにはなりません。会社の規則の確かめ方は<a href="https://aisalonsss.com/guide/ai-fukugyo-shoshinsha-hajimekata/">AI副業の始め方：初心者が会社の規則と勧誘を確かめて試作する手順</a>で整理しています。</li></ul>
+<!-- fg:start fig-kakunin-wakare --><figure class="fg fg-branch" id="fig-kakunin-wakare" data-fig="branch" role="group" aria-label="AIに作業を任せる前の確認の分かれ道を示した図。規則がある場合、情報が混ざる場合、どちらでもない場合で進み方が変わる"><span class="fg-kicker">使う前の分かれ道</span><p class="fg-ttl">発注元や勤め先の規則が先で、ガイドブックはその次に使う</p><div class="q">AIに作らせる作業に、規則や秘密の情報は関わるか</div><div class="outs o3"><div class="out fg-warn"><span class="c">AI利用の規則や契約がある</span><span class="r">その条件に従う</span><span class="d">ガイドブックは代わりにならない</span></div><div class="out"><span class="c">顧客の情報や秘密が混ざる</span><span class="r">架空のデータで試す</span><span class="d">実物は入力しない</span></div><div class="out"><span class="c">どちらも関わらない</span><span class="r">プロンプト例とチェックリストを試す</span><span class="d">最新の技術情報も確かめる</span></div></div><figcaption>発表には個人の副業への適用が書かれていないため、先に自分の契約を確かめます。</figcaption></figure><!-- fg:end fig-kakunin-wakare -->
+<h2>AI駆動開発実践ガイドブックをSSSでどう実践するか？</h2>
+<p>SSSは、Discordで運営している月額2,980円（税込）のAIコミュニティです。いつでも解約できます。このガイドブックの考え方は、SSSの場で次のように一緒に試せます。</p>
+<p>毎日届くAIニュースで、こうした公的な発表を知るきっかけが得られます。毎日開いているもくもく作業会では、自分用の確認表を作る時間にあてられます。日中のAI実践会は不定期で月4〜5回、作業会形式でその場で改善する場です。AIに作らせた物の確かめ方を持ち込めば、その場で見直せます。持ち込み方は<a href="https://aisalonsss.com/guide/ai-jissenkai-mochikomi/">AI実践会の持ち込みはどう進む？</a>にあります。扱っているテーマには、AI自動化や企業へのAI導入もあります。水曜のZOOM講義とアーカイブは、考え方を聞き直したいときに使えます。成果や収入を約束する場所ではありません。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-driven-development-guidebook_body" data-sss-position="guide_ai_driven_development_guidebook_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. AI駆動開発実践ガイドブックは、個人の副業にも使えますか。</h3>
+<p>個人の副業向けに作られた文書ではありません。ただ、民間のエンジニアが政府以外の開発で例を参考にすることは想定されています。AIにコードを書かせる個人が、確かめ方の見本として読むことはできます。副業の契約上の扱いは、発表には書かれていません。</p>
+<h3>Q. 守らないと罰則や不利益がありますか。</h3>
+<p>発表には、民間の個人に対する義務や罰則は書かれていません。政府の情報システムの開発に関わる職員と受託事業者向けの指針として公表されています。契約で参照を求められた場合は、その契約の条件に従ってください。</p>
+<h3>Q. 特定のAIツールを使う必要がありますか。</h3>
+<p>ありません。特定の商品を勧める文書ではなく、載っている名前や設定は一例という位置づけです。使っているツールに合わせて読み替えてください。</p>
+<h3>Q. 文書はどこで読めますか。</h3>
+<p>デジタル庁のプレスリリースのページから、PDFで閲覧できます。出典は次のページです。</p>
+<p><a href="https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79" target="_blank" rel="noopener noreferrer">https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79</a></p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>このガイドブックの考え方を、自分の作業に当てはめる場として、SSSのもくもく作業会や日中のAI実践会を使えます。AIに作らせた物を自分で確かめる手順を持ち込み、作業会形式でその場で見直せます。毎日のAIニュースで新しい発表を知り、水曜のZOOM講義やアーカイブで考え方を確かめることもできます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-driven-development-guidebook_end" class="btn" data-sss-position="guide_ai_driven_development_guidebook_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_ai_driven_development_guidebook_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/ai-fukugyo-shoshinsha-hajimekata/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-fukugyo-shoshinsha-hajimekata"><img src="/guide/img/ai-fukugyo-shoshinsha-hajimekata.webp" width="1200" height="630" alt="AI副業の始め方を、会社の規則の確認から試作、見直し、条件の書き出しまで階段で示した図" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-17">2026年12月17日</time><b>AI副業の始め方：初心者が会社の規則と勧誘を確かめて試作する手順</b><span>AI副業の始め方を初心者向けに整理しました。</span></span></a></li>
+<li><a href="/guide/ai-jissenkai-mochikomi/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-jissenkai-mochikomi"><img src="/guide/img/ai-jissenkai-mochikomi.webp" width="1200" height="630" alt="AI実践会で、作業を持ち寄り、相談し、AIに指示して結果を見ながら直す順番を並べた段階の図" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-28">2026年11月28日</time><b>AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</b><span>AI実践会に持ち込みたい作業がある人へ、SSS運営が日中の会の進み方を紹介します。</span></span></a></li>
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-driven-development-guidebook_quick#quick" data-sss-position="guide_ai_driven_development_guidebook_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-driven-development-guidebook_bar" class="g-bar-go" data-sss-position="guide_ai_driven_development_guidebook_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
