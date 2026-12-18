@@ -145,5 +145,8 @@
  },
  "ai-driven-development-guidebook": {
   "alt": "デジタル庁が公表したAI駆動開発実践ガイドブックの発表元と日付、考え方とルール、プロンプト例、チェックリストの語を並べたカード"
+ },
+ "gpt-live-1-2-full-duplex-video": {
+  "alt": "OpenAIが2026年12月18日に発表したGPT-Live-1.2の機能として、ライブ映像、画面共有、全二重、API、制限の語を並べたカード"
  }
 }
