@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順｜SSS</title>
+<meta name="description" content="ChatGPTの使い方のコツを、OpenAI公式ヘルプの説明に沿って整理します。具体的に頼む、文脈を渡す、返事を見て直す、自分用の設定を使うという4つの流れと、つまずきやすい所、SSSで一緒に試せる場も書きます。">
+<link rel="canonical" href="https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順｜SSS">
+<meta property="og:description" content="ChatGPTの使い方のコツを、OpenAI公式ヘルプの説明に沿って整理します。具体的に頼む、文脈を渡す、返事を見て直す、自分用の設定を使うという4つの流れと、つまずきやすい所、SSSで一緒に試せる場も書きます。">
+<meta property="og:url" content="https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/chatgpt-tsukaikata-kotsu-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順｜SSS">
+<meta name="twitter:description" content="ChatGPTの使い方のコツを、OpenAI公式ヘルプの説明に沿って整理します。具体的に頼む、文脈を渡す、返事を見て直す、自分用の設定を使うという4つの流れと、つまずきやすい所、SSSで一緒に試せる場も書きます。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/chatgpt-tsukaikata-kotsu-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/#article",
+   "headline": "ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順",
+   "description": "ChatGPTの使い方のコツを、OpenAI公式ヘルプの説明に沿って整理します。具体的に頼む、文脈を渡す、返事を見て直す、自分用の設定を使うという4つの流れと、つまずきやすい所、SSSで一緒に試せる場も書きます。",
+   "datePublished": "2026-12-20",
+   "dateModified": "2026-12-20",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/chatgpt-tsukaikata-kotsu-og.jpg",
+   "keywords": "chatgpt 使い方 コツ",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順",
+     "item": "https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "ChatGPTの使い方のコツは、最初に何から試せばいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "頼む仕事を1つに絞り、誰に向けて何に使うかを書くところからです。次に、返事を読んで、ずれた所だけを言葉にして直します。最初から長い指示を作る必要はありません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "同じ指示なのに、返事が毎回変わるのはなぜですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "公式ヘルプに、その理由までは書かれていませんでした。確かめられる範囲では、返事が合わないときは、指示に文脈や条件を足して直すことが案内されています。気に入った返事の条件は、メモしておくと再現しやすくなります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "カスタム指示は無料でも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "2026年12月20日に確認した時点のOpenAIのヘルプでは、すべてのプランで使えると書かれていました。文字数の上限はプランで違います。最新の内容は、ヘルプで確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "仕事の資料をそのまま貼ってもいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "職場の規則と、資料に含まれる情報によります。個人が分かる情報や社外秘は、貼る前に確かめてください。迷うときは、架空の内容に置き換えて試す方法があります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "指示の直し方を一緒に見てもらえる場はありますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SSSの日中のAI実践会は、作業会形式でその場で改善する会です。いまの指示と返事を持ち込めます。月額2,980円（税込）で、いつでも解約できます。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=chatgpt-tsukaikata-kotsu_header" class="nav-sss" data-sss-position="guide_chatgpt_tsukaikata_kotsu_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順</h1>
+<p class="g-meta"><time datetime="2026-12-20">2026年12月20日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/chatgpt-tsukaikata-kotsu.webp" width="1200" height="630" alt="ChatGPTへの指示を、具体的に頼む、文脈を渡す、返事を読む、足して直すの順に並べた手順の絵" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>ChatGPTの使い方のコツは、最初から完璧な指示を書こうとせず、具体的に頼んで、返事を見て、指示を直すことです。OpenAIの公式ヘルプも、最初の指示を出し、返事を確かめ、言い回しや文脈を足して改善していく進め方を案内しています。</p>
+<p>この記事は、公式ヘルプに書かれていることと、SSSの場で実際に行っていることだけで組み立てています。</p>
+<ul><li>曖昧な頼み方をやめ、誰に向けた何をいつ使うのかまで書く</li><li>質問の意図が伝わるだけの文脈を、指示の中に入れる</li><li>返事が合わなければ、新しく書き直さず、今の指示に足して直す</li><li>毎回書く前提は、自分用の設定（カスタム指示）に1度だけ入れる</li><li>個人情報や社外秘は、指示に貼る前に確かめる</li></ul>
+<p class="g-sss-top"><span>SSSでは、ChatGPTなどへの指示の直し方を、日中のAI実践会に持ち込んで一緒に試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=chatgpt-tsukaikata-kotsu_top" class="g-sss-top-a" data-sss-position="guide_chatgpt_tsukaikata_kotsu_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-kotsu-flow --><figure class="fg fg-flow" id="fig-kotsu-flow" data-fig="flow" role="group" aria-label="ChatGPTへの指示を、具体的に頼む、文脈を渡す、返事を確かめる、ずれた所を直す、の順に並べた流れの図"><span class="fg-kicker">指示を直す順番</span><p class="fg-ttl">頼む、読む、直すを回して、返事を合わせていく</p><ol><li><span class="t">具体的に頼む</span><span class="d">仕事を1つに絞り、誰に何に使うかを書く</span></li><li><span class="t">文脈を渡す</span><span class="d">材料と条件を貼る。事実は自分で入れる</span></li><li class="key"><span class="t">返事を読む</span><span class="d">固有名詞や日付は公式や記録で確かめる</span></li><li><span class="t">ずれた所を直す</span><span class="d">書き直さず、今の指示に足して調整する</span></li></ol><figcaption>最初から完璧を目指さず、読んで直す所までを1つの流れとして考えます。</figcaption></figure><!-- fg:end fig-kotsu-flow -->
+<h2>ChatGPTの使い方のコツとは？</h2>
+<p>ここでいうコツは、特別な呪文ではありません。ChatGPTに仕事を頼むときの、頼み方の癖を直すことです。</p>
+<p>OpenAIのヘルプにあるChatGPT向けの指示の出し方の解説ページ（<a href="https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt" target="_blank" rel="noopener noreferrer">https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt</a>）には、指示の出し方の考え方が載っています。私が確かめた範囲では、要点は次の2つです。</p>
+<p><strong>明確で具体的であること。</strong> 曖昧さを避け、質問の意図が伝わるだけの文脈を渡すと、正確で関連のある返事が得やすくなる、という説明です。</p>
+<p><strong>反復して改善すること。</strong> 最初の指示を出し、返事を見て、その結果をもとに指示を直す流れが案内されています。トーンを形容詞で指定する例も載っています。</p>
+<p>このページには更新日が日付で書かれていませんでした（2026年12月20日に確認）。あとで読む方は、公式ページ側の最新の説明も見てください。形式や例の出し方は、このページには書かれていませんでした。</p>
+<p>初めて触る方は、先に<a href="https://aisalonsss.com/guide/chatgpt-tsukaikata-shoshinsha/">ChatGPTの使い方：初心者が初日に試す手順と、先に確かめる設定</a>を読むと、画面の流れがつかめます。</p>
+<h2>どうやって指示を出すか？</h2>
+<p>ここからは、公式の考え方を、仕事で使う順に並べ直した手順です。</p>
+<ol><li>頼みたい仕事を1つに絞る。ただメールを書いてと頼むより、取引先への日程変更のお詫びメールの下書き、と頼むほうが、返事がぶれにくくなります。</li><li>誰に向けて、何に使うかを書く。読む相手と使う場面が分かると、言葉づかいが合いやすくなります。</li><li>材料を渡す。事実、箇条書きのメモ、守ってほしい条件を貼ります。事実は自分で入れ、ChatGPTに補わせないようにします。</li><li>トーンを形容詞で指定する。公式ヘルプにも、丁寧、親しみやすい、真面目などの形容詞でトーンを決める説明があります。</li><li>返事を読み、ずれた所を言葉にして直す。全体を短く、理由を先に、など、直したい所をそのまま伝えます。</li></ol>
+<p>5の直しは、書き直すより、今の指示に足していく形で進めます。公式ヘルプも、文脈を足したり依頼を単純にしたりして調整する流れを案内しています。</p>
+<p>返事がずれたときに、どこから直すかは次の図で確かめられます。</p>
+<p>指示の直し方を、もっと広く扱った記事もあります。<a href="https://aisalonsss.com/guide/ai-jissenkai-mochikomi/">AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</a>も参考にしてください。</p>
+<!-- fg:start fig-kotsu-branch --><figure class="fg fg-branch" id="fig-kotsu-branch" data-fig="branch" role="group" aria-label="返事がずれたときに、一般論なら状況を足す、話がそれたなら新しい会話に条件を貼り直す、事実が怪しいなら出典で確かめる、と分けた図"><span class="fg-kicker">返事がずれたとき</span><p class="fg-ttl">ずれ方で、直す所が変わる</p><div class="q">返事がずれていたら、どこから直すか</div><div class="outs o3"><div class="out"><span class="c">誰にでも当てはまる文</span><span class="r">状況を足す</span><span class="d">読む相手と使う場面を書く</span></div><div class="out"><span class="c">話が最初からそれた</span><span class="r">仕切り直す</span><span class="d">新しい会話に決めた条件を貼る</span></div><div class="out fg-warn"><span class="c">事実や日付が怪しい</span><span class="r">出典で確かめる</span><span class="d">公式の資料や自分の記録を見る</span></div></div><figcaption>直す前に、ずれの種類を見分けると、指示を足す所が決まります。</figcaption></figure><!-- fg:end fig-kotsu-branch -->
+<h2>つまずきやすい所はどこか？</h2>
+<p>つまずきは、だいたい3つの場面に分かれます。</p>
+<p><strong>返事が一般論になる。</strong> 相手と使う場面が書かれていないと、誰にでも当てはまる文になりやすくなります。手順の2と3に戻って、状況を足します。</p>
+<p><strong>直しているうちに、話がずれてくる。</strong> 直しを重ねると、最初に頼んだ内容から離れることがあります。このときは、新しい会話を開き、ここまでで決まった条件をまとめて貼り直すと、仕切り直せます。</p>
+<p><strong>事実が混ざる。</strong> ChatGPTは、もっともらしい文を作ります。固有名詞、日付、数字、制度の説明は、公式の資料や自分の記録で確かめてから使ってください。社外に出す文は、人が最後に読んでから出します。</p>
+<p>もう1つ、入力する内容にも気をつけます。入居者や顧客の個人が分かる情報、社外秘の資料は、貼る前に自分の職場の規則を確かめてください。迷うときは、架空のメモに置き換えて試すと安全です。</p>
+<h2>自分用の設定（カスタム指示）はどう使うか？</h2>
+<p>毎回同じ前提を書くのが面倒なときは、カスタム指示が使えます。OpenAIのヘルプ（<a href="https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions" target="_blank" rel="noopener noreferrer">https://help.openai.com/en/articles/8096356-chatgpt-custom-instructions</a>）によると、応答のときに考えてほしいことを、あらかじめ伝えておく機能です。設定した内容は、既存の会話も含め、すべてのチャットにすぐ適用されると説明されています。</p>
+<p>2026年12月20日に確認した時点で、ヘルプには次のことが書かれていました。</p>
+<ul><li>Web・デスクトップは、設定のPersonalization（パーソナライズ）の項目から入力して保存する</li><li>iOS・Androidは、設定のCustomize ChatGPTの項目から有効にして入力する</li><li>文字数の上限は、FreeとGoが1,500文字、Plus・Pro・Enterprise・Business・Educationが5,000文字</li><li>変更は、今後の会話にだけ反映される</li></ul>
+<p>上限や対象のプランは変わることがあります。使う前に、ヘルプで今の説明を見てください。入れる内容は、読み手は取引先の担当者、返事は短い段落で、といった、仕事で変わらない前提にとどめると扱いやすくなります。名前や連絡先などの個人情報は入れません。ヘルプには、設定の内容がモデルの改善に使われることがあるとも書かれているためです。</p>
+<p>ここまで試して、次の一歩を探している方は、<a href="https://aisalonsss.com/guide/chatgpt-next-step-by-purpose/">ChatGPTは触った、次に何を？目的別の次の一手を公式機能で整理</a>も読んでみてください。</p>
+<h2>ChatGPTの使い方のコツをSSSでどう実践するか？</h2>
+<p>SSSでは、指示を直す作業を1人で抱えず、場に持ち込めます。この記事の手順に合う場は、次の3つです。</p>
+<p>日中のAI実践会は、不定期で月4〜5回ひらいています（2026年12月時点のSSS運営の案内）。作業会形式で、その場で改善していく会です。いま使っている指示と返事を画面で見せて、どこを足すかを一緒に直せます。</p>
+<p>毎日開いているもくもく作業会には、手順の1から5を自分の仕事で回しに来る使い方があります。毎週水曜のZOOM講義はアーカイブに残るので、出られない日も後から追えます。</p>
+<p>扱うテーマは、占い、企業へのAI導入、YouTube、アフィリエイト、AI自動化、AI秘書です。どのテーマでも、指示の出し方は共通して試せます。収入や成果を約束する場ではありませんが、自分の指示を一緒に直す場として使えます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=chatgpt-tsukaikata-kotsu_body" data-sss-position="guide_chatgpt_tsukaikata_kotsu_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<!-- fg:start fig-kotsu-week --><figure class="fg fg-week" id="fig-kotsu-week" data-fig="week" role="group" aria-label="月曜から日曜までの帯に、毎日開くもくもく作業会、毎週水曜のZOOM講義、曜日を決めず月4〜5回ひらく日中のAI実践会を重ねた図"><span class="fg-kicker">指示を直す場</span><p class="fg-ttl">毎日の作業会に、水曜の講義と月4〜5回の実践会が重なる</p><div class="wr wh"><span class="l"></span><span class="d">月</span><span class="d">火</span><span class="d">水</span><span class="d">木</span><span class="d">金</span><span class="d">土</span><span class="d">日</span></div><div class="wr"><span class="l">もくもく作業会<small>毎日・自分の仕事で試す</small></span><span class="c on" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span></div><div class="wr"><span class="l">ZOOM講義<small>毎週水曜・アーカイブあり</small></span><span class="c" aria-hidden="true"></span><span class="c" aria-hidden="true"></span><span class="c on" aria-hidden="true"></span><span class="c" aria-hidden="true"></span><span class="c" aria-hidden="true"></span><span class="c" aria-hidden="true"></span><span class="c" aria-hidden="true"></span></div><div class="wr key"><span class="l">AI実践会<small>指示と返事を持ち込む</small></span><span class="fl">曜日は固定せず、日中に月<span class="n">4</span>〜<span class="n">5</span>回</span></div><figcaption>指示の直しは、毎日の作業会と、持ち込める実践会の両方で試せます。</figcaption></figure><!-- fg:end fig-kotsu-week -->
+<h2>よくある質問</h2>
+<h3>Q. ChatGPTの使い方のコツは、最初に何から試せばいいですか。</h3>
+<p>頼む仕事を1つに絞り、誰に向けて何に使うかを書くところからです。次に、返事を読んで、ずれた所だけを言葉にして直します。最初から長い指示を作る必要はありません。</p>
+<h3>Q. 同じ指示なのに、返事が毎回変わるのはなぜですか。</h3>
+<p>公式ヘルプに、その理由までは書かれていませんでした。確かめられる範囲では、返事が合わないときは、指示に文脈や条件を足して直すことが案内されています。気に入った返事の条件は、メモしておくと再現しやすくなります。</p>
+<h3>Q. カスタム指示は無料でも使えますか。</h3>
+<p>2026年12月20日に確認した時点のOpenAIのヘルプでは、すべてのプランで使えると書かれていました。文字数の上限はプランで違います。最新の内容は、ヘルプで確かめてください。</p>
+<h3>Q. 仕事の資料をそのまま貼ってもいいですか。</h3>
+<p>職場の規則と、資料に含まれる情報によります。個人が分かる情報や社外秘は、貼る前に確かめてください。迷うときは、架空の内容に置き換えて試す方法があります。</p>
+<h3>Q. 指示の直し方を一緒に見てもらえる場はありますか。</h3>
+<p>SSSの日中のAI実践会は、作業会形式でその場で改善する会です。いまの指示と返事を持ち込めます。月額2,980円（税込）で、いつでも解約できます。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>ChatGPTへの指示がうまく通らないときは、日中のAI実践会（不定期・月4〜5回）に、いまの指示と返事を持ち込めます。作業会形式で、その場で指示を直していきます。毎日開いているもくもく作業会や、毎週水曜のZOOM講義とアーカイブも使えます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=chatgpt-tsukaikata-kotsu_end" class="btn" data-sss-position="guide_chatgpt_tsukaikata_kotsu_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_chatgpt_tsukaikata_kotsu_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/chatgpt-tsukaikata-shoshinsha/" data-umami-event="sss_blog_related" data-umami-event-slug="chatgpt-tsukaikata-shoshinsha"><img src="/guide/img/chatgpt-tsukaikata-shoshinsha.webp" width="1200" height="630" alt="ChatGPTを初めて使う人向けに、登録、設定の確認、小さな頼みごと、答えの確認、直しの依頼の順を並べた手順の絵" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-13">2026年12月13日</time><b>ChatGPTの使い方：初心者が初日に試す手順と、先に確かめる設定</b><span>ChatGPTの使い方を初心者向けに整理しました。</span></span></a></li>
+<li><a href="/guide/chatgpt-next-step-by-purpose/" data-umami-event="sss_blog_related" data-umami-event-slug="chatgpt-next-step-by-purpose"><img src="/guide/img/chatgpt-next-step-by-purpose.webp" width="1200" height="630" alt="ChatGPTを触ったあとの次の一手を、Projects、Deep research、タスクなど目的別に並べた手順の絵" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-22">2026年11月22日</time><b>ChatGPTは触った、次に何を？目的別の次の一手を公式機能で整理</b><span>ChatGPTを触ったあと次に何を試すかを、文章・調べもの・作業の自動化・副業の下準備の目的別に整理。</span></span></a></li>
+<li><a href="/guide/ai-jissenkai-mochikomi/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-jissenkai-mochikomi"><img src="/guide/img/ai-jissenkai-mochikomi.webp" width="1200" height="630" alt="AI実践会で、作業を持ち寄り、相談し、AIに指示して結果を見ながら直す順番を並べた段階の図" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-28">2026年11月28日</time><b>AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</b><span>AI実践会に持ち込みたい作業がある人へ、SSS運営が日中の会の進み方を紹介します。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=chatgpt-tsukaikata-kotsu_quick#quick" data-sss-position="guide_chatgpt_tsukaikata_kotsu_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=chatgpt-tsukaikata-kotsu_bar" class="g-bar-go" data-sss-position="guide_chatgpt_tsukaikata_kotsu_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
