@@ -160,5 +160,8 @@
  },
  "gemini-helium-github-copilot": {
   "alt": "GitHubの発表カードの形で、Gemini HeliumがCopilotで使えるようになったことと、従量課金などの確かめる点を並べたサムネイル"
+ },
+ "claude-tsukaikata-kotsu": {
+  "alt": "Claudeへの指示を直す手順を、条件決めから見比べまで順番に並べたサムネイル"
  }
 }

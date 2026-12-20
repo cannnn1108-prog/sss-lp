@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順｜SSS</title>
+<meta name="description" content="Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。指示を具体的にする、理由を添える、見本を見せるなど、返答が合わないときに直す順番と、SSSで一緒に試せる場を紹介します。">
+<link rel="canonical" href="https://aisalonsss.com/guide/claude-tsukaikata-kotsu/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順｜SSS">
+<meta property="og:description" content="Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。指示を具体的にする、理由を添える、見本を見せるなど、返答が合わないときに直す順番と、SSSで一緒に試せる場を紹介します。">
+<meta property="og:url" content="https://aisalonsss.com/guide/claude-tsukaikata-kotsu/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/claude-tsukaikata-kotsu-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順｜SSS">
+<meta name="twitter:description" content="Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。指示を具体的にする、理由を添える、見本を見せるなど、返答が合わないときに直す順番と、SSSで一緒に試せる場を紹介します。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/claude-tsukaikata-kotsu-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/claude-tsukaikata-kotsu/#article",
+   "headline": "Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順",
+   "description": "Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。指示を具体的にする、理由を添える、見本を見せるなど、返答が合わないときに直す順番と、SSSで一緒に試せる場を紹介します。",
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/claude-tsukaikata-kotsu-og.jpg",
+   "keywords": "claude 使い方 コツ",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/claude-tsukaikata-kotsu/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/claude-tsukaikata-kotsu/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順",
+     "item": "https://aisalonsss.com/guide/claude-tsukaikata-kotsu/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/claude-tsukaikata-kotsu/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Claudeの使い方のコツは、無料のプランでも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "指示を具体的にする、理由を添える、見本を見せるといった書き方は、プランに関係なく試せます。使える機能や回数の上限はプランで変わるため、公式の料金ページと、アプリ内の表示で確認してください。この記事では、プランごとの違いは扱っていません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "長い指示と短い指示は、どちらがよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "長さで決めるものではありません。必要な情報が入っているかで決めます。公式の資料も、頼みたい形や制約を具体的に書くことを勧めていますが、長さの目安は示していません。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "見本はいくつ渡せばよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "公式資料は、少数の質のよい見本で精度と一貫性が上がると説明しています。使う場面で適した数は変わるため、まず少しだけ渡し、返答を見て増減します。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "この記事の内容は、ChatGPTやGeminiでも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "指示を具体的にする、理由を添える、見本を見せるという考え方は、ほかの生成AIでも試しやすい内容です。ただし、この記事が根拠にしているのはClaudeの公式資料だけです。ほかの道具は、それぞれの公式ヘルプで確かめてください。使い分けは[ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理](https://aisalonsss.com/guide/chatgpt-gemini-claude-tsukaiwake/)にまとめています。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-tsukaikata-kotsu_header" class="nav-sss" data-sss-position="guide_claude_tsukaikata_kotsu_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順</h1>
+<p class="g-meta"><time datetime="2026-12-21">2026年12月21日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/claude-tsukaikata-kotsu.webp" width="1200" height="630" alt="Claudeへの指示を直す手順を、条件決めから見比べまで順番に並べたサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Claudeの使い方のコツは、指示を具体的に書き、目的や理由を添え、見本を見せることです。Anthropicの公式資料も、はっきりした指示のほうがよい結果につながると説明しています。返答が合わないときは、Claudeを疑う前に、指示に足りない情報がないかを見直します。</p>
+<ul><li>作ってほしい物の形（長さ・文体・並べ方）を先に書く。</li><li>手順の順番が大事なときは、番号をつけて並べる。</li><li>なぜそれが必要かという理由や使い道を一言添える。</li><li>見本があるなら、指示と分けて見せる。</li><li>直したら、同じ依頼でもう一度試して、前と比べる。</li></ul>
+<p class="g-sss-top"><span>SSSでは、Claudeへの指示を作業会や実践会に持ち込み、その場で一緒に直しています。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-tsukaikata-kotsu_top" class="g-sss-top-a" data-sss-position="guide_claude_tsukaikata_kotsu_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-flow --><figure class="fg fg-flow" id="fig-flow" data-fig="flow" role="group" aria-label="Claudeへの指示を直す手順を順番に並べた図。良い返答の条件を決め、短く頼み、違いをひとつ選び、一文足して、見比べる"><span class="fg-kicker">指示を直す順番</span><p class="fg-ttl">条件を決めて短く頼み、ひとつずつ直して見比べる</p><ol><li><span class="t">良い返答の条件を決める</span><span class="d">長さ・口調・使い道を自分の言葉で</span></li><li><span class="t">短い指示でまず一度頼む</span><span class="d">完成は狙わない</span></li><li><span class="t">違うところをひとつ選ぶ</span><span class="d">形式か、理由か、抜けた情報か</span></li><li class="key"><span class="t">それに合う一文を足す</span><span class="d">形式の指定・理由・見本のどれか</span></li><li><span class="t">もう一度頼んで前と見比べる</span><span class="d">合えば指示文を保存する</span></li></ol><figcaption>いきなり長く書かず、返答を見ながら一文ずつ足していく流れです。</figcaption></figure><!-- fg:end fig-flow -->
+<h2>Claudeの使い方のコツとは？</h2>
+<p>出典は、Anthropicが公開している開発者向けの資料「Prompting best practices」です（<a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener noreferrer">https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices</a>）。2026年12月21日に内容を確かめました。ページに更新日の表示は確認できませんでした。</p>
+<p>この資料はAPIでアプリを作る人向けに書かれています。ただ、最初の原則はチャットで使うときにもそのまま当てはめやすい内容です。ここでは、資料が挙げる原則のうち、仕事の文章づくりで使いやすい物を選んで説明します。</p>
+<p><strong>明確に、直接頼む。</strong> 資料は、Claudeははっきりした指示によく反応すると説明しています。求める出力を具体的に書くと結果が良くなりやすい、とも書かれています。さらに、期待以上のことをしてほしいなら、察してもらうのではなく、頼む側がはっきり書くようにと勧めています。</p>
+<p><strong>背景や理由を添える。</strong> 指示の裏にある目的や動機を伝えると、Claudeが意図をつかみやすくなる、という説明です。公式の例では、読み上げ機能で聞く文章なので省略記号を使わないでほしい、と理由を書いています。禁止だけを並べるより、理由があるほうが伝わるという考え方です。</p>
+<p><strong>例を見せる。</strong> 資料は、見本を示すことが形式・文体・構成を整える有効な方法のひとつだと説明しています。見本は、実際の用途に近く、種類にばらつきがあり、指示と区別できる形にするとよいそうです。</p>
+<p><strong>構造で区切る。</strong> 指示、背景、見本、入力する文章が混ざるときは、種類ごとにタグで囲むと取り違えが減る、と書かれています。チャットで使うなら、見出しや区切り線で分けるだけでも同じ考え方になります。</p>
+<h3>新しく入った同僚に頼む気持ちで書く</h3>
+<p>Anthropicの公式資料（<a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener noreferrer">https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/claude-prompting-best-practices</a>）は、Claudeを、とても優秀だが職場の事情をまだ知らない新入りの同僚にたとえています。頼み方を確かめる目安として、事情を知らない同僚にその指示文を渡して、迷わず作業できるかを見るよう勧めています。同僚が困る指示なら、Claudeも困るという考え方です。</p>
+<h2>どうやってClaudeの指示を直すか？</h2>
+<p>最初から完璧な指示を書く必要はありません。返答を見て、足りない所を足す順番で進めます。</p>
+<ol><li>先に、良い返答の条件を決める。公式の概要ページ（<a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener noreferrer">https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview</a>）も、指示を磨く前に、成功の基準と確かめる方法を持っておくよう案内しています。「相手に失礼がない」「半分の長さ」など、自分の言葉で十分です。</li><li>短い指示で、まず一度返してもらう。ここで完成を狙いません。</li><li>返答のどこが違うかを、ひとつだけ選ぶ。長さか、口調か、抜けた情報かを決めます。</li><li>違いに対応する一文を足す。形式の指定、理由、見本のどれかです。</li><li>同じ依頼でもう一度返してもらい、前と並べて見比べる。</li><li>合ったら、その指示文を保存して次から使う。</li></ol>
+<h3>直す前と直した後の例</h3>
+<p>架空の依頼で比べます。直す前は、お礼のメールを書いて、という一文だけです。これだと、相手との関係も、長さも、使い道も分かりません。</p>
+<p>直した後は、次の項目を足します。</p>
+<ul><li>目的：先日の打ち合わせへのお礼と、次回の日程調整のお願い。</li><li>相手：先週会った取引先の担当者。</li><li>形：件名つき、短め、丁寧な言葉づかい。</li><li>理由：そのままメールソフトに貼って送るので、前置きの説明は要らない。</li></ul>
+<p>足したのは、同僚に口頭で頼むときに自然に話す内容だけです。コツと言っても、特別な呪文があるわけではありません。</p>
+<p>関連して、はじめてClaudeを触る方は<a href="https://aisalonsss.com/guide/claude-tsukaikata-shoshinsha/">Claudeの使い方を初心者向けに解説。架空のメモからメールを下書きする</a>に、画面の操作から順に書いています。ChatGPTで同じことを試すなら<a href="https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/">ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順</a>が参考になります。</p>
+<h2>見本を見せるときの注意は？</h2>
+<p>見本はよく効く一方で、使い方を誤ると返答が見本そっくりになります。公式資料が挙げる条件は、用途に近いこと、ばらつきがあること、指示と見分けがつくことです。</p>
+<p>たとえば、お礼メールの見本をひとつだけ渡すと、構成も言い回しもほぼ同じ形で返ってきやすくなります。種類の違う見本を少し並べると、その偏りが薄まります。見本と指示の間には、「ここから見本」「ここまで見本」と書いて境目を作ります。</p>
+<h2>つまずきやすい所はどこか？</h2>
+<h3>指示を長くしても返答が合わない</h3>
+<p>長さが足りないのではなく、情報の種類が足りないことが多いです。形式、相手、理由、見本のうち、まだ書いていないものを探します。同じ内容を言い換えて重ねても、効果は薄くなります。</p>
+<!-- fg:start fig-branch --><figure class="fg fg-branch" id="fig-branch" data-fig="branch" role="group" aria-label="返答が期待と違うときに、形式・背景・見本のどれが足りないかで足す一文を分ける図"><span class="fg-kicker">返答が合わないとき</span><p class="fg-ttl">足りないのは長さではなく、情報の種類</p><div class="q">返答が期待と違うとき、何が足りないか</div><div class="outs o3"><div class="out"><span class="c">形がばらつく</span><span class="r">出力の形を指定する</span><span class="d">長さ・文体・並べ方を書く</span></div><div class="out"><span class="c">意図がずれる</span><span class="r">目的や理由を添える</span><span class="d">使い道を一言で書く</span></div><div class="out"><span class="c">言い回しが合わない</span><span class="r">見本を見せる</span><span class="d">指示と区切って渡す</span></div></div><figcaption>同じ内容を言い換えて重ねるより、足りない種類の情報を一文足すほうが直しやすくなります。</figcaption></figure><!-- fg:end fig-branch -->
+<h3>禁止ばかり書いてしまう</h3>
+<p>「〜しないで」を並べると、指示が読みにくくなります。公式の考え方に沿って、してほしいことと、その理由を書くほうが伝わります。</p>
+<h3>一度に全部を直そうとする</h3>
+<p>違いを一度にいくつも直すと、どの変更が効いたのか分からなくなります。上の手順のとおり、ひとつ直して、もう一度返してもらいます。</p>
+<h3>事実や数字をそのまま信じる</h3>
+<p>指示を整えても、返答の中の事実や数字が正しいとは限りません。仕事で使う文章は、固有名詞、日付、金額を自分で確かめます。個人情報や社外秘の内容は、使うサービスの規約と、会社の決まりを先に確認してから入力します。</p>
+<h2>ClaudeのコツをSSSでどう一緒に試すか？</h2>
+<p>指示を直す作業は、ひとりでやると「何を足せばよいか」で止まりやすい所です。SSSでは、この作業を次の場で試せます。</p>
+<p>毎日開いているもくもく作業会（Discordのボイス）では、自分の作業を進めながら、詰まった指示を画面で見せて相談できます。日中のAI実践会は、SSS運営の記録（2026年9月時点）によると不定期で月4〜5回ひらいています。作業会のように一緒に手を動かしながら、その場でリアルタイムに改善していく会です。直す前の指示と返答を持ち込んで、足りない一文を一緒に探せます。</p>
+<p>毎週水曜のZOOM講義は、出られない日も録画をアーカイブで見られます。扱っているテーマは、占い、企業へのAI導入、YouTube、アフィリエイト、AI自動化、AI秘書です。どのテーマでも、指示を具体的にする手順は共通して使えます。指示の持ち込み方は<a href="https://aisalonsss.com/guide/ai-jissenkai-mochikomi/">AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</a>に書いています。</p>
+<p>成果や上達を約束する場ではありません。指示を直す作業を、ほかの参加者と一緒に試せる場です。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-tsukaikata-kotsu_body" data-sss-position="guide_claude_tsukaikata_kotsu_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Claudeの使い方のコツは、無料のプランでも使えますか。</h3>
+<p>指示を具体的にする、理由を添える、見本を見せるといった書き方は、プランに関係なく試せます。使える機能や回数の上限はプランで変わるため、公式の料金ページと、アプリ内の表示で確認してください。この記事では、プランごとの違いは扱っていません。</p>
+<h3>Q. 長い指示と短い指示は、どちらがよいですか。</h3>
+<p>長さで決めるものではありません。必要な情報が入っているかで決めます。公式の資料も、頼みたい形や制約を具体的に書くことを勧めていますが、長さの目安は示していません。</p>
+<h3>Q. 見本はいくつ渡せばよいですか。</h3>
+<p>公式資料は、少数の質のよい見本で精度と一貫性が上がると説明しています。使う場面で適した数は変わるため、まず少しだけ渡し、返答を見て増減します。</p>
+<h3>Q. この記事の内容は、ChatGPTやGeminiでも使えますか。</h3>
+<p>指示を具体的にする、理由を添える、見本を見せるという考え方は、ほかの生成AIでも試しやすい内容です。ただし、この記事が根拠にしているのはClaudeの公式資料だけです。ほかの道具は、それぞれの公式ヘルプで確かめてください。使い分けは<a href="https://aisalonsss.com/guide/chatgpt-gemini-claude-tsukaiwake/">ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理</a>にまとめています。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>Claudeへの指示を直す作業は、ひとりだと何を変えればよいか迷いがちです。SSSでは、毎日開いているもくもく作業会や、日中のAI実践会に指示と返答を持ち込み、その場で一緒に書き直せます。水曜のZOOM講義はアーカイブも残ります。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-tsukaikata-kotsu_end" class="btn" data-sss-position="guide_claude_tsukaikata_kotsu_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_claude_tsukaikata_kotsu_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/chatgpt-tsukaikata-kotsu/" data-umami-event="sss_blog_related" data-umami-event-slug="chatgpt-tsukaikata-kotsu"><img src="/guide/img/chatgpt-tsukaikata-kotsu.webp" width="1200" height="630" alt="ChatGPTへの指示を、具体的に頼む、文脈を渡す、返事を読む、足して直すの順に並べた手順の絵" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-20">2026年12月20日</time><b>ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順</b><span>ChatGPTの使い方のコツを、OpenAI公式ヘルプの説明に沿って整理します。</span></span></a></li>
+<li><a href="/guide/claude-tsukaikata-shoshinsha/" data-umami-event="sss_blog_related" data-umami-event-slug="claude-tsukaikata-shoshinsha"><img src="/guide/img/claude-tsukaikata-shoshinsha.webp" width="1200" height="630" alt="架空の業務メモからClaudeでメールを下書きし、日程や約束を確認する流れ" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-14">2026年12月14日</time><b>Claudeの使い方を初心者向けに解説。架空のメモからメールを下書きする</b><span>Claudeの使い方を初心者向けに解説します。</span></span></a></li>
+<li><a href="/guide/chatgpt-gemini-claude-tsukaiwake/" data-umami-event="sss_blog_related" data-umami-event-slug="chatgpt-gemini-claude-tsukaiwake"><img src="/guide/img/chatgpt-gemini-claude-tsukaiwake.webp" width="1200" height="630" alt="ChatGPT・Gemini・Claudeを無料で試してから有料を比べる順番を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-03">2026年12月3日</time><b>ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理</b><span>ChatGPT・Gemini・Claudeの使い分けで迷う人へ。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-tsukaikata-kotsu_quick#quick" data-sss-position="guide_claude_tsukaikata_kotsu_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-tsukaikata-kotsu_bar" class="g-bar-go" data-sss-position="guide_claude_tsukaikata_kotsu_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
