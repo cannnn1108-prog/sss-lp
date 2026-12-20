@@ -157,5 +157,8 @@
  },
  "chatgpt-tsukaikata-kotsu": {
   "alt": "ChatGPTへの指示を、具体的に頼む、文脈を渡す、返事を読む、足して直すの順に並べた手順の絵"
+ },
+ "gemini-helium-github-copilot": {
+  "alt": "GitHubの発表カードの形で、Gemini HeliumがCopilotで使えるようになったことと、従量課金などの確かめる点を並べたサムネイル"
  }
 }
