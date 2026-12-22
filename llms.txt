@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [SSSの12月の講義記録：経理と確定申告・なんでも会・今年の報告会](https://aisalonsss.com/guide/sss-december-lectures-keiri-kakutei-shinkoku/)：SSS運営が12月の水曜の講義を記録しました。経理と確定申告のきほん、なんでも会、今年1年の動き報告会の題と、聞き専や途中参加でも入れる様子、アーカイブで後から見る方法をまとめます。（公開 2026-12-23）
 - [Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順](https://aisalonsss.com/guide/claude-tsukaikata-kotsu/)：Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。指示を具体的にする、理由を添える、見本を見せるなど、返答が合わないときに直す順番と、SSSで一緒に試せる場を紹介します。（公開 2026-12-21）
 - [Gemini Heliumとは？Copilotで選べる契約と試し方](https://aisalonsss.com/guide/gemini-helium-github-copilot/)：Gemini HeliumがGitHub Copilotで一般提供になりました。Gemini Heliumとは何か、使い方、選べる契約と注意点、仕事や副業で小さく試す手順を、公式の発表に沿って解説します。（公開 2026-12-21）
 - [ChatGPTの使い方のコツ：公式ヘルプに沿って指示を直す手順](https://aisalonsss.com/guide/chatgpt-tsukaikata-kotsu/)：ChatGPTの使い方のコツを、OpenAI公式ヘルプの説明に沿って整理します。具体的に頼む、文脈を渡す、返事を見て直す、自分用の設定を使うという4つの流れと、つまずきやすい所、SSSで一緒に試せる場も書きます。（公開 2026-12-20）
