@@ -166,5 +166,8 @@
  },
  "sss-december-lectures-keiri-kakutei-shinkoku": {
   "alt": "水曜の欄に印を付けた1週間の図。12月の水曜の講義の題として、経理と確定申告、なんでも会、今年1年の報告会を並べている"
+ },
+ "copilot-jetbrains-cron-trigger": {
+  "alt": "Copilot for JetBrainsのcronトリガーで、作業を決め、時刻を指定し、結果を読み、止め方を確かめる4段の手順を並べたサムネイル"
  }
 }

@@ -1,5 +1,15 @@
 [
  {
+  "slug": "copilot-jetbrains-cron-trigger",
+  "url": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/",
+  "title": "Copilot JetBrainsのcronトリガーとは？定時実行の使い方",
+  "lead": "GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。",
+  "date": "2026-12-26",
+  "thumb": "/guide/img/copilot-jetbrains-cron-trigger.webp",
+  "thumbAlt": "Copilot for JetBrainsのcronトリガーで、作業を決め、時刻を指定し、結果を読み、止め方を確かめる4段の手順を並べたサムネイル",
+  "og": "https://aisalonsss.com/guide/img/copilot-jetbrains-cron-trigger-og.jpg"
+ },
+ {
   "slug": "sss-december-lectures-keiri-kakutei-shinkoku",
   "url": "https://aisalonsss.com/guide/sss-december-lectures-keiri-kakutei-shinkoku/",
   "title": "SSSの12月の講義記録：経理と確定申告・なんでも会・今年の報告会",

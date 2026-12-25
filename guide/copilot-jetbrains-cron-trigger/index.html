@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Copilot JetBrainsのcronトリガーとは？定時実行の使い方｜SSS</title>
+<meta name="description" content="GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。Copilot cronトリガーとは何か、使い方と、仕事や副業の定期作業で試す手順、使う前の確認点をまとめます。">
+<link rel="canonical" href="https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Copilot JetBrainsのcronトリガーとは？定時実行の使い方｜SSS">
+<meta property="og:description" content="GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。Copilot cronトリガーとは何か、使い方と、仕事や副業の定期作業で試す手順、使う前の確認点をまとめます。">
+<meta property="og:url" content="https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/copilot-jetbrains-cron-trigger-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Copilot JetBrainsのcronトリガーとは？定時実行の使い方｜SSS">
+<meta name="twitter:description" content="GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。Copilot cronトリガーとは何か、使い方と、仕事や副業の定期作業で試す手順、使う前の確認点をまとめます。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/copilot-jetbrains-cron-trigger-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/#article",
+   "headline": "Copilot JetBrainsのcronトリガーとは？定時実行の使い方",
+   "description": "GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。Copilot cronトリガーとは何か、使い方と、仕事や副業の定期作業で試す手順、使う前の確認点をまとめます。",
+   "datePublished": "2026-12-26",
+   "dateModified": "2026-12-26",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/copilot-jetbrains-cron-trigger-og.jpg",
+   "keywords": "Copilot cronトリガー とは／Copilot cronトリガー 使い方",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Copilot JetBrainsのcronトリガーとは？定時実行の使い方",
+     "item": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Copilot cronトリガーは誰でも使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "対象のプランは、発表には書かれていません。JetBrainsのIDEでCopilotを使っている人が対象の更新ですが、自分の契約で使えるかは、画面の案内や公式の文書で確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "cronトリガーは正式版ですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "プレビューです。発表にそう書かれています。仕様が変わる可能性があるため、止まって困る大事な作業を最初から任せないほうが安全です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "動いている処理を止められますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "止められます。発表には、実行の詳細画面から動いている処理を停止できる、と書かれています。時刻で動かす前に、停止の操作がどこにあるかを一度見ておくと安心です。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "プログラミングの経験がなくても試せますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "JetBrainsのIDEとCopilotを使う前提の更新なので、まず自分がこのIDEを使っているかが分かれ目です。使っていない人は、先に[AIエージェントとは？例と仕事で1つ使うまでの手順](https://aisalonsss.com/guide/ai-agent-toha/)で、定期作業をAIに任せる考え方から読むのが入りやすいです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "副業で使うとき、気をつけることはありますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "会社の規則と、扱うデータを先に確かめてください。AIに渡してはいけない情報が混ざっていないか、定期実行を置いてよい環境かを見ます。収入につながるかどうかは、この機能だけでは決まりません。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-cron-trigger_header" class="nav-sss" data-sss-position="guide_copilot_jetbrains_cron_trigger_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Copilot JetBrainsのcronトリガーとは？定時実行の使い方</h1>
+<p class="g-meta"><time datetime="2026-12-26">2026年12月26日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/copilot-jetbrains-cron-trigger.webp" width="1200" height="630" alt="Copilot for JetBrainsのcronトリガーで、作業を決め、時刻を指定し、結果を読み、止め方を確かめる4段の手順を並べたサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Copilot cronトリガーとは、JetBrains向けGitHub Copilotの自動化機能Automationsで、決めた時刻にタスクを動かす仕組みです。2026年12月24日のGitHubの更新で、プレビューとして加わりました。試すときは、定期作業を1つ決めて時刻を指定します。</p>
+<ul><li>cronトリガーは時刻を指定してタスクを動かす機能で、プレビュー段階です</li><li>実行の詳細画面から、動いている処理を止められます</li><li>接続した別の環境の上でも、チャットを始められます</li><li>MCPサーバーが途中で入力を求めたとき、チャットの入力欄で答えられます</li><li>対象プランや料金は、発表には書かれていません</li></ul>
+<p class="g-sss-top"><span>SSSでは、Copilotの定時実行のような新しい機能を、毎日の作業会で一緒に触って試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-cron-trigger_top" class="g-sss-top-a" data-sss-position="guide_copilot_jetbrains_cron_trigger_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-flow --><figure class="fg fg-flow" id="fig-flow" data-fig="flow" role="group" aria-label="Copilot for JetBrainsのAutomationsで、定期作業を1つ決めてから時刻を指定し、結果を読み、止め方を確かめるまでの順番を並べた図"><span class="fg-kicker">定時実行の流れ</span><p class="fg-ttl">作業を1つ決め、時刻を指定し、結果を読んでから任せる</p><ol><li><span class="t">定期作業を<span class="n">1</span>つに絞る</span><span class="d">最初は読むだけで書き換えない作業にする</span></li><li><span class="t">タスクを日本語で書く</span><span class="d">何を見て何を出すか、書き換えないことまで書く</span></li><li class="key"><span class="t">cronトリガーで時刻を指定</span><span class="d">指定の形式は発表に書かれていない</span></li><li><span class="t">自分がいる時間に動かして読む</span><span class="d">期待と違えば文章を直す</span></li><li><span class="t">詳細画面で止め方を確かめる</span><span class="d">動いている処理は画面から止められる</span></li></ol><figcaption>時刻で動かす前に、手で動かして結果を読む段が入ります。</figcaption></figure><!-- fg:end fig-flow -->
+<h2>何が発表されたか？</h2>
+<p>発表元はGitHub公式のChangelogで、日付は2026年12月24日です。JetBrainsのIDE向けCopilotの更新をまとめた発表で、出典はこちらです。</p>
+<p><a href="https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/" target="_blank" rel="noopener noreferrer">https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</a></p>
+<p>目玉はAutomationsのcronトリガーで、プレビューと書かれています。そのほかに、次の変更が並んでいます。</p>
+<ul><li>インラインチャットの会話を、承認前の変更ごとCopilot Chatへ移せる。</li><li>エージェントが道具の実行を求めたとき、理由を添えて断る、またはコマンドを写して先に確認できる。</li><li>Autopilotがエージェントモードの選択肢に出る。</li><li>社内のMCPサーバーなどへ直接つなぐための、プロキシの例外設定が加わる。</li></ul>
+<p>発表は記事の日付より前の2026年12月24日付です。ここに書いた内容は、出典のページで確かめた範囲に限っています。</p>
+<h2>Copilot cronトリガーとは？何が変わるか</h2>
+<p>cronとは、決めた時刻や間隔で処理を動かす仕組みの呼び名です。Copilot for JetBrainsのAutomationsは、前から使えます。仕組みの基本は<a href="https://aisalonsss.com/guide/copilot-jetbrains-automation/">Copilot for JetBrainsの自動化とは？使い方と試す手順</a>で書きました。共有リンクの使い方は<a href="https://aisalonsss.com/guide/copilot-automations-sharing/">Copilot Automationsとは？共有リンクとコピーの使い方</a>にあります。</p>
+<p>今回の変化は、動かす合図に時刻が加わったことです。これまでは、自分が開始の操作をする必要がありました。cronトリガーがあれば、決めた時刻にタスクが動きます。人が席にいない時間でも、定期作業を回す土台ができます。</p>
+<p>発表には、実行の詳細画面から動いている処理を止められる、とも書かれています。時刻で動く機能は、止め方が分かって初めて安心して試せます。止める手段が画面にあることは、先に押さえておく点です。</p>
+<p>リモートの変更もあります。リモートホストが許可していれば、接続先の環境から直接チャットを始められます。リモートアクセスを有効にすると、他のCopilotクライアントから、自分のパソコン上でセッションを始めることもできます。</p>
+<h2>仕事や副業でどうやって使うか？</h2>
+<p>JetBrainsのIDEを使う人が対象です。会社の仕事でも、副業で作った小さなツールやサイトの保守でも、同じ手順で試せます。</p>
+<p>例として、副業で運用している自作の小さなツールを考えます。毎週決まった曜日に、コードの中の未対応メモを洗い出して一覧にする作業です。人がやると忘れがちなので、時刻つきのタスクに向いています。</p>
+<ol><li>定期でやりたい作業を1つに絞ります。最初は、読むだけで何も書き換えない作業を選びます。たとえば、未対応メモの一覧づくりです。</li><li>Automationsにタスクを作り、作業の中身を日本語で書きます。何を見て、何を出力するか、書き換えはしないことまで書きます。</li><li>cronトリガーで時刻を指定します。書き方の細かい形式は、発表には書かれていません。自分の画面の案内で確かめてください。</li><li>最初は自分が画面の前にいる時間に動かし、結果を読みます。期待と違えば、タスクの文章を直します。</li><li>数日続けて問題がなければ、時刻を本来の時間にずらします。動きがおかしいときは、詳細画面から止めます。</li></ol>
+<p>手順1の、読むだけの作業から始めるのは、私たち運営の勧めです。公式の発表に書かれた手順ではありません。ファイルを書き換える作業は、結果の見方に慣れてからにしてください。</p>
+<p>仕組みの発想は、AIエージェントの使い方とつながっています。入門は<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>にまとめています。</p>
+<h2>使う前に何を確かめるか？</h2>
+<p>公式の発表に書かれていないことは、次のとおりです。ここは推測せず、使う前に自分で確かめてください。</p>
+<ul><li>対象のプランや料金。発表には書かれていません。</li><li>動かせる間隔や、時刻の指定の形式。発表には書かれていません。</li><li>自分のパソコンが閉じているときに動くかどうか。発表には書かれていません。</li><li>プレビューの機能が、今後どう変わるか。発表には書かれていません。</li></ul>
+<p>発表に書かれている点もあります。cronトリガーはプレビューです。エンタープライズの管理設定でsandboxを有効にすると、ローカルのharness（エージェントを動かす土台）が無効になる、とも書かれています。会社の環境で使う人は、管理者の設定を先に確かめてください。</p>
+<p>承認の選び方も決めておきます。権限の選択肢は、Manual ApprovalsとAllow Allです。エージェントセッションのAssisted approvalsは、一般提供になりました。時刻で自動実行する機能は、人の目が離れやすくなります。</p>
+<p>初めて使う間は、Manual Approvalsで1つずつ内容を見るほうが、様子をつかみやすいはずです。これも運営の考えで、発表の推奨ではありません。</p>
+<p>会社の仕事に使うなら、社内の規則も確認してください。コードや資料をAIに渡してよいか、定期実行を置いてよいかは、会社ごとに決まりがあります。AIを副業に使う前の確認は、<a href="https://aisalonsss.com/guide/ai-fukugyo-shoshinsha-hajimekata/">AI副業の始め方：初心者が会社の規則と勧誘を確かめて試作する手順</a>も読んでください。</p>
+<!-- fg:start fig-approval --><figure class="fg fg-branch" id="fig-approval" data-fig="branch" role="group" aria-label="ツールの実行をどこまで任せるかで、Manual ApprovalsとAllow Allのどちらを選ぶかを分けた図。初めての間は前者、動きを確かめてからは後者を検討する"><span class="fg-kicker">承認の選び方</span><p class="fg-ttl">慣れるまでは、1つずつ内容を見る側から始める</p><div class="q">ツールの実行を、どこまでAIに任せるか</div><div class="outs o2"><div class="out"><span class="c">初めて使う間</span><span class="r">Manual Approvals</span><span class="d">1つずつ内容を見て承認する</span></div><div class="out fg-warn"><span class="c">動きを確かめてから</span><span class="r">Allow Allを検討</span><span class="d">会社の規則と扱うデータを先に確かめる</span></div></div><figcaption>時刻で動く機能ほど、人の目が離れやすいので、承認の選び方を先に決めます。</figcaption></figure><!-- fg:end fig-approval -->
+<h2>Copilotの定時実行をSSSでどう実践するか？</h2>
+<p>SSSは、Discordで運営しているAIコミュニティです。2026年4月に始まりました。毎日のAIニュースには、このような新機能の発表が届きます。</p>
+<p>もくもく作業会は、毎日開いています。ここに自分の定期作業を持ち込み、cronトリガーで動かすタスクの文章を書いて、一緒に試せます。毎週水曜のZOOM講義では、AI自動化やAI秘書といったテーマで、仕組みの考え方に触れられます。録画はアーカイブに残ります。</p>
+<p>設定で止まったときは、日中のAI実践会に画面を持ち込めます。実践会は不定期で、月4〜5回ひらいています。タスクの書き方や承認の選び方を、その場で一緒に直せます。</p>
+<p>自分の作業に合うかどうかは、人によって違います。成果や時間の短縮を約束する場ではありません。まず作業会をのぞいて、ほかの人が何を自動化しているかを見るところから始められます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-cron-trigger_body" data-sss-position="guide_copilot_jetbrains_cron_trigger_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Copilot cronトリガーは誰でも使えますか。</h3>
+<p>対象のプランは、発表には書かれていません。JetBrainsのIDEでCopilotを使っている人が対象の更新ですが、自分の契約で使えるかは、画面の案内や公式の文書で確かめてください。</p>
+<h3>Q. cronトリガーは正式版ですか。</h3>
+<p>プレビューです。発表にそう書かれています。仕様が変わる可能性があるため、止まって困る大事な作業を最初から任せないほうが安全です。</p>
+<h3>Q. 動いている処理を止められますか。</h3>
+<p>止められます。発表には、実行の詳細画面から動いている処理を停止できる、と書かれています。時刻で動かす前に、停止の操作がどこにあるかを一度見ておくと安心です。</p>
+<h3>Q. プログラミングの経験がなくても試せますか。</h3>
+<p>JetBrainsのIDEとCopilotを使う前提の更新なので、まず自分がこのIDEを使っているかが分かれ目です。使っていない人は、先に<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>で、定期作業をAIに任せる考え方から読むのが入りやすいです。</p>
+<h3>Q. 副業で使うとき、気をつけることはありますか。</h3>
+<p>会社の規則と、扱うデータを先に確かめてください。AIに渡してはいけない情報が混ざっていないか、定期実行を置いてよい環境かを見ます。収入につながるかどうかは、この機能だけでは決まりません。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>cronトリガーのような新機能は、SSSの毎日のAIニュースで知り、もくもく作業会で自分の作業に当てて試せます。設定で止まったときは、日中のAI実践会に画面を持ち込めます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-cron-trigger_end" class="btn" data-sss-position="guide_copilot_jetbrains_cron_trigger_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_copilot_jetbrains_cron_trigger_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/copilot-automations-sharing/" data-umami-event="sss_blog_related" data-umami-event-slug="copilot-automations-sharing"><img src="/guide/img/copilot-automations-sharing.webp" width="1200" height="630" alt="自動化を作り、コピーか共有リンクで広げ、道具を足して動かす流れを順番に並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-16">2026年12月16日</time><b>Copilot Automationsとは？共有リンクとコピーの使い方</b><span>Copilot Automationsとは何かを整理し、12月15日の更新で加わった共有リンクとコピーの使い方、成果物とブランチ切り替えの新しい道具、試す前に確かめる点をまとめます。</span></span></a></li>
+<li><a href="/guide/copilot-jetbrains-automation/" data-umami-event="sss_blog_related" data-umami-event-slug="copilot-jetbrains-automation"><img src="/guide/img/copilot-jetbrains-automation.webp" width="1200" height="630" alt="Copilot for JetBrainsの自動化を、版の更新、作業の絞り込み、手動での確認、定期実行の順に試すことを示したサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-02">2026年12月2日</time><b>Copilot for JetBrainsの自動化とは？使い方と試す手順</b><span>GitHub Copilot for JetBrainsに、作業を定期実行する自動化機能がプレビューで加わりました。</span></span></a></li>
+<li><a href="/guide/ai-fukugyo-shoshinsha-hajimekata/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-fukugyo-shoshinsha-hajimekata"><img src="/guide/img/ai-fukugyo-shoshinsha-hajimekata.webp" width="1200" height="630" alt="AI副業の始め方を、会社の規則の確認から試作、見直し、条件の書き出しまで階段で示した図" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-17">2026年12月17日</time><b>AI副業の始め方：初心者が会社の規則と勧誘を確かめて試作する手順</b><span>AI副業の始め方を初心者向けに整理しました。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-cron-trigger_quick#quick" data-sss-position="guide_copilot_jetbrains_cron_trigger_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=copilot-jetbrains-cron-trigger_bar" class="g-bar-go" data-sss-position="guide_copilot_jetbrains_cron_trigger_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
