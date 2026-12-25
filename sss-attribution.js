@@ -63,15 +63,18 @@
     var c = (new URLSearchParams(location.search).get('ref') || '').toUpperCase();
     if (RE.test(c) && !load()) localStorage.setItem(KEY, JSON.stringify({ c: c, t: Date.now() }));
   } catch (_) {}
+  // 「紹介してくれた人がいる方はこちら」（/join?ask=1）も、覚えている紹介があればその紹介を渡す（最初の紹介を優先）
+  var ASK = 'https://sss-partner.pages.dev/join?ask=1', SEL = 'a[href^="https://univa.cc/"],a[href^="' + ASK + '"]';
   function rewrite(a) {
     var r = load();
-    if (!r || !a || !a.href || a.href.indexOf('https://univa.cc/') !== 0) return;
-    a.href = 'https://sss-partner.pages.dev/join?ref=' + r.c + '&t=' + r.t;
+    if (!r || !a || !a.href) return;
+    if (a.href.indexOf('https://univa.cc/') === 0) a.href = 'https://sss-partner.pages.dev/join?ref=' + r.c + '&t=' + r.t;
+    else if (a.href === ASK) a.href = ASK + '&ref=' + r.c + '&t=' + r.t;
   }
-  function all() { if (load()) document.querySelectorAll('a[href^="https://univa.cc/"]').forEach(rewrite); }
+  function all() { if (load()) document.querySelectorAll(SEL).forEach(rewrite); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
   document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href^="https://univa.cc/"]');
+    var a = e.target.closest && e.target.closest(SEL);
     if (a) rewrite(a);
   }, true);
 })();
