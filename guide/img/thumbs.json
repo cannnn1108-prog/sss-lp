@@ -169,5 +169,8 @@
  },
  "copilot-jetbrains-cron-trigger": {
   "alt": "Copilot for JetBrainsのcronトリガーで、作業を決め、時刻を指定し、結果を読み、止め方を確かめる4段の手順を並べたサムネイル"
+ },
+ "sss-beginner-first-two-weeks": {
+  "alt": "SSSに入ってから2週間の使い方を、自己紹介、AIニュース、作業会、講義の録画、AI実践会の順に並べた手順の絵"
  }
 }

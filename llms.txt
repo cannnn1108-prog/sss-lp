@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [SSSはAI初心者でも入れる？未経験から最初の2週間にやること](https://aisalonsss.com/guide/sss-beginner-first-two-weeks/)：SSSは初心者でも入れるのか。AIほぼ未経験でSSSに入った人は、最初の2週間に何をするとよいか。毎日の作業会、毎日届くAIニュース、水曜の講義アーカイブ、日中のAI実践会の使い方を、SSS運営がFACTSにある事実だけで整理しました。（公開 2026-12-26）
 - [Copilot JetBrainsのcronトリガーとは？定時実行の使い方](https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/)：GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。Copilot cronトリガーとは何か、使い方と、仕事や副業の定期作業で試す手順、使う前の確認点をまとめます。（公開 2026-12-26）
 - [SSSの12月の講義記録：経理と確定申告・なんでも会・今年の報告会](https://aisalonsss.com/guide/sss-december-lectures-keiri-kakutei-shinkoku/)：SSS運営が12月の水曜の講義を記録しました。経理と確定申告のきほん、なんでも会、今年1年の動き報告会の題と、聞き専や途中参加でも入れる様子、アーカイブで後から見る方法をまとめます。（公開 2026-12-23）
 - [Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順](https://aisalonsss.com/guide/claude-tsukaikata-kotsu/)：Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。指示を具体的にする、理由を添える、見本を見せるなど、返答が合わないときに直す順番と、SSSで一緒に試せる場を紹介します。（公開 2026-12-21）

@@ -1,5 +1,15 @@
 [
  {
+  "slug": "sss-beginner-first-two-weeks",
+  "url": "https://aisalonsss.com/guide/sss-beginner-first-two-weeks/",
+  "title": "SSSはAI初心者でも入れる？未経験から最初の2週間にやること",
+  "lead": "SSSは初心者でも入れるのか。",
+  "date": "2026-12-26",
+  "thumb": "/guide/img/sss-beginner-first-two-weeks.webp",
+  "thumbAlt": "SSSに入ってから2週間の使い方を、自己紹介、AIニュース、作業会、講義の録画、AI実践会の順に並べた手順の絵",
+  "og": "https://aisalonsss.com/guide/img/sss-beginner-first-two-weeks-og.jpg"
+ },
+ {
   "slug": "copilot-jetbrains-cron-trigger",
   "url": "https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/",
   "title": "Copilot JetBrainsのcronトリガーとは？定時実行の使い方",
