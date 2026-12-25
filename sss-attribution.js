@@ -45,3 +45,33 @@
     if (link) clicked(link);
   });
 })();
+
+/* SSS referral v1 (L-20261218-13). Keeps the FIRST referral code for 90 days and sends
+   the registration buttons through sss-partner /join, which records it and redirects to the
+   same UnivaPay page. Without a valid code nothing changes. */
+(function () {
+  'use strict';
+  var KEY = 'sss_ref', DAYS90 = 90 * 864e5, RE = /^[A-HJ-KMNP-Z2-9]{8}$/;
+  function load() {
+    try {
+      var r = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (r && RE.test(r.c) && typeof r.t === 'number' && Date.now() - r.t <= DAYS90) return r;
+    } catch (_) {}
+    return null;
+  }
+  try {
+    var c = (new URLSearchParams(location.search).get('ref') || '').toUpperCase();
+    if (RE.test(c) && !load()) localStorage.setItem(KEY, JSON.stringify({ c: c, t: Date.now() }));
+  } catch (_) {}
+  function rewrite(a) {
+    var r = load();
+    if (!r || !a || !a.href || a.href.indexOf('https://univa.cc/') !== 0) return;
+    a.href = 'https://sss-partner.pages.dev/join?ref=' + r.c + '&t=' + r.t;
+  }
+  function all() { if (load()) document.querySelectorAll('a[href^="https://univa.cc/"]').forEach(rewrite); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://univa.cc/"]');
+    if (a) rewrite(a);
+  }, true);
+})();
