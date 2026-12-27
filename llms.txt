@@ -28,6 +28,7 @@
 - 「入れば自動で稼げる」と思っている人。AIは魔法ではなく、手を動かす場と仲間を提供するコミュニティです
 
 ## ブログ記事（新しい順・SSS運営が書いた記事。SSSの案内を含む）
+- [AI副業の初心者向け求人はどう探す？応募前に確かめる点と試し方](https://aisalonsss.com/guide/ai-fukugyo-shoshinsha-kyujin-kakunin/)：AI副業の初心者向け求人を探す手順を整理します。厚生労働省の副業・兼業ガイドラインと消費者庁の情報をもとに、勤め先の規則、募集内容、仕事のための支払いを求められる話を応募前に確かめる点と、試作の進め方を書きます。（公開 2026-12-28）
 - [AIエージェントは無料で使える？無料枠の確かめ方と試す手順](https://aisalonsss.com/guide/ai-agent-muryo-tsukaeru/)：AIエージェントを無料で使えるか知りたい人へ。ChatGPTとGeminiの公式ページで確かめた無料の範囲の読み方と、有料にする前に小さく試す手順を、SSS運営が整理します。（公開 2026-12-27）
 - [SSSはAI初心者でも入れる？未経験から最初の2週間にやること](https://aisalonsss.com/guide/sss-beginner-first-two-weeks/)：SSSは初心者でも入れるのか。AIほぼ未経験でSSSに入った人は、最初の2週間に何をするとよいか。毎日の作業会、毎日届くAIニュース、水曜の講義アーカイブ、日中のAI実践会の使い方を、SSS運営がFACTSにある事実だけで整理しました。（公開 2026-12-26）
 - [Copilot JetBrainsのcronトリガーとは？定時実行の使い方](https://aisalonsss.com/guide/copilot-jetbrains-cron-trigger/)：GitHub Copilot for JetBrainsに12月24日、cronトリガー（プレビュー）が加わりました。Copilot cronトリガーとは何か、使い方と、仕事や副業の定期作業で試す手順、使う前の確認点をまとめます。（公開 2026-12-26）
