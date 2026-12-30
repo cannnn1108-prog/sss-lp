@@ -184,5 +184,8 @@
  },
  "nano-banana-3-tsukaikata": {
   "alt": "Googleが2026年12月8日に発表した画像モデルNano Banana 3の、選んで直す・層に分ける・透過などの機能を並べたカード"
+ },
+ "claude-nihongo-tsukaikata": {
+  "alt": "Claudeに日本語で頼むときの指示の直し方を、言語、相手と場面、長さと形、直す点、見本に残す順に並べたサムネイル"
  }
 }

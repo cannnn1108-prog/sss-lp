@@ -1,5 +1,15 @@
 [
  {
+  "slug": "claude-nihongo-tsukaikata",
+  "url": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/",
+  "title": "Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方",
+  "lead": "Claudeの使い方を日本語で知りたい人へ。",
+  "date": "2026-12-31",
+  "thumb": "/guide/img/claude-nihongo-tsukaikata.webp",
+  "thumbAlt": "Claudeに日本語で頼むときの指示の直し方を、言語、相手と場面、長さと形、直す点、見本に残す順に並べたサムネイル",
+  "og": "https://aisalonsss.com/guide/img/claude-nihongo-tsukaikata-og.jpg"
+ },
+ {
   "slug": "nano-banana-3-tsukaikata",
   "url": "https://aisalonsss.com/guide/nano-banana-3-tsukaikata/",
   "title": "Nano Banana 3の画像編集：レイヤー分割と透過の確かめ方",

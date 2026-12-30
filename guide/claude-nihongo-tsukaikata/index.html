@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方｜SSS</title>
+<meta name="description" content="Claudeの使い方を日本語で知りたい人へ。公式の多言語対応の文書に何が書かれているかと、日本語で指示を出して答えを直す手順を、SSS運営が公式文書で確かめて整理しました。">
+<link rel="canonical" href="https://aisalonsss.com/guide/claude-nihongo-tsukaikata/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方｜SSS">
+<meta property="og:description" content="Claudeの使い方を日本語で知りたい人へ。公式の多言語対応の文書に何が書かれているかと、日本語で指示を出して答えを直す手順を、SSS運営が公式文書で確かめて整理しました。">
+<meta property="og:url" content="https://aisalonsss.com/guide/claude-nihongo-tsukaikata/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/claude-nihongo-tsukaikata-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方｜SSS">
+<meta name="twitter:description" content="Claudeの使い方を日本語で知りたい人へ。公式の多言語対応の文書に何が書かれているかと、日本語で指示を出して答えを直す手順を、SSS運営が公式文書で確かめて整理しました。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/claude-nihongo-tsukaikata-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/#article",
+   "headline": "Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方",
+   "description": "Claudeの使い方を日本語で知りたい人へ。公式の多言語対応の文書に何が書かれているかと、日本語で指示を出して答えを直す手順を、SSS運営が公式文書で確かめて整理しました。",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/claude-nihongo-tsukaikata-og.jpg",
+   "keywords": "claude 使い方 日本語",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方",
+     "item": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Claudeは日本語だけで使えますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "日本語の指示だけで使えます。公式の多言語対応の文書に、日本語は評価表の言語として載っています。答えの言語を決めたいときは、指示に「日本語で答えてください」と書くと、返す言語を言葉で決められます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "日本語と英語で、答えの質は違いますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "文書には、言語ごとに性能が違うと書かれています。どのくらい違うかは、文書の表で見られます。ただし、表の差が小さいときは測定の揺れの範囲だと、文書自身が注記しています。自分の用途では、実際の文章で試して比べるのが確かです。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "日本語で頼むとき、ローマ字で書いてもいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "文書は、ローマ字のような置き換えではなく、その言語の文字で渡すと結果が良くなると説明しています。日本語は、ひらがな・カタカナ・漢字のまま入力してください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "答えが英語になったらどうすればいいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "指示に返す言語を書き足します。「日本語で答えてください」の1文で足ります。仕事で毎回使う指示は、冒頭に言語と口調を決めた形で、保存しておくと取り直しが減ります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "この記事の内容は今も同じですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "引用した文書には、更新日の表示がありませんでした。2026年12月31日に確認した内容です。表の中身や対応するモデルは変わることがあるので、使う前に[公式の文書](https://docs.anthropic.com/en/docs/build-with-claude/multilingual-support)で今の内容を見てください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-nihongo-tsukaikata_header" class="nav-sss" data-sss-position="guide_claude_nihongo_tsukaikata_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方</h1>
+<p class="g-meta"><time datetime="2026-12-31">2026年12月31日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/claude-nihongo-tsukaikata.webp" width="1200" height="630" alt="Claudeに日本語で頼むときの指示の直し方を、言語、相手と場面、長さと形、直す点、見本に残す順に並べたサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Claudeは日本語で指示を出し、日本語で答えを受け取れます。Anthropicの開発者向け公式文書には、日本語が多言語対応の評価表に載っています。使い方の基本は、日本語で普通に頼み、返す言語や口調を指示の中で言葉にすることです。</p>
+<ul><li>公式文書は、Claudeが会話から返す言語を判断すると説明しています。</li><li>返す言語を決めたいときは、指示にはっきり書くと安定します。</li><li>文字は、ローマ字の当て字ではなく、日本語の文字のまま渡します。</li><li>答えがずれたら、直す点を1つずつ日本語で伝えて取り直します。</li><li>公式文書の表は、モデル同士の順位づけには使わない前提で書かれています。</li></ul>
+<p class="g-sss-top"><span>SSSでは、Claudeに日本語で出した指示を、作業会や実践会に持ち込んで一緒に直せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-nihongo-tsukaikata_top" class="g-sss-top-a" data-sss-position="guide_claude_nihongo_tsukaikata_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-bunki --><figure class="fg fg-branch" id="fig-bunki" data-fig="branch" role="group" aria-label="Claudeに日本語で頼んだ後、答えの言語がずれたか、言語は合うが口調や形がずれたか、合っているかで次にすることが分かれる図"><span class="fg-kicker">日本語で頼んだ後の分かれ道</span><p class="fg-ttl">返ってきた答えの言語と形で、次の一手が決まる</p><div class="q">日本語で頼んだ答えは、どうだった？</div><div class="outs o3"><div class="out"><span class="c">英語で返ってきた</span><span class="r">返す言語を書き足す</span><span class="d">「日本語で答えてください」を指示に足す</span></div><div class="out"><span class="c">日本語だが口調や形が違う</span><span class="r">相手と場面、形を書く</span><span class="d">ですます調か、箇条書きか、を決める</span></div><div class="out"><span class="c">合っていた</span><span class="r">指示を見本として残す</span><span class="d">次の依頼で貼って使う</span></div></div><figcaption>言語がずれたときは言語を、口調がずれたときは相手と形を直します。</figcaption></figure><!-- fg:end fig-bunki -->
+<h2>Claudeは日本語で使える？</h2>
+<p>使えます。根拠は、Anthropicが公開している<a href="https://docs.anthropic.com/en/docs/build-with-claude/multilingual-support" target="_blank" rel="noopener noreferrer">Multilingual support（多言語対応）</a>の文書です。ここには、Claudeが多くの言語で動くことと、評価の表が載っています。</p>
+<p>表の中に、日本語の行があります。英語の成績を基準にして、各言語の成績を割合で並べた表です。ただし、この記事では数値を引きません。文書には更新日の表示がなく、数値が今も同じか、記事の側で確かめきれないためです。数値を見たい方は、上のリンクで現在の表を開いてください。2026年12月31日に確認した時点では、日本語は表に載っていました。</p>
+<p>文書には、次のような注意も書かれています。</p>
+<ul><li>表の言語以外にも、Claudeが対応できる言語は多い。</li><li>言語ごとに性能は違うので、自分の用途で試すこと。</li><li>表は、同じモデルの中で言語を比べるための物で、モデルの優劣を決める物ではない。</li></ul>
+<p>つまり、日本語で使えるかどうかは、公式文書の表で入口を確かめたうえで、自分の仕事の文章で試して判断することになります。</p>
+<h3>この文書は何について書かれたものか</h3>
+<p>注意が1点あります。上の文書は、アプリを作る開発者向けのAPIの説明です。画面から使うアプリの操作や、表示の言語の設定は、別のヘルプに書かれています。この記事では、アプリの画面の操作は書きません。実際に使う画面の案内は、Claudeのヘルプで確かめてください。</p>
+<p>Claudeそのものの始め方は<a href="https://aisalonsss.com/guide/claude-tsukaikata-shoshinsha/">Claudeの使い方を初心者向けに解説。架空のメモからメールを下書きする</a>に書いています。この記事は、その中の「日本語で頼む」部分に絞っています。</p>
+<h2>日本語で指示するにはどうすればいい？</h2>
+<p>公式文書の「ベストプラクティス」の考え方を、日本語で使うときに置き換えると、次の4つになります。</p>
+<p><strong>言語を指定する。</strong> 文書は、Claudeが対象の言語を自動で見分けられるとしたうえで、入力と出力の言語を明示すると信頼性が上がると説明しています。日本語の例なら「日本語で答えてください」の1文を足すだけです。</p>
+<p><strong>文字をそのまま渡す。</strong> 文書は、ローマ字などに置き換えず、その言語の文字で渡すのがよいとしています。日本語の文章は、ひらがな・カタカナ・漢字のまま貼ります。</p>
+<p><strong>口調を言葉にする。</strong> 文書には、自然な話し言葉のように書くよう頼むと、流れが良くなる例が出ています。日本語なら「ですます調で」「社内向けのくだけた文で」のように、相手と場面を書きます。</p>
+<p><strong>文化や場面を添える。</strong> 文書は、言葉を置き換えるだけでなく、地域や文化への目配りが要る場面があると述べています。日本語のメールなら、宛先が取引先か社内か、季節の挨拶が要るか、を一言添えます。</p>
+<p>たとえば、次のような頼み方です。</p>
+<p>日本語の指示の例：取引先への日程変更のお願いのメールを、ですます調で書いてください。丁寧だが長くしないでください。日本語で答えてください。</p>
+<p>内容は架空の例です。実際には、自分の用件に合わせて書き換えてください。</p>
+<h2>日本語の指示を直すにはどうすればいい？</h2>
+<p>一度で思いどおりにならないときは、次の順で直します。</p>
+<ol><li>返す言語と口調を、指示の最初か最後に書き足す。</li><li>誰に向けた文章か、場面はどこか、を1行で足す。</li><li>長さや形を決める。箇条書きか、段落か、何行までか。</li><li>気に入らなかった所を1つだけ指して、日本語で直しを頼む。</li><li>良かった文を残し、次の依頼の見本として貼る。</li></ol>
+<p>このうち、3と4が効きやすいのは、直す点を絞ると答えの違いが読み取りやすいからです。複数を同時に変えると、どの変更が効いたのか分かりません。</p>
+<p>指示そのものを具体的に直す手順は、<a href="https://aisalonsss.com/guide/claude-tsukaikata-kotsu/">Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順</a>で整理しています。</p>
+<!-- fg:start fig-naoshi --><figure class="fg fg-flow" id="fig-naoshi" data-fig="flow" role="group" aria-label="日本語の指示を直すときの順番を、言語と口調、相手と場面、長さと形、直す点の指定、良い文の保存の順に並べた図"><span class="fg-kicker">指示を直す順番</span><p class="fg-ttl">言語、相手、形、直しの順に、1つずつ足す</p><ol><li class="key"><span class="t">言語と口調を書く</span><span class="d">日本語で、ですます調で</span></li><li><span class="t">相手と場面を書く</span><span class="d">取引先か社内か</span></li><li><span class="t">長さと形を決める</span><span class="d">箇条書きか段落か</span></li><li><span class="t">直す点を<span class="n">1</span>つ指す</span><span class="d">変えるのは1か所だけ</span></li><li><span class="t">良かった文を残す</span><span class="d">次の依頼の見本にする</span></li></ol><figcaption>直す点を1つに絞ると、どの変更が効いたかが読み取れます。</figcaption></figure><!-- fg:end fig-naoshi -->
+<h2>つまずきやすい所はどこか？</h2>
+<p>日本語で使うときに止まりやすい所を、公式文書の内容と照らして挙げます。</p>
+<p><strong>答えが英語で返ってくる。</strong> 文書は、Claudeが会話から返す言語を推測すると書いています。英語の資料を貼ったあとなどは、英語に寄ることがあります。指示に「日本語で答えてください」と足せば、返す言語を言葉で決められます。</p>
+<p><strong>言い回しが硬い、または不自然に感じる。</strong> 口調と場面が決まっていないと、どの場面にも合う平均的な文になりがちです。宛先との関係と、避けたい言い方を書きます。</p>
+<p><strong>固有名詞や専門語が違う。</strong> 固有名詞は、自分で確かめる必要があります。公式文書も、自分の用途の言語で試すよう勧めています。社名、人名、制度名、金額は、元の資料と見比べてから使います。</p>
+<p><strong>外に出す文章をそのまま使う。</strong> Claudeの答えは下書きとして扱い、送る前に自分の目で読みます。事実関係と宛名は、特に読み直します。</p>
+<h2>日本語で使う前に何を確かめるか？</h2>
+<p>本番の仕事で使う前に、次の3点を確かめておくと安心です。</p>
+<ul><li>個人情報や社外秘を貼らない。架空の例に置き換えて試す。</li><li>使うプランや画面の機能は、Claudeのヘルプで今の内容を確かめる。</li><li>答えは下書きとして読み、数字と固有名詞は元の資料と照らす。</li></ul>
+<p>三つ目の確認は、AIの種類にかかわらず共通です。ChatGPTやGeminiとの違いを見たいときは、<a href="https://aisalonsss.com/guide/chatgpt-gemini-claude-tsukaiwake/">ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理</a>が参考になります。</p>
+<h2>Claudeの日本語の使い方をSSSでどう実践するか？</h2>
+<p>SSSは、月額2,980円（税込）で、いつでも解約できるDiscordのAIコミュニティです。日本語の指示を直す練習は、ひとりだと止まりやすい作業です。SSSでは、その場で一緒に試せます。</p>
+<p>毎日開いているもくもく作業会では、Claudeに出した指示と答えを画面で見せて、「ここだけ直したい」と相談できます。聞き専でも参加できます。日中のAI実践会は、運営の記録では2026年9月時点で月4〜5回、不定期に開いています。作業会形式で、その場で改善していく会です。持ち込む題材には、占い、企業へのAI導入、YouTube、アフィリエイト、AI自動化、AI秘書といったテーマがあります。</p>
+<p>毎週水曜のZOOM講義はアーカイブに残るので、出られない日も後から見られます。毎日のAIニュースで新しい機能を知り、作業会で触ってみる、という流れも使えます。成果や上達を約束するものではありません。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-nihongo-tsukaikata_body" data-sss-position="guide_claude_nihongo_tsukaikata_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Claudeは日本語だけで使えますか。</h3>
+<p>日本語の指示だけで使えます。公式の多言語対応の文書に、日本語は評価表の言語として載っています。答えの言語を決めたいときは、指示に「日本語で答えてください」と書くと、返す言語を言葉で決められます。</p>
+<h3>Q. 日本語と英語で、答えの質は違いますか。</h3>
+<p>文書には、言語ごとに性能が違うと書かれています。どのくらい違うかは、文書の表で見られます。ただし、表の差が小さいときは測定の揺れの範囲だと、文書自身が注記しています。自分の用途では、実際の文章で試して比べるのが確かです。</p>
+<h3>Q. 日本語で頼むとき、ローマ字で書いてもいいですか。</h3>
+<p>文書は、ローマ字のような置き換えではなく、その言語の文字で渡すと結果が良くなると説明しています。日本語は、ひらがな・カタカナ・漢字のまま入力してください。</p>
+<h3>Q. 答えが英語になったらどうすればいいですか。</h3>
+<p>指示に返す言語を書き足します。「日本語で答えてください」の1文で足ります。仕事で毎回使う指示は、冒頭に言語と口調を決めた形で、保存しておくと取り直しが減ります。</p>
+<h3>Q. この記事の内容は今も同じですか。</h3>
+<p>引用した文書には、更新日の表示がありませんでした。2026年12月31日に確認した内容です。表の中身や対応するモデルは変わることがあるので、使う前に<a href="https://docs.anthropic.com/en/docs/build-with-claude/multilingual-support" target="_blank" rel="noopener noreferrer">公式の文書</a>で今の内容を見てください。</p>
+<h2>参考にした出典</h2>
+<ul><li>Anthropic, Multilingual support: <a href="https://docs.anthropic.com/en/docs/build-with-claude/multilingual-support" target="_blank" rel="noopener noreferrer">https://docs.anthropic.com/en/docs/build-with-claude/multilingual-support</a></li></ul>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事の手順は、毎日開いているもくもく作業会や、日中のAI実践会で一緒に試せます。Claudeに出した日本語の指示と答えを画面で見せて、言語や形式の指定をその場で直していけます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-nihongo-tsukaikata_end" class="btn" data-sss-position="guide_claude_nihongo_tsukaikata_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_claude_nihongo_tsukaikata_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/claude-tsukaikata-kotsu/" data-umami-event="sss_blog_related" data-umami-event-slug="claude-tsukaikata-kotsu"><img src="/guide/img/claude-tsukaikata-kotsu.webp" width="1200" height="630" alt="Claudeへの指示を直す手順を、条件決めから見比べまで順番に並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-21">2026年12月21日</time><b>Claudeの使い方のコツ：公式の指針で指示を具体的に直す手順</b><span>Claudeの使い方のコツを、Anthropic公式の指針に沿って整理します。</span></span></a></li>
+<li><a href="/guide/claude-tsukaikata-shoshinsha/" data-umami-event="sss_blog_related" data-umami-event-slug="claude-tsukaikata-shoshinsha"><img src="/guide/img/claude-tsukaikata-shoshinsha.webp" width="1200" height="630" alt="架空の業務メモからClaudeでメールを下書きし、日程や約束を確認する流れ" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-14">2026年12月14日</time><b>Claudeの使い方を初心者向けに解説。架空のメモからメールを下書きする</b><span>Claudeの使い方を初心者向けに解説します。</span></span></a></li>
+<li><a href="/guide/chatgpt-gemini-claude-tsukaiwake/" data-umami-event="sss_blog_related" data-umami-event-slug="chatgpt-gemini-claude-tsukaiwake"><img src="/guide/img/chatgpt-gemini-claude-tsukaiwake.webp" width="1200" height="630" alt="ChatGPT・Gemini・Claudeを無料で試してから有料を比べる順番を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-03">2026年12月3日</time><b>ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理</b><span>ChatGPT・Gemini・Claudeの使い分けで迷う人へ。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-nihongo-tsukaikata_quick#quick" data-sss-position="guide_claude_nihongo_tsukaikata_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=claude-nihongo-tsukaikata_bar" class="g-bar-go" data-sss-position="guide_claude_nihongo_tsukaikata_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>
