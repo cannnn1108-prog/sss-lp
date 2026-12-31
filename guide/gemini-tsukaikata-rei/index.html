@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順｜SSS</title>
+<meta name="description" content="Geminiの使い方の例を、Google公式ヘルプに載る指示文の例から整理します。案出し・コーディング・文章編集の3例と、自分の仕事に直す手順、個人アカウントのGem移行の注意までをSSS運営がまとめました。">
+<link rel="canonical" href="https://aisalonsss.com/guide/gemini-tsukaikata-rei/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順｜SSS">
+<meta property="og:description" content="Geminiの使い方の例を、Google公式ヘルプに載る指示文の例から整理します。案出し・コーディング・文章編集の3例と、自分の仕事に直す手順、個人アカウントのGem移行の注意までをSSS運営がまとめました。">
+<meta property="og:url" content="https://aisalonsss.com/guide/gemini-tsukaikata-rei/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/gemini-tsukaikata-rei-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順｜SSS">
+<meta name="twitter:description" content="Geminiの使い方の例を、Google公式ヘルプに載る指示文の例から整理します。案出し・コーディング・文章編集の3例と、自分の仕事に直す手順、個人アカウントのGem移行の注意までをSSS運営がまとめました。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/gemini-tsukaikata-rei-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/gemini-tsukaikata-rei/#article",
+   "headline": "Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順",
+   "description": "Geminiの使い方の例を、Google公式ヘルプに載る指示文の例から整理します。案出し・コーディング・文章編集の3例と、自分の仕事に直す手順、個人アカウントのGem移行の注意までをSSS運営がまとめました。",
+   "datePublished": "2027-01-01",
+   "dateModified": "2027-01-01",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/gemini-tsukaikata-rei-og.jpg",
+   "keywords": "gemini 使い方 例",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/gemini-tsukaikata-rei/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/gemini-tsukaikata-rei/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順",
+     "item": "https://aisalonsss.com/guide/gemini-tsukaikata-rei/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/gemini-tsukaikata-rei/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Geminiの使い方の例は、どこで見られますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Googleの公式ヘルプで見られます。この記事で使った「カスタム Gem 作成のヒント」には、案出し、コーディング、文章編集の3例が載っています。まずここを開いて、近い物を一つ選んでください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "指示文は長いほうがよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "長さより、観点がそろっているかを見ます。公式ヘルプも、4つの観点を全部入れる必要はないとしています。短い指示文で試して、足りない所だけ足すほうが、直す場所が分かりやすくなります。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Gemが使えなくなったら、指示文の例は無駄になりますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "無駄にはなりません。指示文は文章なので、普通の会話に貼って使えます。保存の仕組みはヘルプの案内に従って確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "公式の例をそのまま使ってもよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "試すだけならそのままでかまいません。ただ、自分の仕事の題材に置き換えたほうが、答えの良し悪しを判断しやすくなります。置き換えの手順は、この記事の中ほどに書きました。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "仕事の内容や個人の情報を入れてもよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "入れる前に、公式ヘルプとプライバシーの設定を確かめてください。会社の規則で禁じられている情報は入れないでください。迷う内容は、架空の例に置き換えて試すのが安全です。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-tsukaikata-rei_header" class="nav-sss" data-sss-position="guide_gemini_tsukaikata_rei_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順</h1>
+<p class="g-meta"><time datetime="2027-01-01">2027年1月1日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/gemini-tsukaikata-rei.webp" width="1200" height="630" alt="Geminiの指示文を、ペルソナ、タスク、コンテキスト、形式の4つの順に組み立てる手順を示したサムネイル" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>Geminiの使い方の例は、Googleの公式ヘルプに載っている指示文の例が土台になります。ヘルプには、案出し、コーディング、文章の直しの3例があります。どれも、役割、してほしいこと、背景、出力の形を決めて書かれています。この型を自分の仕事の題材に置き換えて、一つずつ試すのが始め方です。</p>
+<ul><li>公式ヘルプの例は、案出し・コーディング・文章編集の3つです。</li><li>指示文には、ペルソナ、タスク、コンテキスト、形式の4つの観点を入れます。全部入れなくても、いくつかで効果があるとされています。</li><li>個人のGoogleアカウントのGemは、2026年11月からスキルへ移行すると公式ヘルプにあります。使う前に自分の画面で確かめます。</li><li>この記事の確認日は2027年1月1日です。ヘルプのページに更新日は書かれていませんでした。</li></ul>
+<p class="g-sss-top"><span>SSSでは、Geminiのような道具の使い方の例を、毎日の作業会に持ち込んで一緒に試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-tsukaikata-rei_top" class="g-sss-top-a" data-sss-position="guide_gemini_tsukaikata_rei_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-4kanten --><figure class="fg fg-flow" id="fig-4kanten" data-fig="flow" role="group" aria-label="Geminiに渡す指示文を、ペルソナ、タスク、コンテキスト、形式の4つの観点の順に組み立てる流れの図。いくつかだけでも効果があるとされている"><span class="fg-kicker">指示文の組み立て</span><p class="fg-ttl">役割を決め、してほしいことを書き、背景と形で絞る</p><ol><li><span class="t">ペルソナ</span><span class="d">役割と答え方の調子を決める</span></li><li class="key"><span class="t">タスク</span><span class="d">してほしいことを一つに絞る</span></li><li><span class="t">コンテキスト</span><span class="d">誰向けか、何に使うかを足す</span></li><li><span class="t">形式</span><span class="d">箇条書きや表など出力の形を決める</span></li></ol><figcaption>4つ全部は要らず、タスクと形式の2つだけでも試せます。</figcaption></figure><!-- fg:end fig-4kanten -->
+<h2>Geminiの使い方の例とは？</h2>
+<p>ここでいう例は、Geminiに渡す指示文の見本のことです。Googleの公式ヘルプ「カスタム Gem 作成のヒント」には、見本が3つ載っています。出典は<a href="https://support.google.com/gemini/answer/15235603?hl=ja" target="_blank" rel="noopener noreferrer">カスタム Gem 作成のヒント（Gemini アプリ ヘルプ）</a>です。</p>
+<p><strong>ブレインストーミング パートナー</strong>：プレゼントやパーティのテーマ、ストーリーの案を出す役です。先に質問で条件を確かめ、番号を付けて3案以上を示す、という指示になっています。</p>
+<p><strong>コーディング パートナー</strong>：目的に合うコードの全文を出し、手順と各部分の説明を付ける役です。初心者向けに平易な言葉を使う、という指示も入っています。</p>
+<p><strong>文章編集者</strong>：文法、つづり、時制、構成を1行ずつ確かめ、理由を添えて直し案を出す役です。</p>
+<p>3つに共通するのは、最初に役割を決めて、その役が何をどう返すかまで書いている点です。「何か案を出して」と一言だけ頼むのとは、渡す情報の量が違います。</p>
+<h2>指示文には何を入れるのか？</h2>
+<p>公式ヘルプは、指示文に入れるとよい観点を4つ挙げています。同じページに書かれた内容を、言い換えて整理します。</p>
+<div class="g-table"><table><thead><tr><th scope="col">観点</th><th scope="col">何を書くか</th></tr></thead><tbody><tr><td>ペルソナ</td><td>役割と、答え方の調子</td></tr><tr><td>タスク</td><td>してほしいこと、作ってほしい物</td></tr><tr><td>コンテキスト</td><td>背景の情報</td></tr><tr><td>形式</td><td>出力の組み立て方</td></tr></tbody></table></div>
+<p>ヘルプには、4つ全部を入れる必要はなく、いくつかだけでも効果がある、とあります。最初は、タスクと形式の2つだけを書いて試すと、結果の差が見えやすくなります。</p>
+<h2>どうやって自分の仕事の例に直すか？</h2>
+<p>公式の例をそのまま使うより、自分の題材に置き換えるほうが、使い方が身につきます。手順は次のとおりです。</p>
+<ol><li>公式の3例から、近い物を一つ選ぶ。</li><li>役割の一文を、自分の場面に書き換える。たとえば、案出しの役を「商品名の案を出す人」に変える。</li><li>してほしいことを、一つに絞って書く。</li><li>背景を二、三行で足す。誰向けか、何に使うかを書く。</li><li>出力の形を決める。箇条書き、表、番号付きなど。</li><li>返ってきた答えを見て、足りない所を指示文に戻して直す。</li></ol>
+<p>このうち、いちばん差が出るのは6です。一度で決まらなくて当たり前で、答えを見て直す往復が使い方の中身になります。画面での入力の始め方は<a href="https://aisalonsss.com/guide/gemini-tsukaikata-sumaho/">Geminiの使い方：スマホで始める手順と、公式ヘルプで先に確かめる点</a>にまとめています。</p>
+<p>ヘルプには、少し書いた状態でGeminiに指示を書き換えてもらう機能もあります。目的を1〜2文で入力し、できた指示を確認して、自分で編集してから保存する流れです。</p>
+<h2>Gemを使う前に何を確かめるか？</h2>
+<p>ここで注意があります。Gemは、専用の指示を保存しておける仕組みです。出典は<a href="https://support.google.com/gemini/answer/15146780?hl=ja" target="_blank" rel="noopener noreferrer">Gemini アプリで Gem を使用する（Gemini アプリ ヘルプ）</a>です。このページには、2026年11月から個人のGoogleアカウントでのGemの提供が終わり、スキルへ自動的に移行される、と書かれています。</p>
+<p>私たちが確認した2027年1月1日時点で、ページに更新日はありませんでした。スキルの名前や操作が今どうなっているかは、このページだけでは分かりません。発表に書かれていない部分は、自分の画面とヘルプで確かめてください。</p>
+<!-- fg:start fig-gem-check --><figure class="fg fg-branch" id="fig-gem-check" data-fig="branch" role="group" aria-label="個人のGoogleアカウントでGemが2026年11月からスキルへ移行するというヘルプの記載を受けて、画面にGemが見えるか、スキルに変わっているかで次の行動が分かれる図"><span class="fg-kicker">Gemの確かめ方</span><p class="fg-ttl">自分の画面にGemがあるかで、次にすることが分かれる</p><div class="q">設定でGemが見えるか</div><div class="outs o3"><div class="out"><span class="c">Gemが見える</span><span class="r">ヘルプの手順で指示を保存して試す</span><span class="d">移行の案内も一度読む</span></div><div class="out"><span class="c">スキルに変わっている</span><span class="r">スキルのヘルプを開いて操作を確かめる</span><span class="d">発表に書かれていない点は画面で確認</span></div><div class="out"><span class="c">どちらも不明</span><span class="r">指示文を普通の会話に貼って試す</span><span class="d">書き方の練習は無駄にならない</span></div></div><figcaption>保存の仕組みが変わっても、指示文の書き方はそのまま使えます。</figcaption></figure><!-- fg:end fig-gem-check -->
+<p>確かめる順番は、次の図のとおりです。</p>
+<p>指示文の中身そのものは、Gemの画面でなくても、普通の会話に貼って試せます。だから、指示文の書き方を先に練習しておけば、保存先が変わっても無駄になりません。</p>
+<h2>つまずきやすい所はどこか？</h2>
+<ul><li><strong>役割だけ書いて、してほしいことが無い。</strong> 「あなたは編集者です」で止まると、何を返すか決まりません。タスクを一つ書き足します。</li><li><strong>一度に頼みすぎる。</strong> 案出しと校正と要約を同時に頼むと、どれも浅くなります。一つずつ分けます。</li><li><strong>背景を書かない。</strong> 誰向けの文章か、何に使うかが無いと、答えが一般的になります。</li><li><strong>ファイルの扱いを確かめない。</strong> Gemには知識ファイルを追加できますが、Googleドライブの利用には条件があるとヘルプに書かれています。対応形式や上限は別のページで案内されています。</li><li><strong>Geminiの音声会話で使えると思い込む。</strong> ヘルプには、現時点ではGemini LiveでGemを使えないとあります。</li></ul>
+<p>なお、どの道具を何に使うかで迷ったときは、<a href="https://aisalonsss.com/guide/chatgpt-gemini-claude-tsukaiwake/">ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理</a>も参考になります。</p>
+<h2>Geminiの使い方の例をSSSでどう実践するか？</h2>
+<p>SSSでは、指示文を書いて、答えを見て、直す往復を、作業の場に持ち込めます。</p>
+<p>毎日開いているもくもく作業会（Discordのボイス）では、自分の作業を進めながら、詰まった所を声に出せます。日中のAI実践会は、不定期で月4〜5回、作業会の形でその場で改善していく会です（SSS運営の記録・2026年9月時点）。自分の指示文と、返ってきた答えを画面で見せて、一緒に直す使い方ができます。実践会の流れは<a href="https://aisalonsss.com/guide/ai-jissenkai-mochikomi/">AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</a>に書いています。</p>
+<p>SSSで扱っているテーマは、占い、企業へのAI導入、YouTube、アフィリエイト、AI自動化、AI秘書です。どのテーマの題材でも、この記事の4つの観点で指示文を書いて持ち込めます。成果を約束する場ではなく、試す場です。毎週水曜のZOOM講義はアーカイブが残るので、出られない日も後から見られます。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-tsukaikata-rei_body" data-sss-position="guide_gemini_tsukaikata_rei_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. Geminiの使い方の例は、どこで見られますか。</h3>
+<p>Googleの公式ヘルプで見られます。この記事で使った「カスタム Gem 作成のヒント」には、案出し、コーディング、文章編集の3例が載っています。まずここを開いて、近い物を一つ選んでください。</p>
+<h3>Q. 指示文は長いほうがよいですか。</h3>
+<p>長さより、観点がそろっているかを見ます。公式ヘルプも、4つの観点を全部入れる必要はないとしています。短い指示文で試して、足りない所だけ足すほうが、直す場所が分かりやすくなります。</p>
+<h3>Q. Gemが使えなくなったら、指示文の例は無駄になりますか。</h3>
+<p>無駄にはなりません。指示文は文章なので、普通の会話に貼って使えます。保存の仕組みはヘルプの案内に従って確かめてください。</p>
+<h3>Q. 公式の例をそのまま使ってもよいですか。</h3>
+<p>試すだけならそのままでかまいません。ただ、自分の仕事の題材に置き換えたほうが、答えの良し悪しを判断しやすくなります。置き換えの手順は、この記事の中ほどに書きました。</p>
+<h3>Q. 仕事の内容や個人の情報を入れてもよいですか。</h3>
+<p>入れる前に、公式ヘルプとプライバシーの設定を確かめてください。会社の規則で禁じられている情報は入れないでください。迷う内容は、架空の例に置き換えて試すのが安全です。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事の指示文の例は、毎日開いているもくもく作業会や、日中のAI実践会に持ち込んで試せます。実践会は、作業会の形でその場で改善していく会です。自分の仕事の題材で指示文を書き、返ってきた答えを見ながら直していく流れを、一緒に進められます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-tsukaikata-rei_end" class="btn" data-sss-position="guide_gemini_tsukaikata_rei_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_gemini_tsukaikata_rei_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/gemini-tsukaikata-sumaho/" data-umami-event="sss_blog_related" data-umami-event-slug="gemini-tsukaikata-sumaho"><img src="/guide/img/gemini-tsukaikata-sumaho.webp" width="1200" height="630" alt="Geminiをスマホで始める順番を、ログイン、アプリを開く、文字で質問、声で質問、写真を添付の手順で並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-15">2026年12月15日</time><b>Geminiの使い方：スマホで始める手順と、公式ヘルプで先に確かめる点</b><span>gemini 使い方 スマホで調べる人向けに、Googleの公式ヘルプで確認できる始め方を整理。</span></span></a></li>
+<li><a href="/guide/chatgpt-gemini-claude-tsukaiwake/" data-umami-event="sss_blog_related" data-umami-event-slug="chatgpt-gemini-claude-tsukaiwake"><img src="/guide/img/chatgpt-gemini-claude-tsukaiwake.webp" width="1200" height="630" alt="ChatGPT・Gemini・Claudeを無料で試してから有料を比べる順番を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-03">2026年12月3日</time><b>ChatGPT・Gemini・Claudeの使い分けを公式の機能と料金で整理</b><span>ChatGPT・Gemini・Claudeの使い分けで迷う人へ。</span></span></a></li>
+<li><a href="/guide/ai-jissenkai-mochikomi/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-jissenkai-mochikomi"><img src="/guide/img/ai-jissenkai-mochikomi.webp" width="1200" height="630" alt="AI実践会で、作業を持ち寄り、相談し、AIに指示して結果を見ながら直す順番を並べた段階の図" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-28">2026年11月28日</time><b>AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</b><span>AI実践会に持ち込みたい作業がある人へ、SSS運営が日中の会の進み方を紹介します。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-tsukaikata-rei_quick#quick" data-sss-position="guide_gemini_tsukaikata_rei_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=gemini-tsukaikata-rei_bar" class="g-bar-go" data-sss-position="guide_gemini_tsukaikata_rei_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>

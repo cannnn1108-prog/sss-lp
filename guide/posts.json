@@ -1,5 +1,15 @@
 [
  {
+  "slug": "gemini-tsukaikata-rei",
+  "url": "https://aisalonsss.com/guide/gemini-tsukaikata-rei/",
+  "title": "Geminiの使い方の例：公式ヘルプの指示文3例と自分用に直す手順",
+  "lead": "Geminiの使い方の例を、Google公式ヘルプに載る指示文の例から整理します。",
+  "date": "2027-01-01",
+  "thumb": "/guide/img/gemini-tsukaikata-rei.webp",
+  "thumbAlt": "Geminiの指示文を、ペルソナ、タスク、コンテキスト、形式の4つの順に組み立てる手順を示したサムネイル",
+  "og": "https://aisalonsss.com/guide/img/gemini-tsukaikata-rei-og.jpg"
+ },
+ {
   "slug": "claude-nihongo-tsukaikata",
   "url": "https://aisalonsss.com/guide/claude-nihongo-tsukaikata/",
   "title": "Claudeの使い方を日本語で：指示の書き方と公式文書の確かめ方",
