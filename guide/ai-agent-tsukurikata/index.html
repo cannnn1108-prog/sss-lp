@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順｜SSS</title>
+<meta name="description" content="AIエージェントの作り方を、Anthropicの公式解説をもとに整理します。ワークフローとの違い、単純な形から始める6段の手順、止める条件の決め方、つまずく所、SSSで試せる場をSSS運営が書きました。">
+<link rel="canonical" href="https://aisalonsss.com/guide/ai-agent-tsukurikata/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#141210">
+<meta property="og:site_name" content="SSS">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順｜SSS">
+<meta property="og:description" content="AIエージェントの作り方を、Anthropicの公式解説をもとに整理します。ワークフローとの違い、単純な形から始める6段の手順、止める条件の決め方、つまずく所、SSSで試せる場をSSS運営が書きました。">
+<meta property="og:url" content="https://aisalonsss.com/guide/ai-agent-tsukurikata/">
+<meta property="og:image" content="https://aisalonsss.com/guide/img/ai-agent-tsukurikata-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順｜SSS">
+<meta name="twitter:description" content="AIエージェントの作り方を、Anthropicの公式解説をもとに整理します。ワークフローとの違い、単純な形から始める6段の手順、止める条件の決め方、つまずく所、SSSで試せる場をSSS運営が書きました。">
+<meta name="twitter:image" content="https://aisalonsss.com/guide/img/ai-agent-tsukurikata-og.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://aisalonsss.com/guide/ai-agent-tsukurikata/#article",
+   "headline": "AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順",
+   "description": "AIエージェントの作り方を、Anthropicの公式解説をもとに整理します。ワークフローとの違い、単純な形から始める6段の手順、止める条件の決め方、つまずく所、SSSで試せる場をSSS運営が書きました。",
+   "datePublished": "2027-01-03",
+   "dateModified": "2027-01-03",
+   "inLanguage": "ja",
+   "image": "https://aisalonsss.com/guide/img/ai-agent-tsukurikata-og.jpg",
+   "keywords": "aiエージェント 作り方",
+   "mainEntityOfPage": "https://aisalonsss.com/guide/ai-agent-tsukurikata/",
+   "author": {
+    "@type": "Organization",
+    "name": "SSS運営（松任谷・ゴリラ）",
+    "url": "https://aisalonsss.com/",
+    "parentOrganization": {
+     "@id": "https://aisalonsss.com/#org"
+    }
+   },
+   "publisher": {
+    "@id": "https://aisalonsss.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://aisalonsss.com/#website"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://aisalonsss.com/#org",
+   "name": "SSS",
+   "url": "https://aisalonsss.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://aisalonsss.com/icon-512.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://aisalonsss.com/guide/ai-agent-tsukurikata/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "SSS",
+     "item": "https://aisalonsss.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "ブログ",
+     "item": "https://aisalonsss.com/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順",
+     "item": "https://aisalonsss.com/guide/ai-agent-tsukurikata/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aisalonsss.com/guide/ai-agent-tsukurikata/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "プログラミングができなくても、AIエージェントは作れますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "公式記事は、コードを書く開発者向けに書かれています。書けない場合は、1段目から3段目の、作業を選び、入力と出力を文にして、AIに一度指示して試すところまでなら、文章だけで進められます。その先の自動化は、使う道具の公式の説明で、できる範囲を確かめてください。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "ワークフローとエージェントは、どちらを先に作ればよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ワークフローを先にします。公式記事は、単純な方法から始めて、必要なときだけ複雑にするよう勧めています。順番を決められない部分が見えてから、そこだけAIに任せます。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "止める条件は、何を決めればよいですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "最大の反復回数と、人に確認を戻す場所の2つを、最初に決めます。送信やお金に関わる手前は、必ず人が見る場所にします。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "作ったものが合っているかは、どう確かめますか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "先に、合格の条件を文にしておきます。そのうえで、同じ入力で何度か動かし、条件に合うかを見ます。公式記事も、性能を測って直す流れを勧めています。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "この記事の情報は、今も同じですか。",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "元の公式記事は2024年12月19日の発表です。考え方は今も参照できますが、ツールの環境は変わったと記事自身が注記しています。使う道具の仕様や料金は、その公式ページで確かめてください。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"></noscript>
+<!-- Microsoft Clarity（LPと同じプロジェクト。記事のスクロール・クリックの様子） -->
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.crossOrigin="anonymous";t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","wk1r1aplnd");</script>
+<!-- Umami (self-hosted) -->
+<script defer crossorigin="anonymous" src="https://analytics.aisalonsss.com/script.js" data-website-id="b3ce03ea-2d2e-4fac-8942-688d0f0a4100"></script>
+<script defer src="/sss-attribution.js"></script>
+<script defer src="/guide/guide-measure.js"></script>
+<link rel="stylesheet" href="/guide/guide.css">
+</head>
+<body>
+<nav class="nav" aria-label="メイン"><div class="nav-in"><a href="/" class="logo">S<span>S</span>S</a><span class="nav-r"><a href="/guide/" class="nav-g">ブログ</a><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-agent-tsukurikata_header" class="nav-sss" data-sss-position="guide_ai_agent_tsukurikata_header">SSSとは</a></span></div></nav>
+<main class="g-main">
+<p class="g-bc"><a href="/">SSS（AIコミュニティ）</a> ／ <a href="/guide/">ブログ</a></p>
+<article class="g-art">
+<h1>AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順</h1>
+<p class="g-meta"><time datetime="2027-01-03">2027年1月3日</time>・SSS運営（松任谷・ゴリラ）・SSSの案内を含みます</p>
+<figure class="g-eye"><img src="/guide/img/ai-agent-tsukurikata.webp" width="1200" height="630" alt="AIエージェントの作り方を、作業を選ぶ、入出力を書く、ワークフロー、判断を任せる、止める条件の順に並べた手順の図" fetchpriority="high" decoding="async"></figure>
+<p>この記事はSSS運営が書いた記事です。SSSの案内を含みます。</p>
+<h2>先に結論</h2>
+<p>AIエージェントの作り方は、いきなり自律的なものを作るのではなく、決まった手順のワークフローから始めて、足りない所だけAIに判断を任せる順で進めるのが公式の考え方です。Anthropicは、まず可能な限り単純な方法を探し、必要なときだけ複雑にするよう勧めています。</p>
+<p>この記事では、その公式解説を読み、自分の仕事で最初の1つを試作する手順に直します。</p>
+<ul><li>AIエージェントは、AI自身が次の手やツールの使い方を決めながら進める仕組みです。</li><li>作り方は、作業を1つ選び、単純な形で作り、足りない所だけ判断を任せる順です。</li><li>止める条件と、人が確認する場所は、作る前に決めます。</li><li>複雑にするのは、結果が良くなったと確かめられたときだけです。</li><li>出典は2024年12月19日の公式記事です。道具の環境はその後変わっているため、今の仕様は各公式で確かめます。</li></ul>
+<p>出典：<a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener noreferrer">Building effective agents（Anthropic）</a></p>
+<p class="g-sss-top"><span>SSSでは、AIエージェントの作り方のような題材を、毎日の作業会や日中のAI実践会に持ち込んで一緒に試せます。</span><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-agent-tsukurikata_top" class="g-sss-top-a" data-sss-position="guide_ai_agent_tsukurikata_top">SSSを見る<span aria-hidden="true">→</span></a></p>
+<!-- fg:start fig-steps --><figure class="fg fg-flow" id="fig-steps" data-fig="flow" role="group" aria-label="作業を選ぶ、入力と出力を書く、一度の指示で試す、ワークフローにする、判断だけ任せる、止める条件を入れる、という6段の順番の図"><span class="fg-kicker">作り方の順番</span><p class="fg-ttl">単純な形から始めて、足りない所だけAIに任せる</p><ol><li><span class="t">作業を<span class="n">1</span>つ選ぶ</span><span class="d">繰り返す・確かめやすい</span></li><li><span class="t">入力と出力を書く</span><span class="d">何が返れば合格か</span></li><li><span class="t">一度の指示で試す</span><span class="d">これで足りることも多い</span></li><li><span class="t">ワークフローにする</span><span class="d">順番は人が決める</span></li><li class="key"><span class="t">判断だけAIに任せる</span><span class="d">ここでエージェントの形</span></li><li><span class="t">止める条件を入れる</span><span class="d">反復の上限と人の確認</span></li></ol><figcaption>いちばん後ろの2段に来て、はじめてAIに判断を任せます。</figcaption></figure><!-- fg:end fig-steps -->
+<h2>AIエージェントとは？ワークフローとの違い</h2>
+<p>公式記事は、似た仕組みを2つに分けています。</p>
+<p>ワークフローは、あらかじめ決めた順番で、AIとツールを呼び出す仕組みです。たとえば、メールを読む、要約する、下書きを作る、という順番を、コードや手順書で固定します。</p>
+<p>エージェントは、AI自身が処理の進め方やツールの使い方をその場で決め、作業の管理も自分で行う仕組みです。どの資料を先に見るか、何回調べ直すかを、AIが選びます。</p>
+<p>違いは、順番を人が決めるか、AIが決めるかです。</p>
+<p>この記事は2024年12月に出た物です。冒頭には、ツール環境がその後大きく変わった、という注記があります。そのため、個別のツール名や設定画面の話は、この記事では扱いません。考え方の部分だけを使います。</p>
+<p>AIエージェントの意味や、仕事で1つ使うまでの流れは、<a href="https://aisalonsss.com/guide/ai-agent-toha/">AIエージェントとは？例と仕事で1つ使うまでの手順</a>にまとめています。</p>
+<!-- fg:start fig-branch --><figure class="fg fg-branch" id="fig-branch" data-fig="branch" role="group" aria-label="作業の手順を事前に決められるならワークフロー、決められないならエージェントという分かれ道の図。どちらも単純な形から始める"><span class="fg-kicker">分かれ道</span><p class="fg-ttl">順番を決められるかどうかで、形が分かれる</p><div class="q">作業の順番を、先に決められるか</div><div class="outs o2"><div class="out"><span class="c">決められる</span><span class="r">ワークフロー</span><span class="d">人が決めた順に、AIとツールを呼ぶ</span></div><div class="out fg-warn"><span class="c">決められない</span><span class="r">エージェント</span><span class="d">AIが次の手とツールを選ぶ。止める条件が要る</span></div></div><figcaption>迷うときはワークフローを先に作り、決められない部分だけ切り出します。<span class="fg-src">出典：<a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener noreferrer">Anthropic</a></span></figcaption></figure><!-- fg:end fig-branch -->
+<h2>どうやってAIエージェントを作るか？</h2>
+<p>公式記事の考え方を、自分の仕事に当てはめた手順にしました。6段です。</p>
+<ol><li>繰り返す作業を1つ選びます。毎週やる、結果を自分の目で確かめられる作業がよいです。</li><li>入力と出力を書き出します。何を渡したら、何が返れば合格かを文にします。</li><li>AIへの一度の指示で足りるか試します。公式記事は、多くの用途で、AIを一度呼び出す形に検索や例を足す工夫で足りるとしています。</li><li>足りなければ、手順を固定したワークフローにします。要約してから下書き、のように順番を決めます。</li><li>順番を決められない部分だけ、AIに判断を任せます。ここで初めてエージェントの形になります。</li><li>止める条件と、人が見る場所を入れます。</li></ol>
+<p>6段目は、次の節で詳しく書きます。</p>
+<h2>作る前に何を決めるか？</h2>
+<p>公式記事を読むと、作る前に決める点は主に3つです。</p>
+<p><strong>止める条件</strong>：公式記事は、エージェントに最大の反復回数のような停止条件を置くことを、一般的なやり方として挙げています。自律的に動く分、費用が増えたり、間違いが積み重なったりするためです。</p>
+<p><strong>人が確認する場所</strong>：記事は、区切りの場面や行き詰まったときに、人の確認を求めて止まれる作りを説明しています。送信やお金に関わる手前は、人が見る場所にします。</p>
+<p><strong>確かめ方</strong>：エージェントは、各段階で、ツールの結果のような現実の手応えを得ながら進む必要がある、と書かれています。何をもって合っているとするかを、先に決めておきます。</p>
+<p>複雑にする条件も、公式記事に書かれています。結果が目に見えて良くなると示せるときだけ、複雑さを足す、というものです。測って、直して、また測る、という順です。</p>
+<h2>つまずきやすい所はどこか？</h2>
+<h3>最初から自律的に作ってしまう</h3>
+<p>1段目から、AIに任せきりの形を作ると、どこで間違えたのか追えなくなります。先にワークフローで動かし、動いたうえで判断の部分だけ任せると、原因を探しやすくなります。</p>
+<h3>道具の仕組みが見えなくなる</h3>
+<p>公式記事は、フレームワークは便利だが、中で何が起きているかを理解して使うように勧めています。便利な部品を入れる前に、自分の手順がどう動くかを、紙や文章で書けるようにしておきます。</p>
+<h3>止め方を決めない</h3>
+<p>止まる条件がないと、同じことを繰り返したり、費用が増えたりします。最大の反復回数と、人に戻す場所を、最初の版から入れます。</p>
+<h3>試す場所が本番になっている</h3>
+<p>公式記事は、サンドボックス、つまり本番から切り離した環境で十分に試すことと、適切な安全策を勧めています。最初は、仮のデータと自分だけが見る場所で動かします。</p>
+<p>費用の面が気になる場合は、<a href="https://aisalonsss.com/guide/ai-agent-muryo-tsukaeru/">AIエージェントは無料で使える？無料枠の確かめ方と試す手順</a>も参考になります。</p>
+<h2>最初の試作は、どの作業から始めるか？</h2>
+<p>選び方の目安は、次のとおりです。</p>
+<ul><li>毎週のように繰り返している。</li><li>間違えても、取り返しがつく。</li><li>結果を、自分がすぐ確かめられる。</li><li>外に出る前に、自分が見る場所がある。</li></ul>
+<p>たとえば、自分宛ての連絡の整理、調べ物の下書き、会議メモの見出しづくりなどです。お客様へそのまま送る作業や、お金が動く作業は、最初の題材にしません。</p>
+<p>コードを書かない人がClaude Codeで最初の自動化に進む流れは、<a href="https://aisalonsss.com/guide/claude-code-beginner-first-automation/">Claude Code初心者の使い方：非エンジニアが最初の自動化に進む手順</a>に書いています。</p>
+<h2>AIエージェントの作り方をSSSでどう実践するか？</h2>
+<p>SSSは、Discordで運営している月額のAIコミュニティです。この記事の手順は、SSSのどの場でも試せます。</p>
+<p>毎日開いているもくもく作業会では、1段目から3段目、つまり作業を選んで書き出し、一度の指示で試すところを、同じ時間に作業している人と一緒に進められます。</p>
+<p>日中のAI実践会は、不定期で月4〜5回（SSS運営の案内・2026年9月時点）、作業会形式でその場で改善していく会です。4段目から6段目の、順番の決め方や止める条件を、作りかけのまま持ち込めます。</p>
+<p>毎週水曜のZOOM講義は、録画がアーカイブに残ります。毎日届くAIニュースで、新しい機能が出たときに、自分の手順へ入れられるかを確かめる使い方もできます。扱っているテーマには、AI自動化とAI秘書があります。</p>
+<p>持ち込み方は<a href="https://aisalonsss.com/guide/ai-jissenkai-mochikomi/">AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</a>にあります。</p>
+<p class="g-sss-body"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-agent-tsukurikata_body" data-sss-position="guide_ai_agent_tsukurikata_body">SSSの中身を見てみる（月額2,980円）</a></p>
+<h2>よくある質問</h2>
+<h3>Q. プログラミングができなくても、AIエージェントは作れますか。</h3>
+<p>公式記事は、コードを書く開発者向けに書かれています。書けない場合は、1段目から3段目の、作業を選び、入力と出力を文にして、AIに一度指示して試すところまでなら、文章だけで進められます。その先の自動化は、使う道具の公式の説明で、できる範囲を確かめてください。</p>
+<h3>Q. ワークフローとエージェントは、どちらを先に作ればよいですか。</h3>
+<p>ワークフローを先にします。公式記事は、単純な方法から始めて、必要なときだけ複雑にするよう勧めています。順番を決められない部分が見えてから、そこだけAIに任せます。</p>
+<h3>Q. 止める条件は、何を決めればよいですか。</h3>
+<p>最大の反復回数と、人に確認を戻す場所の2つを、最初に決めます。送信やお金に関わる手前は、必ず人が見る場所にします。</p>
+<h3>Q. 作ったものが合っているかは、どう確かめますか。</h3>
+<p>先に、合格の条件を文にしておきます。そのうえで、同じ入力で何度か動かし、条件に合うかを見ます。公式記事も、性能を測って直す流れを勧めています。</p>
+<h3>Q. この記事の情報は、今も同じですか。</h3>
+<p>元の公式記事は2024年12月19日の発表です。考え方は今も参照できますが、ツールの環境は変わったと記事自身が注記しています。使う道具の仕様や料金は、その公式ページで確かめてください。</p>
+<aside class="g-cta g-join" id="g-join" aria-labelledby="g-join-h">
+<h2 id="g-join-h">SSSで一緒にやってみる</h2>
+<p>この記事の手順は、作業を1つ決めて、小さく作って、直す流れです。SSSでは、毎日のもくもく作業会や、作業会形式でその場で改善する日中のAI実践会に、作りかけのまま持ち込めます。</p>
+<ul class="g-join-fx"><li><b>もくもく作業会</b>毎日開催（Discordボイス）</li><li><b>ZOOM講義</b>毎週水曜</li><li><b>AI実践会</b>日中に不定期・月4〜5回</li><li><b>AIニュース</b>AIの最前線が毎日届く</li></ul>
+<div class="g-join-btns"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-agent-tsukurikata_end" class="btn" data-sss-position="guide_ai_agent_tsukurikata_end">SSSを詳しく見る<span class="arr" aria-hidden="true">→</span></a><a href="https://univa.cc/bMYdr5" class="btn btn-line" data-sss-position="guide_ai_agent_tsukurikata_join" target="_blank" rel="noopener noreferrer">申し込む（月額2,980円）</a></div>
+<p class="cta-note">月額2,980円（税込）・毎月自動更新・いつでも解約OK・違約金なし・支払い済みの月の返金なし。収入や成果をお約束するものではありません。</p>
+</aside>
+</article>
+<!-- related:start -->
+<section class="g-rel" aria-labelledby="g-rel-h"><h2 id="g-rel-h">関連記事</h2><ul class="g-cards">
+<li><a href="/guide/ai-agent-muryo-tsukaeru/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-muryo-tsukaeru"><img src="/guide/img/ai-agent-muryo-tsukaeru.webp" width="1200" height="630" alt="AIエージェントの無料の範囲を、公式のプラン表から読み、架空の材料で試し、上限の表示を見るまでの順番を示したサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-12-27">2026年12月27日</time><b>AIエージェントは無料で使える？無料枠の確かめ方と試す手順</b><span>AIエージェントを無料で使えるか知りたい人へ。</span></span></a></li>
+<li><a href="/guide/ai-agent-toha/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-agent-toha"><img src="/guide/img/ai-agent-toha.webp" width="1200" height="630" alt="AIエージェントを仕事で1つ使うまでの、作業選びから確認と直しまでの手順を並べたサムネイル" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-27">2026年11月27日</time><b>AIエージェントとは？例と仕事で1つ使うまでの手順</b><span>AIエージェントとは何かを、総務省と経済産業省のガイドラインの定義から短く説明します。</span></span></a></li>
+<li><a href="/guide/ai-jissenkai-mochikomi/" data-umami-event="sss_blog_related" data-umami-event-slug="ai-jissenkai-mochikomi"><img src="/guide/img/ai-jissenkai-mochikomi.webp" width="1200" height="630" alt="AI実践会で、作業を持ち寄り、相談し、AIに指示して結果を見ながら直す順番を並べた段階の図" loading="lazy" decoding="async"><span class="bd"><time datetime="2026-11-28">2026年11月28日</time><b>AI実践会の持ち込みはどう進む？指示の直し方とSSSの場</b><span>AI実践会に持ち込みたい作業がある人へ、SSS運営が日中の会の進み方を紹介します。</span></span></a></li>
+</ul></section>
+<!-- related:end -->
+<p class="g-quick"><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-agent-tsukurikata_quick#quick" data-sss-position="guide_ai_agent_tsukurikata_quick"><b>30秒でわかるSSS</b><span>どんな人が集まり、毎週なにをしているかをLPの要約で見る</span></a></p>
+<p class="g-back"><a href="/guide/">ほかの記事を見る（ブログ一覧）</a></p>
+</main>
+<div class="g-bar" id="g-bar" hidden><a href="https://aisalonsss.com/?utm_source=blog&amp;utm_medium=owned&amp;utm_campaign=sss_blog&amp;utm_content=ai-agent-tsukurikata_bar" class="g-bar-go" data-sss-position="guide_ai_agent_tsukurikata_bar">SSSを見る<small>月額2,980円・いつでも解約可</small></a><button type="button" class="g-bar-x" aria-label="案内を閉じる">×</button></div>
+<script>
+(function(){var b=document.getElementById('g-bar');if(!b||!('IntersectionObserver' in window))return;
+var k='sss_bar_closed',seen={},closed=false;try{closed=sessionStorage.getItem(k)==='1'}catch(e){}
+function upd(){var on=!closed&&window.scrollY>480&&!seen.j&&!seen.f;b.hidden=!on;document.body.classList.toggle('has-bar',on)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){seen[e.target.id==='g-join'?'j':'f']=e.isIntersecting});upd()});
+document.addEventListener('DOMContentLoaded',function(){['g-join','g-foot'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)})});
+b.querySelector('.g-bar-x').addEventListener('click',function(){closed=true;try{sessionStorage.setItem(k,'1')}catch(e){}upd()});
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
+<footer class="ft" id="g-foot">
+  <div class="ft-in">
+    <p class="ft-logo">S<span>S</span>S</p>
+    <div class="ft-lk">
+      <a href="/">SSSトップ</a>
+      <a href="/guide/">ブログ（SSSガイド）</a>
+      <a href="/tokushoho.html">特定商取引法に基づく表記</a>
+      <a href="/privacy.html">プライバシーポリシー</a>
+      <a href="/contact.html">お問い合わせ</a>
+    </div>
+  </div>
+  <p class="ft-cp">&copy; 2026 SSS. All rights reserved.</p>
+</footer>
+</body>
+</html>

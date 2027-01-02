@@ -1,5 +1,15 @@
 [
  {
+  "slug": "ai-agent-tsukurikata",
+  "url": "https://aisalonsss.com/guide/ai-agent-tsukurikata/",
+  "title": "AIエージェントの作り方：公式の指針に沿って最初の1つを試作する手順",
+  "lead": "AIエージェントの作り方を、Anthropicの公式解説をもとに整理します。",
+  "date": "2027-01-03",
+  "thumb": "/guide/img/ai-agent-tsukurikata.webp",
+  "thumbAlt": "AIエージェントの作り方を、作業を選ぶ、入出力を書く、ワークフロー、判断を任せる、止める条件の順に並べた手順の図",
+  "og": "https://aisalonsss.com/guide/img/ai-agent-tsukurikata-og.jpg"
+ },
+ {
   "slug": "sss-nenmatsu-katsudo-kiroku",
   "url": "https://aisalonsss.com/guide/sss-nenmatsu-katsudo-kiroku/",
   "title": "SSSの年末の活動記録：報告会とありがとう会、公式LINEへの切り替え",
